@@ -1,0 +1,3890 @@
+[
+  {
+    "uploaded": "2017-02-17T06:28:11Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v0.1.0.15",
+    "asset": "DxWrapper.zip",
+    "id": 3211137,
+    "path": "dsound.dll",
+    "sha256": "6f367deaab81a859ccb71c5c92ba558be3cc99137344530cb5ee60ab0ee0db88"
+  },
+  {
+    "uploaded": "2017-02-17T06:28:11Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v0.1.0.15",
+    "asset": "DxWrapper.zip",
+    "id": 3211137,
+    "path": "v0.2.0b/dsound.dll",
+    "sha256": "cd39bea3e6010eeb7318b6b69f9817f90b875b253170d88d88c1115aaed6c80b"
+  },
+  {
+    "uploaded": "2017-02-17T06:28:11Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v0.1.0.15",
+    "asset": "DxWrapper.zip",
+    "id": 3211137,
+    "path": "v0.2.1/dsound.dll",
+    "sha256": "6f367deaab81a859ccb71c5c92ba558be3cc99137344530cb5ee60ab0ee0db88"
+  },
+  {
+    "uploaded": "2017-05-29T05:20:29Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v0.1.0.16",
+    "asset": "DxWrapper.zip",
+    "id": 3980306,
+    "path": "dsound.dll",
+    "sha256": "dbd1aa481a62d6f1d93a860ff609cf6e2518207886e8de2afde7bebb65fb9239"
+  },
+  {
+    "uploaded": "2017-05-29T05:21:56Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v0.1.0.17",
+    "asset": "DxWrapper.zip",
+    "id": 3980310,
+    "path": "dsound.dll",
+    "sha256": "dbd1aa481a62d6f1d93a860ff609cf6e2518207886e8de2afde7bebb65fb9239"
+  },
+  {
+    "uploaded": "2017-07-16T02:37:20Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.990.18",
+    "asset": "DxWrapper.zip",
+    "id": 4337698,
+    "path": "dsound.dll",
+    "sha256": "5c4a808db809e05889a83977fd0ca984e534c2c7f4fcbbf0b312957776d87c47"
+  },
+  {
+    "uploaded": "2018-02-20T06:18:40Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.2383.20",
+    "asset": "DxWrapper.zip",
+    "id": 6265684,
+    "path": "Stub/dsound.dll",
+    "sha256": "9bdb51b2b7d39a92b3137ba6d85c19749bddb738472bb636fd625520e5acdd79"
+  },
+  {
+    "uploaded": "2018-02-20T06:18:40Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.2383.20",
+    "asset": "DxWrapper.zip",
+    "id": 6265684,
+    "path": "dxwrapper.dll",
+    "sha256": "096651439bbb95c823c139a8dcc3ea767a7fe6ebd1ee9c9e2c417dd4af7a421b"
+  },
+  {
+    "uploaded": "2018-03-12T21:52:20Z",
+    "repository": "RibShark/ToyStory2Fix",
+    "release": "v1.0.0.1",
+    "asset": "ToyStory2Fix-1.0.0.zip",
+    "id": 6489061,
+    "path": "scripts/ToyStory2Fix.asi",
+    "sha256": "5940362b3670f90070aa28f67e8758250542749fb4cf115ba3a63e339d15f40c",
+    "defaults": {
+      "Allow32Bit": "true",
+      "FixFramerate": "true",
+      "IgnoreVRAM": "true",
+      "IncreaseRenderDistance": "true",
+      "SkipSplash": "true",
+      "Widescreen": "true"
+    }
+  },
+  {
+    "uploaded": "2018-03-16T00:40:17Z",
+    "repository": "RibShark/ToyStory2Fix",
+    "release": "v1.1.0",
+    "asset": "ToyStory2Fix-1.1.0.zip",
+    "id": 6529092,
+    "path": "scripts/ToyStory2Fix.asi",
+    "sha256": "01896b24bb9ac887b0ee28e97425806a3fbe65d4e3ba9e2a1bccda91ff410c42",
+    "defaults": {
+      "Allow32Bit": "true",
+      "FixFramerate": "true",
+      "IgnoreVRAM": "true",
+      "IncreaseRenderDistance": "true",
+      "SkipSplash": "true",
+      "Widescreen": "true"
+    }
+  },
+  {
+    "uploaded": "2019-07-06T01:04:40Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6284.21",
+    "asset": "DxWrapper.zip",
+    "id": 13574982,
+    "path": "Stub/dsound.dll",
+    "sha256": "0b356c221542db78925011abe9b53d3c8aa4013581e59ff2117ef8af2b88e1ec"
+  },
+  {
+    "uploaded": "2019-07-06T01:04:40Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6284.21",
+    "asset": "DxWrapper.zip",
+    "id": 13574982,
+    "path": "dxwrapper.dll",
+    "sha256": "94cfcac42d5b102f5981e93d49094703164949b064a6146fc890caae62a84efe"
+  },
+  {
+    "uploaded": "2019-07-06T01:04:48Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6284.21",
+    "asset": "DxWrapper-debug.zip",
+    "id": 13574985,
+    "path": "Stub/dsound.dll",
+    "sha256": "7bc1c9c7423efb3c0a4da813751505657d9372352e130ad33fbe05fcf9684ca4"
+  },
+  {
+    "uploaded": "2019-07-06T01:04:48Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6284.21",
+    "asset": "DxWrapper-debug.zip",
+    "id": 13574985,
+    "path": "dxwrapper.dll",
+    "sha256": "035b4a455e2eafd91b768a49b6850da880e300c6e4dddc59b34f27f9fbd77f98"
+  },
+  {
+    "uploaded": "2019-07-28T03:37:52Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6298.21",
+    "asset": "DxWrapper.zip",
+    "id": 13955868,
+    "path": "Stub/dsound.dll",
+    "sha256": "7f477d7e6b5a8983f5da90b4d2d6226996a9c99017ba189a3e5615bb6e67491d"
+  },
+  {
+    "uploaded": "2019-07-28T03:37:52Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6298.21",
+    "asset": "DxWrapper.zip",
+    "id": 13955868,
+    "path": "dxwrapper.dll",
+    "sha256": "9b7e3f10a22305e6946029551eed3263b68e7f51acce6143a8df94864643aff9"
+  },
+  {
+    "uploaded": "2019-07-28T03:38:31Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6298.21",
+    "asset": "DxWrapper-debug.zip",
+    "id": 13955869,
+    "path": "Stub/dsound.dll",
+    "sha256": "58e01efa330539d16a47ca8b0a9efbed577d4afee658686082bfddec867245ce"
+  },
+  {
+    "uploaded": "2019-07-28T03:38:31Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6298.21",
+    "asset": "DxWrapper-debug.zip",
+    "id": 13955869,
+    "path": "dxwrapper.dll",
+    "sha256": "a117e59dc1a68d63f2b9096dc6ab548422409b5baf3d481cbe93fed52bcfe1a5"
+  },
+  {
+    "uploaded": "2019-10-01T02:13:33Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6334.21",
+    "asset": "DxWrapper.zip",
+    "id": 15220726,
+    "path": "Stub/dsound.dll",
+    "sha256": "19149df00dfcb19f8cbb905c1eb3bfb338958129e79ff9c811f349b58ed422c0"
+  },
+  {
+    "uploaded": "2019-10-01T02:13:33Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6334.21",
+    "asset": "DxWrapper.zip",
+    "id": 15220726,
+    "path": "dxwrapper.dll",
+    "sha256": "0afa415339b4dcc9e4f91c59881c8aa6e3f197c7e13fdbd76e33f03411c7b6ad"
+  },
+  {
+    "uploaded": "2019-10-01T02:13:48Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6334.21",
+    "asset": "DxWrapper-debug.zip",
+    "id": 15220727,
+    "path": "Stub/dsound.dll",
+    "sha256": "b3bf54c3a9fc9b75c116481766f7d4927d3c4a81657cfd13950b57ea48d3d355"
+  },
+  {
+    "uploaded": "2019-10-01T02:13:48Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6334.21",
+    "asset": "DxWrapper-debug.zip",
+    "id": 15220727,
+    "path": "dxwrapper.dll",
+    "sha256": "e11df9d5d76c59c3553644a2e8cfc601883bfd8c61d20ebd2655002256239988"
+  },
+  {
+    "uploaded": "2020-08-09T19:23:00Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6387.21",
+    "asset": "DxWrapper.zip",
+    "id": 23747941,
+    "path": "Stub/dsound.dll",
+    "sha256": "362b21e10ad1c206d00fd0b4e2244e1abb705862aa8ad4ec3306431bd6526618"
+  },
+  {
+    "uploaded": "2020-08-09T19:23:00Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6387.21",
+    "asset": "DxWrapper.zip",
+    "id": 23747941,
+    "path": "dxwrapper.dll",
+    "sha256": "65f43b8a65f1a8a93727cb189f3e65d37c3c9af5141b612788f80d9c350ff684"
+  },
+  {
+    "uploaded": "2020-08-09T19:35:12Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6387.21",
+    "asset": "DxWrapper-debug.zip",
+    "id": 23748035,
+    "path": "Stub/dsound.dll",
+    "sha256": "0bbf7f48fef42519006d00a30da1c3f007984bd79ccf054ce5a919e2242f7d1e"
+  },
+  {
+    "uploaded": "2020-08-09T19:35:12Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6387.21",
+    "asset": "DxWrapper-debug.zip",
+    "id": 23748035,
+    "path": "dxwrapper.dll",
+    "sha256": "60d92f4be8d4307ac2bb13e714e5cc3f068bc6bbc9ccf27258de3e326b8694c2"
+  },
+  {
+    "uploaded": "2020-09-29T10:55:49Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.30",
+    "asset": "dgVoodoo2_3.zip",
+    "id": 26316718,
+    "path": "MS/DDraw.dll",
+    "sha256": "9f263cf9ec0799542700fb4e4263d9b5365bd60caa0c33d67b78b692c7e39681"
+  },
+  {
+    "uploaded": "2020-09-29T10:59:14Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.31",
+    "asset": "dgVoodoo2_31.zip",
+    "id": 26316823,
+    "path": "MS/DDraw.dll",
+    "sha256": "78ecfb84b83efc5bed0f147e85f79f6c0f0a2e3f684b5b6b50f9d6c3cb393a61"
+  },
+  {
+    "uploaded": "2020-09-29T11:01:52Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.32",
+    "asset": "dgVoodoo2_32.zip",
+    "id": 26316888,
+    "path": "MS/DDraw.dll",
+    "sha256": "4608353abb0370a53df44021a6cb95b56143b5783f60a1108bdbc3862634ad94"
+  },
+  {
+    "uploaded": "2020-09-29T11:05:19Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.40",
+    "asset": "dgVoodoo2_4.zip",
+    "id": 26317009,
+    "path": "MS/DDraw.dll",
+    "sha256": "d40cdfe5cf0e27fa9655878a902d7fc2b85b12d5778d797825936e49e2fe5047"
+  },
+  {
+    "uploaded": "2020-09-29T11:08:29Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.41",
+    "asset": "dgVoodoo2_41.zip",
+    "id": 26317100,
+    "path": "MS/DDraw.dll",
+    "sha256": "b93593e73088aa205efd34dd7d18d315e178df95d6e6b27d044fd926b8b893e3"
+  },
+  {
+    "uploaded": "2020-09-29T11:10:03Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.42",
+    "asset": "dgVoodoo2_42.zip",
+    "id": 26317159,
+    "path": "MS/DDraw.dll",
+    "sha256": "482f2f2c271004761e213452f05f80cca3e07f9af543b804b6a7ce38e6b82c8c"
+  },
+  {
+    "uploaded": "2020-09-29T11:12:07Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.43",
+    "asset": "dgVoodoo2_43.zip",
+    "id": 26317226,
+    "path": "MS/DDraw.dll",
+    "sha256": "ea1ea87e1d0e81c7c42a0590a08d2a2fea922915daceb9f0178c5f2912fe9610"
+  },
+  {
+    "uploaded": "2020-09-29T11:13:47Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.44",
+    "asset": "dgVoodoo2_44.zip",
+    "id": 26317298,
+    "path": "MS/DDraw.dll",
+    "sha256": "e1e8edcc346dfbc92ca3c290cb9174135d1f9c20b5d88ae1b2935761952cfbb7"
+  },
+  {
+    "uploaded": "2020-09-29T11:17:27Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.45",
+    "asset": "dgVoodoo2_45.zip",
+    "id": 26317389,
+    "path": "MS/DDraw.dll",
+    "sha256": "2ea8252ed7f91f911eab024865458ce821c943ee502db197e3c8d57b82650b68"
+  },
+  {
+    "uploaded": "2020-09-29T11:19:49Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.50",
+    "asset": "dgVoodoo2_5.zip",
+    "id": 26317460,
+    "path": "MS/DDraw.dll",
+    "sha256": "7a5040da4e1624b9f90c6f6877dee9665e5fd2bd337900adfc8a416c55585fcc"
+  },
+  {
+    "uploaded": "2020-09-29T11:23:48Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.51",
+    "asset": "dgVoodoo2_51.zip",
+    "id": 26317626,
+    "path": "MS/DDraw.dll",
+    "sha256": "1d29718e966ec06c233f7b791f0030bfb921241ef8e9b99dbb14977dbeff59f3"
+  },
+  {
+    "uploaded": "2020-09-29T11:31:52Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.53",
+    "asset": "dgVoodoo2_53.zip",
+    "id": 26317893,
+    "path": "MS/DDraw.dll",
+    "sha256": "6035b806cd001f6c1ac967d1d0574ed52ed6d354b36b1426c052ac4167ae9c16"
+  },
+  {
+    "uploaded": "2020-09-29T11:39:59Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.55",
+    "asset": "dgVoodoo2_55.zip",
+    "id": 26318240,
+    "path": "MS/DDraw.dll",
+    "sha256": "10c7e2e373c40e256ef54c9a92c623ddca8188c8825c5683ace6241b8b014c5e"
+  },
+  {
+    "uploaded": "2020-09-29T11:58:04Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.63",
+    "asset": "dgVoodoo2_63.zip",
+    "id": 26318917,
+    "path": "MS/x86/DDraw.dll",
+    "sha256": "0ba5a6c4f645db6e1a96bb3e46f35f7a5293e9779b9d57bd7bdccc6444eae7f8"
+  },
+  {
+    "uploaded": "2020-09-29T11:58:06Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.63",
+    "asset": "dgVoodoo2_63_dbg.zip",
+    "id": 26318918,
+    "path": "MS/x86/DDraw.dll",
+    "sha256": "2b5eb468243be6a398be2fa490a029813ef5b5240306f5210af13e555f8619ef"
+  },
+  {
+    "uploaded": "2021-05-30T01:08:07Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6542.21",
+    "asset": "dxwrapper.zip",
+    "id": 37770580,
+    "path": "Stub/dsound.dll",
+    "sha256": "3bc7230d1a6023a8fc0ea52b18d7edda94fcb4c0ae3d178f6e1577d68a62bd19"
+  },
+  {
+    "uploaded": "2021-05-30T01:08:07Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6542.21",
+    "asset": "dxwrapper.zip",
+    "id": 37770580,
+    "path": "dxwrapper.dll",
+    "sha256": "96c443193bad8794ebf04738566e092f8b34ae4541cb2433fd0708d49edbe8fe"
+  },
+  {
+    "uploaded": "2021-05-30T01:08:13Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6542.21",
+    "asset": "dxwrapper-debug.zip",
+    "id": 37770581,
+    "path": "Stub/dsound.dll",
+    "sha256": "04ac4f2b1e78a0175f617152930a8267092ab3aa05f150ddccd3dd8ea397bb34"
+  },
+  {
+    "uploaded": "2021-05-30T01:08:13Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.0.6542.21",
+    "asset": "dxwrapper-debug.zip",
+    "id": 37770581,
+    "path": "dxwrapper.dll",
+    "sha256": "5b924140306728967aa2ff2506fea1e8cd60dc06f8056183c116094bd10bb665"
+  },
+  {
+    "uploaded": "2022-02-08T16:41:25Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v4.68",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 56189788,
+    "path": "dinput8.dll",
+    "sha256": "baba99929487b005bb9b168acfd852550055f22e5f1059c9032765209bb185e5"
+  },
+  {
+    "uploaded": "2022-03-17T12:21:34Z",
+    "repository": "icup321/ToyStory2Fix",
+    "release": "v1.0.0",
+    "asset": "Toy.Story.2.Fix.for.Star.Command.v1.0.0.zip",
+    "id": 59770012,
+    "path": "scripts/ToyStory2Fix.asi",
+    "sha256": "59ca4c8a8aefaaeb868429b49cb53a617b4b4b7ec51cad6398744a9cad615d51",
+    "defaults": {
+      "Allow32Bit": "true",
+      "FixFramerate": "true",
+      "IgnoreVRAM": "true",
+      "IncreaseRenderDistance": "true",
+      "SkipSplash": "true",
+      "Widescreen": "true"
+    }
+  },
+  {
+    "uploaded": "2022-11-27T21:50:20Z",
+    "repository": "AndetSTK/ToyStory2Fix",
+    "release": "1.0.0",
+    "asset": "ToyStory2Fix.zip",
+    "id": 86158432,
+    "path": "scripts/ToyStory2Fix.asi",
+    "sha256": "003c452e7da6fab999bf4e828eb022fc9fafa2c1fb40a413689428269f9100e4",
+    "defaults": {
+      "Allow32Bit": "true",
+      "DiskFix": "true",
+      "FixFramerate": "true",
+      "IgnoreVRAM": "true",
+      "IncreaseRenderDistance": "true",
+      "SkipSplash": "true",
+      "TextureFix": "true",
+      "Widescreen": "true",
+      "ZurgFix": "true"
+    }
+  },
+  {
+    "uploaded": "2022-12-01T07:59:38Z",
+    "repository": "AndetSTK/ToyStory2Fix",
+    "release": "1.0.1",
+    "asset": "ToyStory2Fix.zip",
+    "id": 86598241,
+    "path": "scripts/ToyStory2Fix.asi",
+    "sha256": "218de8097b3591046cf13daacd24b9528b33e3b53572164558d6c42454bece33",
+    "defaults": {
+      "Allow32Bit": "true",
+      "DiskFix": "true",
+      "FixFramerate": "true",
+      "IgnoreVRAM": "true",
+      "IncreaseRenderDistance": "true",
+      "SkipSplash": "true",
+      "TextureFix": "true",
+      "Widescreen": "true",
+      "ZurgFix": "true"
+    }
+  },
+  {
+    "uploaded": "2022-12-15T05:37:58Z",
+    "repository": "AndetSTK/ToyStory2Fix",
+    "release": "1.0.2",
+    "asset": "ToyStory2Fix.zip",
+    "id": 88272029,
+    "path": "scripts/ToyStory2Fix.asi",
+    "sha256": "db2724cffdb614949469ed522c3baab25d1fb682f0be52fe47533020434b7956",
+    "defaults": {
+      "Allow32Bit": "true",
+      "DiskFix": "true",
+      "FixFramerate": "true",
+      "IgnoreVRAM": "true",
+      "IncreaseRenderDistance": "true",
+      "SkipSplash": "true",
+      "TextureFix": "true",
+      "Widescreen": "true",
+      "ZurgFix": "true"
+    }
+  },
+  {
+    "uploaded": "2023-06-09T20:43:51Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "Win32-latest",
+    "asset": "dinput8.zip",
+    "id": 112074247,
+    "path": "dinput8.dll",
+    "sha256": "9fbf064ab9f6cb581d99a74121261ee111fc79230c45c51544b79f703ae63a73"
+  },
+  {
+    "uploaded": "2023-10-03T17:09:01Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.1.6900.22",
+    "asset": "dxwrapper.zip",
+    "id": 128871792,
+    "path": "Stub/dsound.dll",
+    "sha256": "cf9aacefc3eb1a604863a2ddadc167b60790f8fbd64084d941bb425646edfb67"
+  },
+  {
+    "uploaded": "2023-10-03T17:09:01Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.1.6900.22",
+    "asset": "dxwrapper.zip",
+    "id": 128871792,
+    "path": "dxwrapper.dll",
+    "sha256": "229418ba1fb86f3458243f0d7da85b8b5f4c6d9ee740e9ad277626ae50b7aa09"
+  },
+  {
+    "uploaded": "2023-10-03T17:13:31Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.1.6900.22",
+    "asset": "dxwrapper-Debug.zip",
+    "id": 128872589,
+    "path": "Stub/dsound.dll",
+    "sha256": "2448ee3f4e4cd056924523a6c445619309a0e55e42f40676a1d2126639688b5d"
+  },
+  {
+    "uploaded": "2023-10-03T17:13:31Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.1.6900.22",
+    "asset": "dxwrapper-Debug.zip",
+    "id": 128872589,
+    "path": "dxwrapper.dll",
+    "sha256": "1a09a8f1403fd8a27d0f1b3aad97b5f59d5ffdfd49ae1ec1784a7d89f130766c"
+  },
+  {
+    "uploaded": "2023-10-08T12:44:22Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v5.6",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 129599716,
+    "path": "dinput8.dll",
+    "sha256": "cabab176de147f16e7ef8b0a08e80419074131f100fb4fe30708e9b26b504183"
+  },
+  {
+    "uploaded": "2024-01-20T16:41:30Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v6.9.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 146739989,
+    "path": "dinput8.dll",
+    "sha256": "a51c630b2ea3d78ad55a330ea64d510c8c0737f620be65ad7503b61840d59e37"
+  },
+  {
+    "uploaded": "2024-02-01T13:29:36Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v7.0.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 149174726,
+    "path": "dinput8.dll",
+    "sha256": "fff360ba350d22a965d88ce936a856efb3ea05822fcfd8dc30b5d993510cab5c"
+  },
+  {
+    "uploaded": "2024-02-02T13:19:09Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v7.1.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 149396463,
+    "path": "dinput8.dll",
+    "sha256": "23700fb4d98ab79644aedc7d4ef01647d07c296e6c9ef09910ceaa372fd143c6"
+  },
+  {
+    "uploaded": "2024-04-11T03:14:34Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v7.2.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 161454331,
+    "path": "dinput8.dll",
+    "sha256": "f475d09f02845fddd19cf5c4fdedeedecca45d402594465e26152f5f2ec71e3c"
+  },
+  {
+    "uploaded": "2024-04-18T19:43:44Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.1.6900.22",
+    "asset": "dx8.binaries.zip",
+    "id": 162924157,
+    "path": "dxwrapper.dll",
+    "sha256": "229418ba1fb86f3458243f0d7da85b8b5f4c6d9ee740e9ad277626ae50b7aa09"
+  },
+  {
+    "uploaded": "2024-04-18T19:43:49Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.1.6900.22",
+    "asset": "dx7.binaries.zip",
+    "id": 162924171,
+    "path": "dxwrapper.dll",
+    "sha256": "229418ba1fb86f3458243f0d7da85b8b5f4c6d9ee740e9ad277626ae50b7aa09"
+  },
+  {
+    "uploaded": "2024-05-22T18:03:20Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v7.3.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 169465039,
+    "path": "dinput8.dll",
+    "sha256": "f3423e8cc7652f43040d1614cead00ed4299ea54cfda5fff0fffa271477c728f"
+  },
+  {
+    "uploaded": "2024-05-24T08:34:35Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v7.4.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 169823858,
+    "path": "dinput8.dll",
+    "sha256": "785fb89b3af54d8d02c75c967596d29c331c7655b3f6100198babc7cd5568e03"
+  },
+  {
+    "uploaded": "2024-05-31T14:26:50Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v7.5.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 171163615,
+    "path": "dinput8.dll",
+    "sha256": "8b577d8570c89c779b7b48a16d288e81c77a22cf2575a57011b3baacfb7b6e04"
+  },
+  {
+    "uploaded": "2024-07-01T09:25:10Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v7.6.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 176957489,
+    "path": "dinput8.dll",
+    "sha256": "5f43eff58e245b7b4b5d438d30b050313c52d169716730cfd5718720d2b0e9d1"
+  },
+  {
+    "uploaded": "2024-07-10T16:30:50Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v7.7.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 178805073,
+    "path": "dinput8.dll",
+    "sha256": "29fee0aa46414864ad1f65b2689b470bfb2cf2f09a94e2afd271e68f2e16743b"
+  },
+  {
+    "uploaded": "2024-09-17T00:08:07Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7200.25",
+    "asset": "dxwrapper.zip",
+    "id": 193042384,
+    "path": "Stub/dsound.dll",
+    "sha256": "50dcc63931d884292bef5f5615ed03034e357a5122d9e8b417b8d72dc56f96b7"
+  },
+  {
+    "uploaded": "2024-09-17T00:08:07Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7200.25",
+    "asset": "dxwrapper.zip",
+    "id": 193042384,
+    "path": "dxwrapper.dll",
+    "sha256": "e2066fbdef2d7de4421ff11edb44cf028c4ed03590f4b08da836264b47ba71c2"
+  },
+  {
+    "uploaded": "2024-09-17T00:08:18Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7200.25",
+    "asset": "dx7.binaries.zip",
+    "id": 193042415,
+    "path": "dxwrapper.dll",
+    "sha256": "df97dc03f2d123eafdcd12d3f4c1915ea170eba2e2225c0d2dcaf9eca46a1022"
+  },
+  {
+    "uploaded": "2024-09-17T00:08:25Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7200.25",
+    "asset": "dx8.binaries.zip",
+    "id": 193042438,
+    "path": "dxwrapper.dll",
+    "sha256": "d8e9a9f7475c99003fb7b7abc8a21737891ac57b807d1649f42f257f3824f6fa"
+  },
+  {
+    "uploaded": "2024-09-17T00:08:33Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7200.25",
+    "asset": "winxp.binaries.zip",
+    "id": 193042450,
+    "path": "Stub/dsound.dll",
+    "sha256": "9cd72d85d9370678f67bf462aa09d402582ed0206040743371045cf27f911383"
+  },
+  {
+    "uploaded": "2024-09-17T00:08:33Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7200.25",
+    "asset": "winxp.binaries.zip",
+    "id": 193042450,
+    "path": "dxwrapper.dll",
+    "sha256": "64661ba4c806def26dcaf68b1df38e421935d372951369ad25d37a5098a13ae7"
+  },
+  {
+    "uploaded": "2024-09-17T00:08:48Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7200.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 193042567,
+    "path": "Stub/dsound.dll",
+    "sha256": "3d8f45766e888b25a5944258d3a34065c2243ad78b034f3bade8b67090bdc4e2"
+  },
+  {
+    "uploaded": "2024-09-17T00:08:48Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7200.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 193042567,
+    "path": "dxwrapper.dll",
+    "sha256": "75555589f4ee610d3e32be0590e974a827b5a81ff045e5235e4402edfae6d59a"
+  },
+  {
+    "uploaded": "2024-10-04T20:49:58Z",
+    "repository": "libsdl-org/SDL",
+    "release": "preview-3.1.3",
+    "asset": "SDL3-3.1.3-win32-x86.zip",
+    "id": 196943613,
+    "path": "SDL3.dll",
+    "sha256": "85dff0fe01a4e599a34f2059580509ac80445b4e0087e79cbab010cb3334754e"
+  },
+  {
+    "uploaded": "2024-10-04T20:50:35Z",
+    "repository": "libsdl-org/SDL",
+    "release": "preview-3.1.3",
+    "asset": "SDL3-devel-3.1.3-mingw.zip",
+    "id": 196943670,
+    "path": "SDL3-3.1.3/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "3cfd7313e602cb1459939d5f77c69b9ec6f46472880908fb8f1b006f56ea8b8d"
+  },
+  {
+    "uploaded": "2024-10-04T20:50:36Z",
+    "repository": "libsdl-org/SDL",
+    "release": "preview-3.1.3",
+    "asset": "SDL3-devel-3.1.3-VC.zip",
+    "id": 196943673,
+    "path": "SDL3-3.1.3/lib/x86/SDL3.dll",
+    "sha256": "85dff0fe01a4e599a34f2059580509ac80445b4e0087e79cbab010cb3334754e"
+  },
+  {
+    "uploaded": "2024-11-02T03:18:59Z",
+    "repository": "libsdl-org/SDL",
+    "release": "preview-3.1.6",
+    "asset": "SDL3-3.1.6-win32-x86.zip",
+    "id": 203542618,
+    "path": "SDL3.dll",
+    "sha256": "e5d677606cb8263763c04a97c89f7a935f6de482d1717378100c547b1c9a748f"
+  },
+  {
+    "uploaded": "2024-11-02T03:19:22Z",
+    "repository": "libsdl-org/SDL",
+    "release": "preview-3.1.6",
+    "asset": "SDL3-devel-3.1.6-mingw.zip",
+    "id": 203542693,
+    "path": "SDL3-3.1.6/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "78f4a2e2dcb4e455c98b3d7771c88ce53aa208b18044182ef53a90fdcc23bcd7"
+  },
+  {
+    "uploaded": "2024-11-02T03:19:23Z",
+    "repository": "libsdl-org/SDL",
+    "release": "preview-3.1.6",
+    "asset": "SDL3-devel-3.1.6-VC.zip",
+    "id": 203542694,
+    "path": "SDL3-3.1.6/lib/x86/SDL3.dll",
+    "sha256": "e5d677606cb8263763c04a97c89f7a935f6de482d1717378100c547b1c9a748f"
+  },
+  {
+    "uploaded": "2024-11-06T02:07:13Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7300.25",
+    "asset": "dxwrapper.zip",
+    "id": 204430189,
+    "path": "Stub/dsound.dll",
+    "sha256": "cd4bf3f5ca392f0b93d0392ef773d3dad9f6b1bc3d8a5b34a953ba740ab72850"
+  },
+  {
+    "uploaded": "2024-11-06T02:07:13Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7300.25",
+    "asset": "dxwrapper.zip",
+    "id": 204430189,
+    "path": "dxwrapper.dll",
+    "sha256": "56890d04fc3e3e197c7c9ea6169d51e2f44e6c47e329b51faed450bcb5997d69"
+  },
+  {
+    "uploaded": "2024-11-06T02:12:17Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7300.25",
+    "asset": "dx7.games.zip",
+    "id": 204430783,
+    "path": "dxwrapper.dll",
+    "sha256": "56890d04fc3e3e197c7c9ea6169d51e2f44e6c47e329b51faed450bcb5997d69"
+  },
+  {
+    "uploaded": "2024-11-06T02:12:38Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7300.25",
+    "asset": "dx8.games.zip",
+    "id": 204430808,
+    "path": "dxwrapper.dll",
+    "sha256": "56890d04fc3e3e197c7c9ea6169d51e2f44e6c47e329b51faed450bcb5997d69"
+  },
+  {
+    "uploaded": "2024-11-06T02:13:05Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7300.25",
+    "asset": "dx9.games.zip",
+    "id": 204430851,
+    "path": "dxwrapper.dll",
+    "sha256": "56890d04fc3e3e197c7c9ea6169d51e2f44e6c47e329b51faed450bcb5997d69"
+  },
+  {
+    "uploaded": "2024-11-06T02:32:38Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7300.25",
+    "asset": "winxp.binaries.zip",
+    "id": 204433439,
+    "path": "Stub/dsound.dll",
+    "sha256": "f570815500be15920752b18f9abc66c1b1396600c06251fd3d58186385569bcd"
+  },
+  {
+    "uploaded": "2024-11-06T02:32:38Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7300.25",
+    "asset": "winxp.binaries.zip",
+    "id": 204433439,
+    "path": "dxwrapper.dll",
+    "sha256": "50123c032958de7bcf8489b81faab57a2cb43dae721436b0226eff145e4117d1"
+  },
+  {
+    "uploaded": "2024-11-06T02:32:53Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7300.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 204433452,
+    "path": "Stub/dsound.dll",
+    "sha256": "6739d82f177aa1c1cd8f3e99e983a7eb3be97c581694d3d16bd0f8c6fbc5269b"
+  },
+  {
+    "uploaded": "2024-11-06T02:32:53Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7300.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 204433452,
+    "path": "dxwrapper.dll",
+    "sha256": "ac04cf43b288756175e27ffdedf938c5d27b2b864d5eed5ba0dc7fdf2704bfb2"
+  },
+  {
+    "uploaded": "2024-12-14T07:18:29Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7400.25",
+    "asset": "dx7.games.zip",
+    "id": 213289266,
+    "path": "dxwrapper.dll",
+    "sha256": "82bcfb566a3dc573354dcccf8ed910fa17f4e278505dca9591dac7a9a72a6556"
+  },
+  {
+    "uploaded": "2024-12-14T07:18:49Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7400.25",
+    "asset": "dx8.games.zip",
+    "id": 213289304,
+    "path": "dxwrapper.dll",
+    "sha256": "82bcfb566a3dc573354dcccf8ed910fa17f4e278505dca9591dac7a9a72a6556"
+  },
+  {
+    "uploaded": "2024-12-14T07:19:08Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7400.25",
+    "asset": "dx9.games.zip",
+    "id": 213289343,
+    "path": "dxwrapper.dll",
+    "sha256": "82bcfb566a3dc573354dcccf8ed910fa17f4e278505dca9591dac7a9a72a6556"
+  },
+  {
+    "uploaded": "2024-12-14T07:19:38Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7400.25",
+    "asset": "dxwrapper.zip",
+    "id": 213289382,
+    "path": "Stub/dsound.dll",
+    "sha256": "ff0807675426c6794b08b403094701ff86e2744935b6f8efd6c1b68d5c40ecec"
+  },
+  {
+    "uploaded": "2024-12-14T07:19:38Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7400.25",
+    "asset": "dxwrapper.zip",
+    "id": 213289382,
+    "path": "dxwrapper.dll",
+    "sha256": "82bcfb566a3dc573354dcccf8ed910fa17f4e278505dca9591dac7a9a72a6556"
+  },
+  {
+    "uploaded": "2024-12-14T07:24:45Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7400.25",
+    "asset": "winxp.binaries.zip",
+    "id": 213290296,
+    "path": "Stub/dsound.dll",
+    "sha256": "08fc06e1cb758a652251a9e1016590a635b94ac77245b621fa1a190981d0e781"
+  },
+  {
+    "uploaded": "2024-12-14T07:24:45Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7400.25",
+    "asset": "winxp.binaries.zip",
+    "id": 213290296,
+    "path": "dxwrapper.dll",
+    "sha256": "69557c7bd4719460ca32e2e1688d1e5467e21c82d2420dbbe857ca4e40e2dd55"
+  },
+  {
+    "uploaded": "2024-12-14T07:25:33Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7400.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 213290354,
+    "path": "Stub/dsound.dll",
+    "sha256": "0280eb8ccbfb66d5c5e1b9b7cb634fe99043a7500b790dad67b6235b6b9641ea"
+  },
+  {
+    "uploaded": "2024-12-14T07:25:33Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7400.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 213290354,
+    "path": "dxwrapper.dll",
+    "sha256": "0f5d81d9ce13b0dd79252bc10427aac818c3c18c27b0ebbd6ea4a893ed0623e6"
+  },
+  {
+    "uploaded": "2025-01-07T11:56:59Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v7.8.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 218601411,
+    "path": "dinput8.dll",
+    "sha256": "61b4f6dd5983b975d87997ef3a2f530680e8fcba9136d4e9124dad91548b4b78"
+  },
+  {
+    "uploaded": "2025-01-08T01:43:22Z",
+    "repository": "libsdl-org/SDL",
+    "release": "preview-3.1.8",
+    "asset": "SDL3-3.1.8-win32-x86.zip",
+    "id": 218758306,
+    "path": "SDL3.dll",
+    "sha256": "67560f45462b516d721c2760b18ebed2ff9a57940087b6f87901510bdfa42255"
+  },
+  {
+    "uploaded": "2025-01-08T01:43:36Z",
+    "repository": "libsdl-org/SDL",
+    "release": "preview-3.1.8",
+    "asset": "SDL3-devel-3.1.8-mingw.zip",
+    "id": 218758357,
+    "path": "SDL3-3.1.8/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "f8043f5720aa671457aab2495571b522f7b0c5288172882b43e418eb5a7242b4"
+  },
+  {
+    "uploaded": "2025-01-08T01:43:37Z",
+    "repository": "libsdl-org/SDL",
+    "release": "preview-3.1.8",
+    "asset": "SDL3-devel-3.1.8-VC.zip",
+    "id": 218758359,
+    "path": "SDL3-3.1.8/lib/x86/SDL3.dll",
+    "sha256": "67560f45462b516d721c2760b18ebed2ff9a57940087b6f87901510bdfa42255"
+  },
+  {
+    "uploaded": "2025-01-16T19:31:09Z",
+    "repository": "libsdl-org/SDL",
+    "release": "prerelease-3.1.10",
+    "asset": "SDL3-3.1.10-win32-x86.zip",
+    "id": 220969486,
+    "path": "SDL3.dll",
+    "sha256": "bf27a6f0dcf5cc831c1c7850fc091407f00f18dc9ceec9fcc94b1622cdc23ff2"
+  },
+  {
+    "uploaded": "2025-01-16T19:32:06Z",
+    "repository": "libsdl-org/SDL",
+    "release": "prerelease-3.1.10",
+    "asset": "SDL3-devel-3.1.10-mingw.zip",
+    "id": 220969801,
+    "path": "SDL3-3.1.10/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "ed48c6aae185fad9ce9a1614eac1629b0465da07e5709786bc5dc1f010953ded"
+  },
+  {
+    "uploaded": "2025-01-16T19:32:07Z",
+    "repository": "libsdl-org/SDL",
+    "release": "prerelease-3.1.10",
+    "asset": "SDL3-devel-3.1.10-VC.zip",
+    "id": 220969802,
+    "path": "SDL3-3.1.10/lib/x86/SDL3.dll",
+    "sha256": "bf27a6f0dcf5cc831c1c7850fc091407f00f18dc9ceec9fcc94b1622cdc23ff2"
+  },
+  {
+    "uploaded": "2025-01-21T19:18:27Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.0",
+    "asset": "SDL3-3.2.0-win32-x86.zip",
+    "id": 222175462,
+    "path": "SDL3.dll",
+    "sha256": "d549ac994759839b573f7046d7c5b2a1fcae5921f3399bd87f15658ee0f446d7"
+  },
+  {
+    "uploaded": "2025-01-21T19:18:55Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.0",
+    "asset": "SDL3-devel-3.2.0-mingw.zip",
+    "id": 222175700,
+    "path": "SDL3-3.2.0/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "e82711490dfa47563683fa7f0df150c1f514febc914a8f00423e3314bb926de9"
+  },
+  {
+    "uploaded": "2025-01-21T19:18:56Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.0",
+    "asset": "SDL3-devel-3.2.0-VC.zip",
+    "id": 222175705,
+    "path": "SDL3-3.2.0/lib/x86/SDL3.dll",
+    "sha256": "d549ac994759839b573f7046d7c5b2a1fcae5921f3399bd87f15658ee0f446d7"
+  },
+  {
+    "uploaded": "2025-01-28T05:20:14Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7500.25",
+    "asset": "dx7.games.zip",
+    "id": 224169268,
+    "path": "dxwrapper.dll",
+    "sha256": "84ff47d8b7d53a9c4771bea10874efd05206cabd40ae07a7790f52fb58fe4e58"
+  },
+  {
+    "uploaded": "2025-01-28T05:20:48Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7500.25",
+    "asset": "dx8.games.zip",
+    "id": 224169433,
+    "path": "dxwrapper.dll",
+    "sha256": "84ff47d8b7d53a9c4771bea10874efd05206cabd40ae07a7790f52fb58fe4e58"
+  },
+  {
+    "uploaded": "2025-01-28T05:21:16Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7500.25",
+    "asset": "dx9.games.zip",
+    "id": 224169626,
+    "path": "dxwrapper.dll",
+    "sha256": "84ff47d8b7d53a9c4771bea10874efd05206cabd40ae07a7790f52fb58fe4e58"
+  },
+  {
+    "uploaded": "2025-01-28T05:22:00Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7500.25",
+    "asset": "winxp.binaries.zip",
+    "id": 224169909,
+    "path": "Stub/dsound.dll",
+    "sha256": "d1e6ccdf4970f75cb9c4da9f709bc812ba4b96f9178128dd6ccd1129578c40be"
+  },
+  {
+    "uploaded": "2025-01-28T05:22:00Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7500.25",
+    "asset": "winxp.binaries.zip",
+    "id": 224169909,
+    "path": "dxwrapper.dll",
+    "sha256": "c4b3d7e730927f25de7e60906b777c0ab2ab76f131392a3406975e49e9ee7922"
+  },
+  {
+    "uploaded": "2025-01-28T05:22:32Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7500.25",
+    "asset": "dxwrapper.zip",
+    "id": 224170073,
+    "path": "Stub/dsound.dll",
+    "sha256": "73e2b6447d4b23b10a543cc095f45be7fa2ca135f1bc2643ad2137b2c26722d1"
+  },
+  {
+    "uploaded": "2025-01-28T05:22:32Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7500.25",
+    "asset": "dxwrapper.zip",
+    "id": 224170073,
+    "path": "dxwrapper.dll",
+    "sha256": "84ff47d8b7d53a9c4771bea10874efd05206cabd40ae07a7790f52fb58fe4e58"
+  },
+  {
+    "uploaded": "2025-01-28T05:23:01Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7500.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 224170340,
+    "path": "Stub/dsound.dll",
+    "sha256": "ed4791dbffb65b8fed0eecb9bea6a1821749fc6f7d24e0bc7161cf533532e39d"
+  },
+  {
+    "uploaded": "2025-01-28T05:23:01Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.2.7500.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 224170340,
+    "path": "dxwrapper.dll",
+    "sha256": "a1ee079170db99a0f37d057ce32e790dde872d184ebf7bdace10baa1ad6896a4"
+  },
+  {
+    "uploaded": "2025-02-02T01:27:19Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.2",
+    "asset": "SDL3-3.2.2-win32-x86.zip",
+    "id": 225537047,
+    "path": "SDL3.dll",
+    "sha256": "43c8802ff9d2f22dba445b3e69e964e14e583e1e5c23ab2a148777621a0789dc"
+  },
+  {
+    "uploaded": "2025-02-02T01:28:22Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.2",
+    "asset": "SDL3-devel-3.2.2-mingw.zip",
+    "id": 225537324,
+    "path": "SDL3-3.2.2/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "fab7e88900fa6b799ded3c9099263707df46432e35deb243b8136e9892ab51d5"
+  },
+  {
+    "uploaded": "2025-02-02T01:28:23Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.2",
+    "asset": "SDL3-devel-3.2.2-VC.zip",
+    "id": 225537326,
+    "path": "SDL3-3.2.2/lib/x86/SDL3.dll",
+    "sha256": "43c8802ff9d2f22dba445b3e69e964e14e583e1e5c23ab2a148777621a0789dc"
+  },
+  {
+    "uploaded": "2025-02-07T00:36:29Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.4",
+    "asset": "SDL3-3.2.4-win32-x86.zip",
+    "id": 227020374,
+    "path": "SDL3.dll",
+    "sha256": "7cb2c1ce18cb8a0a302c3d03be2de6970cf5e7771f78f8be023efb2d6e1ed929"
+  },
+  {
+    "uploaded": "2025-02-07T00:36:50Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.4",
+    "asset": "SDL3-devel-3.2.4-VC.zip",
+    "id": 227020409,
+    "path": "SDL3-3.2.4/lib/x86/SDL3.dll",
+    "sha256": "7cb2c1ce18cb8a0a302c3d03be2de6970cf5e7771f78f8be023efb2d6e1ed929"
+  },
+  {
+    "uploaded": "2025-02-07T00:36:50Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.4",
+    "asset": "SDL3-devel-3.2.4-mingw.zip",
+    "id": 227020408,
+    "path": "SDL3-3.2.4/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "5494b3404ed555d31cee55256ca4ef737130054ff93e28579dc77efe71880635"
+  },
+  {
+    "uploaded": "2025-03-02T03:26:42Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.6",
+    "asset": "SDL3-3.2.6-win32-x86.zip",
+    "id": 233819484,
+    "path": "SDL3.dll",
+    "sha256": "938646df47e7828b16625f22e9927a781316c1f8129b5fc1a4a05bba1b8642a1"
+  },
+  {
+    "uploaded": "2025-03-02T03:27:05Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.6",
+    "asset": "SDL3-devel-3.2.6-mingw.zip",
+    "id": 233819605,
+    "path": "SDL3-3.2.6/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "1ed83fd1e1d4b1bc570d6b6901af55c203cdad01b3d5848a9ca9098691d00520"
+  },
+  {
+    "uploaded": "2025-03-02T03:27:06Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.6",
+    "asset": "SDL3-devel-3.2.6-VC.zip",
+    "id": 233819607,
+    "path": "SDL3-3.2.6/lib/x86/SDL3.dll",
+    "sha256": "938646df47e7828b16625f22e9927a781316c1f8129b5fc1a4a05bba1b8642a1"
+  },
+  {
+    "uploaded": "2025-03-04T23:04:38Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.8",
+    "asset": "SDL3-3.2.8-win32-x86.zip",
+    "id": 234653304,
+    "path": "SDL3.dll",
+    "sha256": "05a565598373de05155841eff34f37fc8324d72783ebb1ae45cab92d1d2c17cc"
+  },
+  {
+    "uploaded": "2025-03-04T23:05:10Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.8",
+    "asset": "SDL3-devel-3.2.8-VC.zip",
+    "id": 234653633,
+    "path": "SDL3-3.2.8/lib/x86/SDL3.dll",
+    "sha256": "05a565598373de05155841eff34f37fc8324d72783ebb1ae45cab92d1d2c17cc"
+  },
+  {
+    "uploaded": "2025-03-04T23:05:10Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.8",
+    "asset": "SDL3-devel-3.2.8-mingw.zip",
+    "id": 234653630,
+    "path": "SDL3-3.2.8/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "ac1746134967b71be9bb7ac7ec93b7e65631b4e44ecbc86331f8281afd72f4f8"
+  },
+  {
+    "uploaded": "2025-03-06T12:05:33Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v7.9.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 235115258,
+    "path": "dinput8.dll",
+    "sha256": "731c45b64b13e9553c53d11ad03c4b65bc0864929fbc81e1ba372d0a47e78bc0"
+  },
+  {
+    "uploaded": "2025-03-23T17:07:37Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v8.0.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 240070294,
+    "path": "dinput8.dll",
+    "sha256": "0c51db74f6e6d0c4289e01ab49757d0e96b8ed6be6339d2dc26bdb4a48f7f4d5"
+  },
+  {
+    "uploaded": "2025-03-25T05:02:29Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v8.1.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 240532035,
+    "path": "dinput8.dll",
+    "sha256": "c15c64f7e713b46323e5e3bcd685fd9a421b6b6045d8ff469b617ec49fbc703f"
+  },
+  {
+    "uploaded": "2025-03-26T15:14:56Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v8.2.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 240976826,
+    "path": "dinput8.dll",
+    "sha256": "92858e63788ef967961d7a41ee1a3051e845657a181430a00fd68d9db6942b7c"
+  },
+  {
+    "uploaded": "2025-03-31T20:51:12Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.10",
+    "asset": "SDL3-3.2.10-win32-x86.zip",
+    "id": 242397987,
+    "path": "SDL3.dll",
+    "sha256": "459ce0af05f19852f6c5555ed15a710a70025e7e07e443e9f3eb12e633a6f3c5"
+  },
+  {
+    "uploaded": "2025-03-31T20:51:31Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.10",
+    "asset": "SDL3-devel-3.2.10-VC.zip",
+    "id": 242398051,
+    "path": "SDL3-3.2.10/lib/x86/SDL3.dll",
+    "sha256": "459ce0af05f19852f6c5555ed15a710a70025e7e07e443e9f3eb12e633a6f3c5"
+  },
+  {
+    "uploaded": "2025-03-31T20:51:31Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.10",
+    "asset": "SDL3-devel-3.2.10-mingw.zip",
+    "id": 242398050,
+    "path": "SDL3-3.2.10/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "984b3c9f2027706d52f839fdc79a47066d578c0ce228e642d9b3ffc0d8c09ef6"
+  },
+  {
+    "uploaded": "2025-04-16T00:29:08Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.3.7700.25",
+    "asset": "dx7.games.zip",
+    "id": 246761382,
+    "path": "dxwrapper.dll",
+    "sha256": "6483cd7e7d84a0f65e89b4eb0c9d498036e649526a7c394d6aa05d0433c3b070"
+  },
+  {
+    "uploaded": "2025-04-16T00:29:37Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.3.7700.25",
+    "asset": "dx8.games.zip",
+    "id": 246761460,
+    "path": "dxwrapper.dll",
+    "sha256": "6483cd7e7d84a0f65e89b4eb0c9d498036e649526a7c394d6aa05d0433c3b070"
+  },
+  {
+    "uploaded": "2025-04-16T00:30:02Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.3.7700.25",
+    "asset": "dx9.games.zip",
+    "id": 246761527,
+    "path": "dxwrapper.dll",
+    "sha256": "6483cd7e7d84a0f65e89b4eb0c9d498036e649526a7c394d6aa05d0433c3b070"
+  },
+  {
+    "uploaded": "2025-04-16T00:30:50Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.3.7700.25",
+    "asset": "winxp.binaries.zip",
+    "id": 246761644,
+    "path": "Stub/dsound.dll",
+    "sha256": "29e5f4470e01f3301659b2980d16917948964ba3802289d66f0c0cd635aa246c"
+  },
+  {
+    "uploaded": "2025-04-16T00:30:50Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.3.7700.25",
+    "asset": "winxp.binaries.zip",
+    "id": 246761644,
+    "path": "dxwrapper.dll",
+    "sha256": "891116b2765360fd12b9835b28a76c0e42e78f3573f3322e88a203878d37a389"
+  },
+  {
+    "uploaded": "2025-04-16T00:31:22Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.3.7700.25",
+    "asset": "dxwrapper.zip",
+    "id": 246761732,
+    "path": "Stub/dsound.dll",
+    "sha256": "44d9b845ff96a0720edca1c2ff3fff8a4e113b60eb93503e1a4700fd77adf6f4"
+  },
+  {
+    "uploaded": "2025-04-16T00:31:22Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.3.7700.25",
+    "asset": "dxwrapper.zip",
+    "id": 246761732,
+    "path": "dxwrapper.dll",
+    "sha256": "6483cd7e7d84a0f65e89b4eb0c9d498036e649526a7c394d6aa05d0433c3b070"
+  },
+  {
+    "uploaded": "2025-04-16T00:32:00Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.3.7700.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 246761806,
+    "path": "Stub/dsound.dll",
+    "sha256": "8ce8aa586c3f8298dabbf154dd8b31f4f7bfb994ad8561dc90a49777b56d7535"
+  },
+  {
+    "uploaded": "2025-04-16T00:32:00Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.3.7700.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 246761806,
+    "path": "dxwrapper.dll",
+    "sha256": "6c7dca2c39140fb8f853ef513bd85472f61c83c5cb6294155386820a998134c3"
+  },
+  {
+    "uploaded": "2025-05-04T17:54:26Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.12",
+    "asset": "SDL3-3.2.12-win32-x86.zip",
+    "id": 251779476,
+    "path": "SDL3.dll",
+    "sha256": "8b88a263d8f4e957d1664878c860403e740a0cc190b13339029571aebdd6f18c"
+  },
+  {
+    "uploaded": "2025-05-04T17:54:50Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.12",
+    "asset": "SDL3-devel-3.2.12-mingw.zip",
+    "id": 251779518,
+    "path": "SDL3-3.2.12/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "c4bd7de31941fd4be5276904f391e19a59fce850cb327b47e07894d35693ca8c"
+  },
+  {
+    "uploaded": "2025-05-04T17:54:52Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.12",
+    "asset": "SDL3-devel-3.2.12-VC.zip",
+    "id": 251779529,
+    "path": "SDL3-3.2.12/lib/x86/SDL3.dll",
+    "sha256": "8b88a263d8f4e957d1664878c860403e740a0cc190b13339029571aebdd6f18c"
+  },
+  {
+    "uploaded": "2025-05-14T18:03:32Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.14",
+    "asset": "SDL3-3.2.14-win32-x86.zip",
+    "id": 254655455,
+    "path": "SDL3.dll",
+    "sha256": "c68977dfc08f64b7bc845d04bbb01eb534f4ad52f80d7fa126fb4731185bcb63"
+  },
+  {
+    "uploaded": "2025-05-14T18:06:55Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.14",
+    "asset": "SDL3-devel-3.2.14-mingw.zip",
+    "id": 254656140,
+    "path": "SDL3-3.2.14/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "59d851b4ca9c6548e732812c66cc3c362f7fafd1f8f592d4e2e614f04d5c8d6a"
+  },
+  {
+    "uploaded": "2025-05-14T18:06:56Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.14",
+    "asset": "SDL3-devel-3.2.14-VC.zip",
+    "id": 254656143,
+    "path": "SDL3-3.2.14/lib/x86/SDL3.dll",
+    "sha256": "c68977dfc08f64b7bc845d04bbb01eb534f4ad52f80d7fa126fb4731185bcb63"
+  },
+  {
+    "uploaded": "2025-06-02T22:54:33Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.16",
+    "asset": "SDL3-3.2.16-win32-x86.zip",
+    "id": 260364890,
+    "path": "SDL3.dll",
+    "sha256": "f518e3170fd062a0ee0a100edf1b179a6fec847f993ed6aae1370d171369b8c8"
+  },
+  {
+    "uploaded": "2025-06-02T22:54:45Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.16",
+    "asset": "SDL3-devel-3.2.16-VC.zip",
+    "id": 260364976,
+    "path": "SDL3-3.2.16/lib/x86/SDL3.dll",
+    "sha256": "f518e3170fd062a0ee0a100edf1b179a6fec847f993ed6aae1370d171369b8c8"
+  },
+  {
+    "uploaded": "2025-06-02T22:54:45Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.16",
+    "asset": "SDL3-devel-3.2.16-mingw.zip",
+    "id": 260364971,
+    "path": "SDL3-3.2.16/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "4a60897882f2a786f64e2f576ad6e80c2c83f5e5c017910bc7f2345f0e4e4416"
+  },
+  {
+    "uploaded": "2025-07-12T07:50:11Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v8.3.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 272227635,
+    "path": "dinput8.dll",
+    "sha256": "61567d98d96bba023302a3c78d77ba8f2cfbf098cead205577dfad4103c546cd"
+  },
+  {
+    "uploaded": "2025-07-14T18:43:22Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.18",
+    "asset": "SDL3-3.2.18-win32-x86.zip",
+    "id": 272810420,
+    "path": "SDL3.dll",
+    "sha256": "c10711de47ed9e23e06b020b11d4fb33bcc457388bfc1a5bd5933a8593afb55a"
+  },
+  {
+    "uploaded": "2025-07-14T18:43:38Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.18",
+    "asset": "SDL3-devel-3.2.18-mingw.zip",
+    "id": 272810456,
+    "path": "SDL3-3.2.18/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "feb02bad0c79ec8df392c9eb4da63e726f7a92b831bd15263ada3438974d83a7"
+  },
+  {
+    "uploaded": "2025-07-14T18:43:39Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.18",
+    "asset": "SDL3-devel-3.2.18-VC.zip",
+    "id": 272810458,
+    "path": "SDL3-3.2.18/lib/x86/SDL3.dll",
+    "sha256": "c10711de47ed9e23e06b020b11d4fb33bcc457388bfc1a5bd5933a8593afb55a"
+  },
+  {
+    "uploaded": "2025-07-28T00:23:57Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v8.4.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 276903425,
+    "path": "dinput8.dll",
+    "sha256": "e318f9f5155f71dfd2028d8ccd6c2cf46a09db37bec21d5a6b0817a89b35efb4"
+  },
+  {
+    "uploaded": "2025-07-28T12:01:31Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v8.5.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 277064108,
+    "path": "dinput8.dll",
+    "sha256": "23e7dad1ccf593f3062b4f9b103789cd3b1a2e74d2fef6f9fe8e0b2b5b95747d"
+  },
+  {
+    "uploaded": "2025-08-02T19:03:51Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v8.5.1",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 278776839,
+    "path": "dinput8.dll",
+    "sha256": "95ac7359935eaad66fbed827d39505d25a79b0cfcccd74e78f0bf37b684e1b49"
+  },
+  {
+    "uploaded": "2025-08-04T18:51:00Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.20",
+    "asset": "SDL3-3.2.20-win32-x86.zip",
+    "id": 279310107,
+    "path": "SDL3.dll",
+    "sha256": "6fa53944104fca5696241aed0dcf4805759c52e5ba28a906d0bde29d35f2e46f"
+  },
+  {
+    "uploaded": "2025-08-04T18:51:14Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.20",
+    "asset": "SDL3-devel-3.2.20-mingw.zip",
+    "id": 279310166,
+    "path": "SDL3-3.2.20/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "de72bbe741ae4a8ede15a364f6b1a4db567d24da50828fa32a3bb137ff1b102b"
+  },
+  {
+    "uploaded": "2025-08-04T18:51:16Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.20",
+    "asset": "SDL3-devel-3.2.20-VC.zip",
+    "id": 279310175,
+    "path": "SDL3-3.2.20/lib/x86/SDL3.dll",
+    "sha256": "6fa53944104fca5696241aed0dcf4805759c52e5ba28a906d0bde29d35f2e46f"
+  },
+  {
+    "uploaded": "2025-08-09T18:01:59Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v8.6.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 280946656,
+    "path": "dinput8.dll",
+    "sha256": "0f0c022cbea34bdd719b5b91a06bf3fc107ecb63ff5d92caa3ae5568223332bf"
+  },
+  {
+    "uploaded": "2025-08-13T21:14:49Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.4.7900.25",
+    "asset": "dx7.games.zip",
+    "id": 282269121,
+    "path": "dxwrapper.dll",
+    "sha256": "ca76bc2989fe07f1bfe65ecb8fc057766de5fa99563039171cd3c0cd1e1410f3"
+  },
+  {
+    "uploaded": "2025-08-13T21:15:15Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.4.7900.25",
+    "asset": "dx8.games.zip",
+    "id": 282269206,
+    "path": "dxwrapper.dll",
+    "sha256": "ca76bc2989fe07f1bfe65ecb8fc057766de5fa99563039171cd3c0cd1e1410f3"
+  },
+  {
+    "uploaded": "2025-08-13T21:15:41Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.4.7900.25",
+    "asset": "dx9.games.zip",
+    "id": 282269335,
+    "path": "dxwrapper.dll",
+    "sha256": "ca76bc2989fe07f1bfe65ecb8fc057766de5fa99563039171cd3c0cd1e1410f3"
+  },
+  {
+    "uploaded": "2025-08-13T21:16:38Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.4.7900.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 282269547,
+    "path": "Stub/dsound.dll",
+    "sha256": "2e0772f8365cb52ddfc3f941f8c68189444447ece4f18064395f587094301e63"
+  },
+  {
+    "uploaded": "2025-08-13T21:16:38Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.4.7900.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 282269547,
+    "path": "dxwrapper.dll",
+    "sha256": "f904e3773e25f072f2f4c7a6afed057b9e9484dcfdb5d63b26e2b8f34691eb41"
+  },
+  {
+    "uploaded": "2025-08-13T21:17:08Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.4.7900.25",
+    "asset": "dxwrapper.zip",
+    "id": 282269683,
+    "path": "Stub/dsound.dll",
+    "sha256": "8f942204e0c0ed772bbcb118328b5ebb5eb0e1f1f9d1cbed73f0ecd3d2db2e7c"
+  },
+  {
+    "uploaded": "2025-08-13T21:17:08Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.4.7900.25",
+    "asset": "dxwrapper.zip",
+    "id": 282269683,
+    "path": "dxwrapper.dll",
+    "sha256": "ca76bc2989fe07f1bfe65ecb8fc057766de5fa99563039171cd3c0cd1e1410f3"
+  },
+  {
+    "uploaded": "2025-08-13T21:17:54Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.4.7900.25",
+    "asset": "winxp.binaries.zip",
+    "id": 282269923,
+    "path": "Stub/dsound.dll",
+    "sha256": "8decf1138daf1baac301afc103be50ba5039225f3410c97d44d84645c9a0b848"
+  },
+  {
+    "uploaded": "2025-08-13T21:17:54Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.4.7900.25",
+    "asset": "winxp.binaries.zip",
+    "id": 282269923,
+    "path": "dxwrapper.dll",
+    "sha256": "7848a38002ae5e9a403c29fe273171efd87579497b5309667550454a6f81098e"
+  },
+  {
+    "uploaded": "2025-08-15T06:31:16Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v8.7.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 282753331,
+    "path": "dinput8.dll",
+    "sha256": "853c6389bcccc938da366a79b1a2d9d7b3ed96c536a710ec4ad2388a780021ae"
+  },
+  {
+    "uploaded": "2025-08-27T20:17:42Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v8.8.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 286876199,
+    "path": "dinput8.dll",
+    "sha256": "e88901e1881e72e3d2ecd32326c1250d6ebd31a38445988417bccedafff63654"
+  },
+  {
+    "uploaded": "2025-08-28T21:05:54Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v8.9.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 287266460,
+    "path": "dinput8.dll",
+    "sha256": "609dc4e02be60b1b3faa3d130a484705125d064d85d20c57dd31162f0c09eaf2"
+  },
+  {
+    "uploaded": "2025-08-30T11:17:11Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v9.0.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 287830081,
+    "path": "dinput8.dll",
+    "sha256": "f8a9852c0a26e356b095661f6b85079f6f95098558f5c3453d9a96fc8cceb28e"
+  },
+  {
+    "uploaded": "2025-09-01T22:16:11Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.22",
+    "asset": "SDL3-3.2.22-win32-x86.zip",
+    "id": 288555685,
+    "path": "SDL3.dll",
+    "sha256": "51ab4807d02e4b99c59e232df692f287d955538d3e685fa4e4930694b5b39c3f"
+  },
+  {
+    "uploaded": "2025-09-01T22:16:29Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.22",
+    "asset": "SDL3-devel-3.2.22-VC.zip",
+    "id": 288555752,
+    "path": "SDL3-3.2.22/lib/x86/SDL3.dll",
+    "sha256": "51ab4807d02e4b99c59e232df692f287d955538d3e685fa4e4930694b5b39c3f"
+  },
+  {
+    "uploaded": "2025-09-01T22:16:29Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.22",
+    "asset": "SDL3-devel-3.2.22-mingw.zip",
+    "id": 288555749,
+    "path": "SDL3-3.2.22/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "0f3ccbc02fdaa5483c511e77cd1b874d895b82c1011cf9d75fb27b4c7bb1b822"
+  },
+  {
+    "uploaded": "2025-10-02T18:33:46Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.24",
+    "asset": "SDL3-3.2.24-win32-x86.zip",
+    "id": 299826550,
+    "path": "SDL3.dll",
+    "sha256": "df7bfba112cfa703a66c670baa6eb2517dcdbf1248628f77d0f1b3401504a897"
+  },
+  {
+    "uploaded": "2025-10-02T18:34:00Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.24",
+    "asset": "SDL3-devel-3.2.24-mingw.zip",
+    "id": 299826711,
+    "path": "SDL3-3.2.24/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "28d30a0ede1e8f7950f55ea0ed7af039b3d869d212d1359cd2877b52ca29a5a1"
+  },
+  {
+    "uploaded": "2025-10-02T18:34:01Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.24",
+    "asset": "SDL3-devel-3.2.24-VC.zip",
+    "id": 299826716,
+    "path": "SDL3-3.2.24/lib/x86/SDL3.dll",
+    "sha256": "df7bfba112cfa703a66c670baa6eb2517dcdbf1248628f77d0f1b3401504a897"
+  },
+  {
+    "uploaded": "2025-10-23T22:50:10Z",
+    "repository": "libsdl-org/SDL",
+    "release": "preview-3.3.2",
+    "asset": "SDL3-3.3.2-win32-x86.zip",
+    "id": 307949271,
+    "path": "SDL3.dll",
+    "sha256": "2f8a9511988d97826db9201ea143dbac2ddf076e79ebf1e5657eff95ac209149"
+  },
+  {
+    "uploaded": "2025-10-23T22:50:32Z",
+    "repository": "libsdl-org/SDL",
+    "release": "preview-3.3.2",
+    "asset": "SDL3-devel-3.3.2-mingw.zip",
+    "id": 307949319,
+    "path": "SDL3-3.3.2/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "676492d937ba450a34a9dcedcab762c8f877d061ad3890017ed1f4911a2cfb71"
+  },
+  {
+    "uploaded": "2025-10-23T22:50:33Z",
+    "repository": "libsdl-org/SDL",
+    "release": "preview-3.3.2",
+    "asset": "SDL3-devel-3.3.2-VC.zip",
+    "id": 307949321,
+    "path": "SDL3-3.3.2/lib/x86/SDL3.dll",
+    "sha256": "2f8a9511988d97826db9201ea143dbac2ddf076e79ebf1e5657eff95ac209149"
+  },
+  {
+    "uploaded": "2025-10-24T20:37:05Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v9.1.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 308329964,
+    "path": "dinput8.dll",
+    "sha256": "cb6b411a7827c16f6299b0da8df36652d39dd4c8d8f9c9d9c35ab3c0ddd2b0f5"
+  },
+  {
+    "uploaded": "2025-10-30T17:15:12Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.26",
+    "asset": "SDL3-3.2.26-win32-x86.zip",
+    "id": 310603693,
+    "path": "SDL3.dll",
+    "sha256": "27b1f1539f2b1827903e4fcbc48419c1b21d5f5d1d1daacba786cd320cce94f4"
+  },
+  {
+    "uploaded": "2025-10-30T17:15:38Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.26",
+    "asset": "SDL3-devel-3.2.26-mingw.zip",
+    "id": 310603857,
+    "path": "SDL3-3.2.26/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "b4ac6c9864acb09106b807ff343f1f6ec3763750c62f82299fa16cc8fd4520f7"
+  },
+  {
+    "uploaded": "2025-10-30T17:15:39Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.26",
+    "asset": "SDL3-devel-3.2.26-VC.zip",
+    "id": 310603861,
+    "path": "SDL3-3.2.26/lib/x86/SDL3.dll",
+    "sha256": "27b1f1539f2b1827903e4fcbc48419c1b21d5f5d1d1daacba786cd320cce94f4"
+  },
+  {
+    "uploaded": "2025-10-30T22:55:58Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v0.2",
+    "asset": "d7vk-v0.2.zip",
+    "id": 310705707,
+    "path": "d7vk-v0.2/x32/ddraw.dll",
+    "sha256": "7c85ad000e25da24a2f57e3a661177dcf204cc01e9ef4bbf07074d3e3704aa04"
+  },
+  {
+    "uploaded": "2025-11-05T17:28:11Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v0.3",
+    "asset": "d7vk-v0.3.zip",
+    "id": 312936012,
+    "path": "d7vk-v0.3/x32/ddraw.dll",
+    "sha256": "6bb24a35a2b752765068457c3d901b1a94da7855e8742c51eb1262dce1d102af"
+  },
+  {
+    "uploaded": "2025-11-14T16:25:22Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v0.4",
+    "asset": "d7vk-v0.4.zip",
+    "id": 316458399,
+    "path": "d7vk-v0.4/x32/ddraw.dll",
+    "sha256": "c7bad130df4d20cb1ab8994952bc04a59c5dc0682a01dbf894b66266bf14ad20"
+  },
+  {
+    "uploaded": "2025-11-22T11:37:00Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v0.5",
+    "asset": "d7vk-v0.5.zip",
+    "id": 319578023,
+    "path": "d7vk-v0.5/x32/ddraw.dll",
+    "sha256": "1323440d283e742398795c855fee499cac6305cc52f78cb6d7f261a442c72fa0"
+  },
+  {
+    "uploaded": "2025-11-26T20:11:05Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v9.2.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 321198791,
+    "path": "dinput8.dll",
+    "sha256": "79eb1472b4ef6e8cde66cdc07bb14c75aa142a8158170b168dc3156b7e6c55a3"
+  },
+  {
+    "uploaded": "2025-11-27T15:36:43Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v9.3.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 321532331,
+    "path": "dinput8.dll",
+    "sha256": "a5a966d91170a11e7b727036958551700c8b515eb231fc652e06816d6da59862"
+  },
+  {
+    "uploaded": "2025-11-28T13:32:25Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v9.4.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 321879632,
+    "path": "dinput8.dll",
+    "sha256": "a15ce636eea7747fd8f3273e97d0f8b7eca20d44002c6895d82d5fec61116282"
+  },
+  {
+    "uploaded": "2025-12-02T20:59:40Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.28",
+    "asset": "SDL3-3.2.28-win32-x86.zip",
+    "id": 323549434,
+    "path": "SDL3.dll",
+    "sha256": "e13501ab7403d21ce76393a00334a210c2480567079906ce54336097e00650b1"
+  },
+  {
+    "uploaded": "2025-12-02T21:00:05Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.28",
+    "asset": "SDL3-devel-3.2.28-VC.zip",
+    "id": 323549500,
+    "path": "SDL3-3.2.28/lib/x86/SDL3.dll",
+    "sha256": "e13501ab7403d21ce76393a00334a210c2480567079906ce54336097e00650b1"
+  },
+  {
+    "uploaded": "2025-12-02T21:00:05Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.28",
+    "asset": "SDL3-devel-3.2.28-mingw.zip",
+    "id": 323549496,
+    "path": "SDL3-3.2.28/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "f859f4157ee85a32406b2148c7f19ca4b30ccfd09684a8a01ae9e6a1b78653b0"
+  },
+  {
+    "uploaded": "2025-12-05T19:25:52Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v0.6",
+    "asset": "d7vk-v0.6.zip",
+    "id": 324862810,
+    "path": "d7vk-v0.6/x32/ddraw.dll",
+    "sha256": "fd8c52a7ba7b695d35ba614f3cdaa37a981155b625d3b8c15f5142888b13c063"
+  },
+  {
+    "uploaded": "2025-12-07T17:28:46Z",
+    "repository": "libsdl-org/SDL",
+    "release": "prerelease-3.3.4",
+    "asset": "SDL3-3.3.4-win32-x86.zip",
+    "id": 325532479,
+    "path": "SDL3.dll",
+    "sha256": "31fe44d140b78783c826fa38bc5d9abae9828a6e53f8ac2fee66c4d94bc315fc"
+  },
+  {
+    "uploaded": "2025-12-07T17:29:02Z",
+    "repository": "libsdl-org/SDL",
+    "release": "prerelease-3.3.4",
+    "asset": "SDL3-devel-3.3.4-mingw.zip",
+    "id": 325532561,
+    "path": "SDL3-3.3.4/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "7c3f1969ddd856eae36634baa23eb8974c8b40758c727acfa9b25a7cb92dd6e1"
+  },
+  {
+    "uploaded": "2025-12-07T17:29:03Z",
+    "repository": "libsdl-org/SDL",
+    "release": "prerelease-3.3.4",
+    "asset": "SDL3-devel-3.3.4-VC.zip",
+    "id": 325532565,
+    "path": "SDL3-3.3.4/lib/x86/SDL3.dll",
+    "sha256": "31fe44d140b78783c826fa38bc5d9abae9828a6e53f8ac2fee66c4d94bc315fc"
+  },
+  {
+    "uploaded": "2025-12-11T15:23:52Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v1.0",
+    "asset": "d7vk-v1.0.zip",
+    "id": 327428394,
+    "path": "d7vk-v1.0/x32/ddraw.dll",
+    "sha256": "83c48b32db7ee3374242cece9124eb3aaa871b307ca805bbe9894ee1ec4e5dbb"
+  },
+  {
+    "uploaded": "2025-12-13T13:28:44Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v9.5.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 328220116,
+    "path": "dinput8.dll",
+    "sha256": "eb39275634e15cb95ad858424e16a100bb1f3d955ad0aaece8d82d962247ac56"
+  },
+  {
+    "uploaded": "2025-12-16T17:22:46Z",
+    "repository": "libsdl-org/SDL",
+    "release": "prerelease-3.3.6",
+    "asset": "SDL3-3.3.6-win32-x86.zip",
+    "id": 329427488,
+    "path": "SDL3.dll",
+    "sha256": "9aa4856eed9ff4e03c3a8c09bb3d4ce26f86911fd29b81afec9166971286d165"
+  },
+  {
+    "uploaded": "2025-12-16T17:22:59Z",
+    "repository": "libsdl-org/SDL",
+    "release": "prerelease-3.3.6",
+    "asset": "SDL3-devel-3.3.6-mingw.zip",
+    "id": 329427571,
+    "path": "SDL3-3.3.6/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "0173d5d859223a4f8fc4d8cabfe19cd2bf03ee91ed9c4d7f4b688ee170e2099b"
+  },
+  {
+    "uploaded": "2025-12-16T17:23:00Z",
+    "repository": "libsdl-org/SDL",
+    "release": "prerelease-3.3.6",
+    "asset": "SDL3-devel-3.3.6-VC.zip",
+    "id": 329427578,
+    "path": "SDL3-3.3.6/lib/x86/SDL3.dll",
+    "sha256": "9aa4856eed9ff4e03c3a8c09bb3d4ce26f86911fd29b81afec9166971286d165"
+  },
+  {
+    "uploaded": "2025-12-28T19:50:10Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v1.1",
+    "asset": "d7vk-v1.1.zip",
+    "id": 333838051,
+    "path": "d7vk-v1.1/x32/ddraw.dll",
+    "sha256": "236645f147bef7af392e73904419d671082895582f258836b57ad38a31a76c39"
+  },
+  {
+    "uploaded": "2026-01-01T01:44:53Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.30",
+    "asset": "SDL3-3.2.30-win32-x86.zip",
+    "id": 335042936,
+    "path": "SDL3.dll",
+    "sha256": "83a380b0b62ca337c94887a89f78c3b9bffbb1fdf3dd1b1081575187795262ea"
+  },
+  {
+    "uploaded": "2026-01-01T01:50:13Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.30",
+    "asset": "SDL3-devel-3.2.30-mingw.zip",
+    "id": 335044667,
+    "path": "SDL3-3.2.30/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "f927c4211ec01d7643ff821bfb3364df5e7c4f7d7436d05b561f6cc2a7d251ee"
+  },
+  {
+    "uploaded": "2026-01-01T01:50:14Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.2.30",
+    "asset": "SDL3-devel-3.2.30-VC.zip",
+    "id": 335044672,
+    "path": "SDL3-3.2.30/lib/x86/SDL3.dll",
+    "sha256": "83a380b0b62ca337c94887a89f78c3b9bffbb1fdf3dd1b1081575187795262ea"
+  },
+  {
+    "uploaded": "2026-01-01T02:15:30Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.0",
+    "asset": "SDL3-3.4.0-win32-x86.zip",
+    "id": 335053554,
+    "path": "SDL3.dll",
+    "sha256": "e299cfa2e035455eec92a5f8aae672acad1604025caa20fb12f931b99a2c2581"
+  },
+  {
+    "uploaded": "2026-01-01T02:15:55Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.0",
+    "asset": "SDL3-devel-3.4.0-mingw.zip",
+    "id": 335053679,
+    "path": "SDL3-3.4.0/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "690591f10bb7dbbec3701dc09c01ed055a5df62abce7a5faa282eaebd4081ef4"
+  },
+  {
+    "uploaded": "2026-01-01T02:15:56Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.0",
+    "asset": "SDL3-devel-3.4.0-VC.zip",
+    "id": 335053688,
+    "path": "SDL3-3.4.0/lib/x86/SDL3.dll",
+    "sha256": "e299cfa2e035455eec92a5f8aae672acad1604025caa20fb12f931b99a2c2581"
+  },
+  {
+    "uploaded": "2026-01-14T23:08:13Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v9.6.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 340656875,
+    "path": "dinput8.dll",
+    "sha256": "f2628134b646de920a328615b166147985e45a346c938ad5fb0d9cf06303dbb0"
+  },
+  {
+    "uploaded": "2026-01-15T11:22:23Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v1.2",
+    "asset": "d7vk-v1.2.zip",
+    "id": 340917604,
+    "path": "d7vk-v1.2/x32/ddraw.dll",
+    "sha256": "b14ee6701ddca7c7563653b8e78b3cbfbcd7d5bdae0e23c938ef52f703f25a64"
+  },
+  {
+    "uploaded": "2026-01-16T09:36:12Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v9.7.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 341394264,
+    "path": "dinput8.dll",
+    "sha256": "ad5d8d449ce305caf62cb17d8698ebf17e94f9120ee993d0dd85211dfe14f8dd"
+  },
+  {
+    "uploaded": "2026-01-20T01:35:25Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.5.8100.25",
+    "asset": "dx7.games.zip",
+    "id": 343044984,
+    "path": "dxwrapper.dll",
+    "sha256": "99fd0ca8f57f1c5d97005cda9db62b66ab487784cc06077d2dc957e138234aa0"
+  },
+  {
+    "uploaded": "2026-01-20T01:35:30Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.5.8100.25",
+    "asset": "dx8.games.zip",
+    "id": 343045034,
+    "path": "dxwrapper.dll",
+    "sha256": "99fd0ca8f57f1c5d97005cda9db62b66ab487784cc06077d2dc957e138234aa0"
+  },
+  {
+    "uploaded": "2026-01-20T01:35:38Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.5.8100.25",
+    "asset": "dx9.games.zip",
+    "id": 343045116,
+    "path": "dxwrapper.dll",
+    "sha256": "99fd0ca8f57f1c5d97005cda9db62b66ab487784cc06077d2dc957e138234aa0"
+  },
+  {
+    "uploaded": "2026-01-20T01:35:44Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.5.8100.25",
+    "asset": "dxwrapper.zip",
+    "id": 343045165,
+    "path": "Stub/dsound.dll",
+    "sha256": "12ec4de7324f1b985374e1baa31fd11fb269c733a602be7444172285ba27ef5d"
+  },
+  {
+    "uploaded": "2026-01-20T01:35:44Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.5.8100.25",
+    "asset": "dxwrapper.zip",
+    "id": 343045165,
+    "path": "dxwrapper.dll",
+    "sha256": "99fd0ca8f57f1c5d97005cda9db62b66ab487784cc06077d2dc957e138234aa0"
+  },
+  {
+    "uploaded": "2026-01-20T01:35:57Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.5.8100.25",
+    "asset": "winxp.binaries.zip",
+    "id": 343045296,
+    "path": "Stub/dsound.dll",
+    "sha256": "485fdad8fe44aa5a6f3227df8bcf447a9dcd637671f6424a10ec70e770afca26"
+  },
+  {
+    "uploaded": "2026-01-20T01:35:57Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.5.8100.25",
+    "asset": "winxp.binaries.zip",
+    "id": 343045296,
+    "path": "dxwrapper.dll",
+    "sha256": "9914393d5f71014f778de01b9f971d8e974950977d9c7f3fc7339771c13879fa"
+  },
+  {
+    "uploaded": "2026-01-20T01:41:22Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.5.8100.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 343048519,
+    "path": "Stub/dsound.dll",
+    "sha256": "be75c84980f3001010394e72deabc85437a5d29f7cc3063d613e76d724b3c113"
+  },
+  {
+    "uploaded": "2026-01-20T01:41:22Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.5.8100.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 343048519,
+    "path": "dxwrapper.dll",
+    "sha256": "fd2cec65eb5f3efe063790f72df0add2a721e8f2e234abaf64de813ec7b5f2de"
+  },
+  {
+    "uploaded": "2026-02-08T15:05:22Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v1.3",
+    "asset": "d7vk-v1.3.zip",
+    "id": 352630947,
+    "path": "d7vk-v1.3/x32/ddraw.dll",
+    "sha256": "50b41a22e02e18ad2a4c95bf56981523c19ffd553417761e282de0aa886b4af6"
+  },
+  {
+    "uploaded": "2026-02-21T00:17:52Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.2",
+    "asset": "SDL3-3.4.2-win32-x86.zip",
+    "id": 359449100,
+    "path": "SDL3.dll",
+    "sha256": "33dfa534c3ec4c63792b955c1769a534ccc03f10a7d564acb74b9d2f052c068a"
+  },
+  {
+    "uploaded": "2026-02-21T00:18:07Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.2",
+    "asset": "SDL3-devel-3.4.2-mingw.zip",
+    "id": 359449195,
+    "path": "SDL3-3.4.2/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "2a021c8294dc9d407a597d4474c08d6f98df27a4e165a5bd5f1b630727f3a0e7"
+  },
+  {
+    "uploaded": "2026-02-21T00:18:08Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.2",
+    "asset": "SDL3-devel-3.4.2-VC.zip",
+    "id": 359449215,
+    "path": "SDL3-3.4.2/lib/x86/SDL3.dll",
+    "sha256": "33dfa534c3ec4c63792b955c1769a534ccc03f10a7d564acb74b9d2f052c068a"
+  },
+  {
+    "uploaded": "2026-02-24T16:47:08Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v1.4",
+    "asset": "d7vk-v1.4.zip",
+    "id": 361559687,
+    "path": "d7vk-v1.4/x32/ddraw.dll",
+    "sha256": "842b8af6d734f1132151fcb3cb80a894ed6207ce0c85dc455a9a9723fa9a37b6"
+  },
+  {
+    "uploaded": "2026-03-11T13:01:56Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v1.5",
+    "asset": "d7vk-v1.5.zip",
+    "id": 371528489,
+    "path": "d7vk-v1.5/x32/ddraw.dll",
+    "sha256": "8d21699dce5f489b282dbc894bcd1c119c588da2b36f6c04992867fefcadf24f"
+  },
+  {
+    "uploaded": "2026-03-21T23:19:16Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.6.8300.25",
+    "asset": "dx7.games.zip",
+    "id": 378784199,
+    "path": "dxwrapper.dll",
+    "sha256": "65b5d4e3de58a0cd574c9680fbe76f542a89a6d31d02d64904b8c77cbd0a39f1"
+  },
+  {
+    "uploaded": "2026-03-21T23:19:34Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.6.8300.25",
+    "asset": "dx8.games.zip",
+    "id": 378784305,
+    "path": "dxwrapper.dll",
+    "sha256": "65b5d4e3de58a0cd574c9680fbe76f542a89a6d31d02d64904b8c77cbd0a39f1"
+  },
+  {
+    "uploaded": "2026-03-21T23:19:58Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.6.8300.25",
+    "asset": "dx9.games.zip",
+    "id": 378784476,
+    "path": "dxwrapper.dll",
+    "sha256": "65b5d4e3de58a0cd574c9680fbe76f542a89a6d31d02d64904b8c77cbd0a39f1"
+  },
+  {
+    "uploaded": "2026-03-21T23:20:35Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.6.8300.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 378784763,
+    "path": "Stub/dsound.dll",
+    "sha256": "c2a4b84ff78956bf2539e96a0562e982c18e7080f224c3cbf735c391fceb72b7"
+  },
+  {
+    "uploaded": "2026-03-21T23:20:35Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.6.8300.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 378784763,
+    "path": "dxwrapper.dll",
+    "sha256": "8a3fa41f1f084e68d560fa986708f79c660ab614420d91905b5cf8f184af8a6f"
+  },
+  {
+    "uploaded": "2026-03-21T23:21:13Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.6.8300.25",
+    "asset": "dxwrapper.zip",
+    "id": 378785191,
+    "path": "Stub/dsound.dll",
+    "sha256": "ce967cd718dc1e4268cd7cb518594f60130f7e3c065020268af2025dcba5e226"
+  },
+  {
+    "uploaded": "2026-03-21T23:21:13Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.6.8300.25",
+    "asset": "dxwrapper.zip",
+    "id": 378785191,
+    "path": "dxwrapper.dll",
+    "sha256": "65b5d4e3de58a0cd574c9680fbe76f542a89a6d31d02d64904b8c77cbd0a39f1"
+  },
+  {
+    "uploaded": "2026-03-21T23:23:48Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.6.8300.25",
+    "asset": "winxp.binaries.zip",
+    "id": 378787008,
+    "path": "Stub/dsound.dll",
+    "sha256": "e1a52bfa5c87a2c78e536a9581818b23db21dc134bd41a8571e922c135f24582"
+  },
+  {
+    "uploaded": "2026-03-21T23:23:48Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.6.8300.25",
+    "asset": "winxp.binaries.zip",
+    "id": 378787008,
+    "path": "dxwrapper.dll",
+    "sha256": "b76c19dba39053f83247fe6e774dfb1f1d5d699da75d5b3d7798708d91b12cc0"
+  },
+  {
+    "uploaded": "2026-03-22T20:15:30Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v1.6",
+    "asset": "d7vk-v1.6.zip",
+    "id": 379255575,
+    "path": "d7vk-v1.6/x32/ddraw.dll",
+    "sha256": "6c7a4006c47cc6df53b8dcfa4dd2598aea234e5416ae97d71f64529a19815e8a"
+  },
+  {
+    "uploaded": "2026-04-03T11:03:10Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v9.7.1",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 387808434,
+    "path": "dinput8.dll",
+    "sha256": "7675b24a2e408349c8a59b87e3ae8724ad8a89eff21c96a9c109650a3c1316e0"
+  },
+  {
+    "uploaded": "2026-04-04T00:05:12Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.4",
+    "asset": "SDL3-3.4.4-win32-x86.zip",
+    "id": 388309724,
+    "path": "SDL3.dll",
+    "sha256": "3e25a5c3ede3647ee9250e89da96374531d63984b228166f411570f731366dd7"
+  },
+  {
+    "uploaded": "2026-04-04T00:05:26Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.4",
+    "asset": "SDL3-devel-3.4.4-mingw.zip",
+    "id": 388309785,
+    "path": "SDL3-3.4.4/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "f8011078db10810a2fbbead8556fd2fe20f95ec0272dc3b1cc7b46295e09cb65"
+  },
+  {
+    "uploaded": "2026-04-04T00:05:27Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.4",
+    "asset": "SDL3-devel-3.4.4-VC.zip",
+    "id": 388309791,
+    "path": "SDL3-3.4.4/lib/x86/SDL3.dll",
+    "sha256": "3e25a5c3ede3647ee9250e89da96374531d63984b228166f411570f731366dd7"
+  },
+  {
+    "uploaded": "2026-04-11T12:03:22Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v1.7",
+    "asset": "d7vk-v1.7.zip",
+    "id": 394073396,
+    "path": "d7vk-v1.7/x32/ddraw.dll",
+    "sha256": "6ed66ede90d33db8fc3b65c687f799c60e460dea779034d00e3f7d0abb4b993d"
+  },
+  {
+    "uploaded": "2026-04-19T10:26:54Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v1.7.1",
+    "asset": "d7vk-v1.7.1.zip",
+    "id": 399886449,
+    "path": "d7vk-v1.7.1/x32/ddraw.dll",
+    "sha256": "d830d735972daeb33fecf015ba7f08eb07c3f596fde495023517f2c2cd0cfc74"
+  },
+  {
+    "uploaded": "2026-04-25T21:17:16Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v1.8",
+    "asset": "d7vk-v1.8.zip",
+    "id": 405517972,
+    "path": "d7vk-v1.8/x32/ddraw.dll",
+    "sha256": "5ec055ac9617d80e5ff41e19715a12f2bcd131af95b88b962032ae4b7a1f7d93"
+  },
+  {
+    "uploaded": "2026-05-01T17:25:24Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.6",
+    "asset": "SDL3-3.4.6-win32-x86.zip",
+    "id": 410005979,
+    "path": "SDL3.dll",
+    "sha256": "74850f907b4b55ca176085c751a55b9e2482059c3f0fb7958f387667e0ed2838"
+  },
+  {
+    "uploaded": "2026-05-01T17:25:45Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.6",
+    "asset": "SDL3-devel-3.4.6-mingw.zip",
+    "id": 410006097,
+    "path": "SDL3-3.4.6/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "af934fe0d7efe921b05e8db63949347767356cdeac19febeeecdcb9f93e6437c"
+  },
+  {
+    "uploaded": "2026-05-01T17:25:46Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.6",
+    "asset": "SDL3-devel-3.4.6-VC.zip",
+    "id": 410006101,
+    "path": "SDL3-3.4.6/lib/x86/SDL3.dll",
+    "sha256": "74850f907b4b55ca176085c751a55b9e2482059c3f0fb7958f387667e0ed2838"
+  },
+  {
+    "uploaded": "2026-05-02T02:39:33Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.8",
+    "asset": "SDL3-3.4.8-win32-x86.zip",
+    "id": 410279102,
+    "path": "SDL3.dll",
+    "sha256": "1ac8dd0e0cc6ddddaa10d8344393888c7812d4cb834bc967d000bbc56b53a273"
+  },
+  {
+    "uploaded": "2026-05-02T02:39:44Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.8",
+    "asset": "SDL3-devel-3.4.8-mingw.zip",
+    "id": 410279197,
+    "path": "SDL3-3.4.8/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "b9dd12f6403c598326c936b85c6f60e1405aa5cffd3ec3367ea9201602bf70dc"
+  },
+  {
+    "uploaded": "2026-05-02T02:39:45Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.8",
+    "asset": "SDL3-devel-3.4.8-VC.zip",
+    "id": 410279253,
+    "path": "SDL3-3.4.8/lib/x86/SDL3.dll",
+    "sha256": "1ac8dd0e0cc6ddddaa10d8344393888c7812d4cb834bc967d000bbc56b53a273"
+  },
+  {
+    "uploaded": "2026-05-06T22:22:32Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v1.9",
+    "asset": "d7vk-v1.9.zip",
+    "id": 413881363,
+    "path": "d7vk-v1.9/x32/ddraw.dll",
+    "sha256": "bce69d265d0a7d8530f385bddac1cb3bc936e91c709b64beee8345315c54314c"
+  },
+  {
+    "uploaded": "2026-05-08T03:32:40Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.7.8400.25",
+    "asset": "dx7.games.zip",
+    "id": 414940003,
+    "path": "dxwrapper.dll",
+    "sha256": "aaa7027e1b8c0c1dcb81d570d460409cea78b49f769737b7c4b69d7ee2451646"
+  },
+  {
+    "uploaded": "2026-05-08T03:33:12Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.7.8400.25",
+    "asset": "dx8.games.zip",
+    "id": 414940312,
+    "path": "dxwrapper.dll",
+    "sha256": "aaa7027e1b8c0c1dcb81d570d460409cea78b49f769737b7c4b69d7ee2451646"
+  },
+  {
+    "uploaded": "2026-05-08T03:33:46Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.7.8400.25",
+    "asset": "dx9.games.zip",
+    "id": 414940598,
+    "path": "dxwrapper.dll",
+    "sha256": "aaa7027e1b8c0c1dcb81d570d460409cea78b49f769737b7c4b69d7ee2451646"
+  },
+  {
+    "uploaded": "2026-05-08T03:35:30Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.7.8400.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 414941549,
+    "path": "Stub/dsound.dll",
+    "sha256": "b9dcfe3bd3cf33f23d76a86c969e45964b6deef9ac4c26e8d9ba9efca11ac737"
+  },
+  {
+    "uploaded": "2026-05-08T03:35:30Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.7.8400.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 414941549,
+    "path": "dxwrapper.dll",
+    "sha256": "f39ace6194a56a4617eedf574cc26e946d9ecf0867967926133eb6db52e08df1"
+  },
+  {
+    "uploaded": "2026-05-08T03:36:05Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.7.8400.25",
+    "asset": "dxwrapper.zip",
+    "id": 414941840,
+    "path": "Stub/dsound.dll",
+    "sha256": "d0a969fb4b83ac80bb2728d00f0a2c08cafc986f1d166f9b6d54e10217fd8246"
+  },
+  {
+    "uploaded": "2026-05-08T03:36:05Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.7.8400.25",
+    "asset": "dxwrapper.zip",
+    "id": 414941840,
+    "path": "dxwrapper.dll",
+    "sha256": "aaa7027e1b8c0c1dcb81d570d460409cea78b49f769737b7c4b69d7ee2451646"
+  },
+  {
+    "uploaded": "2026-05-08T03:38:42Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.7.8400.25",
+    "asset": "winxp.binaries.zip",
+    "id": 414943316,
+    "path": "Stub/dsound.dll",
+    "sha256": "3f2dcf7f75261250ef5a64676b81b6affdf525db578fb3f024687d5cdbd25f3f"
+  },
+  {
+    "uploaded": "2026-05-08T03:38:42Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.7.8400.25",
+    "asset": "winxp.binaries.zip",
+    "id": 414943316,
+    "path": "dxwrapper.dll",
+    "sha256": "de9074680fe6d2dbc536f3d0acac9d0b0750c9bc1d5fd456dd2d802b212fc2e1"
+  },
+  {
+    "uploaded": "2026-05-19T19:37:17Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v1.10",
+    "asset": "d7vk-v1.10.zip",
+    "id": 424469451,
+    "path": "d7vk-v1.10/x32/ddraw.dll",
+    "sha256": "cbb93e9ab3b83119a258d817280237f9db1c12cc504985dbf301744099e914dd"
+  },
+  {
+    "uploaded": "2026-05-31T18:09:41Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.10",
+    "asset": "SDL3-3.4.10-win32-x86.zip",
+    "id": 434599862,
+    "path": "SDL3.dll",
+    "sha256": "7f85f7c0fb1189050405acd39bd1e36a8f94fff5952c513497a9dcafcb86a9b0"
+  },
+  {
+    "uploaded": "2026-05-31T18:09:54Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.10",
+    "asset": "SDL3-devel-3.4.10-mingw.zip",
+    "id": 434600014,
+    "path": "SDL3-3.4.10/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "6f1e9657388af823e5b65c34570a62bf5096892fddcfa959eab1b93968982b41"
+  },
+  {
+    "uploaded": "2026-05-31T18:09:55Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.10",
+    "asset": "SDL3-devel-3.4.10-VC.zip",
+    "id": 434600016,
+    "path": "SDL3-3.4.10/lib/x86/SDL3.dll",
+    "sha256": "7f85f7c0fb1189050405acd39bd1e36a8f94fff5952c513497a9dcafcb86a9b0"
+  },
+  {
+    "uploaded": "2026-06-02T14:30:29Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v9.7.2",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 436295480,
+    "path": "dinput8.dll",
+    "sha256": "c7277e832f6f07af64903a99ecebab2936260cbf55eda70787c5d7b2d5b9fe60"
+  },
+  {
+    "uploaded": "2026-06-11T11:40:03Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v1.11",
+    "asset": "d7vk-v1.11.zip",
+    "id": 444644166,
+    "path": "d7vk-v1.11/x32/ddraw.dll",
+    "sha256": "0e232ec53155454644a5001b93ecaadb0bd5bbb2b453d4bf8d4abe66e991b444"
+  },
+  {
+    "uploaded": "2026-06-23T17:25:06Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.87.3",
+    "asset": "dgVoodoo2_87_3.zip",
+    "id": 455821351,
+    "path": "MS/arm64_chpe_x86/DDraw.dll",
+    "sha256": "d5365345e42a38c96852d565d8ceaa2a68be0256837e87505c0a69bcefd843ef"
+  },
+  {
+    "uploaded": "2026-06-23T17:25:06Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.87.3",
+    "asset": "dgVoodoo2_87_3.zip",
+    "id": 455821351,
+    "path": "MS/x86/DDraw.dll",
+    "sha256": "d977bddd66be64b23c60001d88f779e784e0fb48694147103ac57cf008247282"
+  },
+  {
+    "uploaded": "2026-06-23T17:25:10Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.87.3",
+    "asset": "dgVoodoo2_87_3_dbg.zip",
+    "id": 455821389,
+    "path": "MS/arm64_chpe_x86/DDraw.dll",
+    "sha256": "f90fe7e21645bc8158b7845c3f5cb3189b81f91a20b8fe920ddca36b4a19a009"
+  },
+  {
+    "uploaded": "2026-06-23T17:25:10Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.87.3",
+    "asset": "dgVoodoo2_87_3_dbg.zip",
+    "id": 455821389,
+    "path": "MS/x86/DDraw.dll",
+    "sha256": "549b7ed41dcd03b443dabb2c12a1bf29737658f10c2fdc8a9aa69c1055d81718"
+  },
+  {
+    "uploaded": "2026-07-01T16:54:56Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.12",
+    "asset": "SDL3-3.4.12-win32-x86.zip",
+    "id": 463444620,
+    "path": "SDL3.dll",
+    "sha256": "b24ea20fcf5257329cb1fee7da2441f950680a8734d354cd6c464a6e388ccf98"
+  },
+  {
+    "uploaded": "2026-07-01T16:55:15Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.12",
+    "asset": "SDL3-devel-3.4.12-mingw.zip",
+    "id": 463444944,
+    "path": "SDL3-3.4.12/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "9d35e7f0890481dff6d821cef4222387ee1bdbe8c31ecd99c01001f90d0e2077"
+  },
+  {
+    "uploaded": "2026-07-01T16:55:16Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.12",
+    "asset": "SDL3-devel-3.4.12-VC.zip",
+    "id": 463444953,
+    "path": "SDL3-3.4.12/lib/x86/SDL3.dll",
+    "sha256": "b24ea20fcf5257329cb1fee7da2441f950680a8734d354cd6c464a6e388ccf98"
+  },
+  {
+    "uploaded": "2026-07-05T20:00:47Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v1.12",
+    "asset": "d7vk-v1.12.zip",
+    "id": 467398062,
+    "path": "d7vk-v1.12/x32/ddraw.dll",
+    "sha256": "abd4e5c9e009249fd02e42d14483023e63e2fe6cbdc01b7097edba52a7fc42a6"
+  },
+  {
+    "uploaded": "2026-07-18T05:53:14Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v2.0",
+    "asset": "d7vk-v2.0.zip",
+    "id": 481206636,
+    "path": "d7vk-v2.0/x32/ddraw.dll",
+    "sha256": "290490f7601e458079029e765671f397958ce663f5001fc3ec16bc162d088ffb"
+  },
+  {
+    "uploaded": "2026-07-29T15:37:10Z",
+    "repository": "Juan-Antonio-Doe/ToyStory2Fix",
+    "release": "v1.0.0",
+    "asset": "ToyStory2Fix.zip",
+    "id": 494210737,
+    "path": "scripts/ToyStory2Fix.asi",
+    "sha256": "a59e5914bbcfc5dd7b14f479381461dbde14c7ecb84f55867f71e3641ea5fa58",
+    "defaults": {
+      "Allow32Bit": "true",
+      "DiskFix": "true",
+      "FixFramerate": "true",
+      "IgnoreVRAM": "true",
+      "IncreaseRenderDistance": "true",
+      "RenderDistanceValue": "SQRT_FLT_MAX",
+      "SkipSplash": "true",
+      "TextureFix": "true",
+      "Widescreen": "true",
+      "ZurgFix": "true"
+    }
+  },
+  {
+    "uploaded": "2026-08-03T22:18:03Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.14",
+    "asset": "SDL3-3.4.14-win32-x86.zip",
+    "id": 500597583,
+    "path": "SDL3.dll",
+    "sha256": "0ebae02e91f1997b39412f7f14f77b6131599a0f39db38bf782132c5bc47c63d"
+  },
+  {
+    "uploaded": "2026-08-03T22:18:20Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.14",
+    "asset": "SDL3-devel-3.4.14-mingw.zip",
+    "id": 500597702,
+    "path": "SDL3-3.4.14/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "93705f7e633f2af4c017f1302be55960ed01efe559029c359af3a5f0410b6ec9"
+  },
+  {
+    "uploaded": "2026-08-03T22:18:21Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.14",
+    "asset": "SDL3-devel-3.4.14-VC.zip",
+    "id": 500597703,
+    "path": "SDL3-3.4.14/lib/x86/SDL3.dll",
+    "sha256": "0ebae02e91f1997b39412f7f14f77b6131599a0f39db38bf782132c5bc47c63d"
+  },
+  {
+    "uploaded": "2026-08-14T11:45:09Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v9.7.3",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 514353255,
+    "path": "dinput8.dll",
+    "sha256": "3759fe08ddb71a10d007fe5f5617de6c0a1bce3fe0b90fbbfc8c51914b971cd1"
+  },
+  {
+    "uploaded": "2026-08-14T20:02:12Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v2.1",
+    "asset": "d7vk-v2.1.zip",
+    "id": 514855829,
+    "path": "d7vk-v2.1/x32/ddraw.dll",
+    "sha256": "608ca7e4060a37293ce1f9cfbc2fa2257ad1158be81e6f2dd8e51a44deae273f"
+  },
+  {
+    "uploaded": "2026-08-16T12:01:51Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v9.7.4",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 516768186,
+    "path": "dinput8.dll",
+    "sha256": "d5a059aa467a7a7127c8f6169f79fa63ff0f55986ee9eb2fd9a281bebf2aa2e6"
+  },
+  {
+    "uploaded": "2026-08-16T12:01:54Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v9.7.4",
+    "asset": "Ultimate-ASI-Loader-NoPDB.zip",
+    "id": 516768224,
+    "path": "dinput8.dll",
+    "sha256": "ec2f4824eca58dd40f425756a4a7cec77b8e381f21d11d7c846ec4b339b617ab"
+  },
+  {
+    "uploaded": "2026-08-22T23:59:05Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.8.8600.25",
+    "asset": "dx7.games.zip",
+    "id": 525585359,
+    "path": "dxwrapper.dll",
+    "sha256": "ec42e51cbb4408518d6348706557b18ef50a87485c8bfa1839c895123fa3295f"
+  },
+  {
+    "uploaded": "2026-08-22T23:59:38Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.8.8600.25",
+    "asset": "dx8.games.zip",
+    "id": 525585683,
+    "path": "dxwrapper.dll",
+    "sha256": "ec42e51cbb4408518d6348706557b18ef50a87485c8bfa1839c895123fa3295f"
+  },
+  {
+    "uploaded": "2026-08-23T00:00:11Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.8.8600.25",
+    "asset": "dx9.games.zip",
+    "id": 525585989,
+    "path": "dxwrapper.dll",
+    "sha256": "ec42e51cbb4408518d6348706557b18ef50a87485c8bfa1839c895123fa3295f"
+  },
+  {
+    "uploaded": "2026-08-23T00:01:06Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.8.8600.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 525586738,
+    "path": "dxwrapper.dll",
+    "sha256": "60baf770cddd3420a06b4a8076b32a9fc48c7654c6ab16f4b948576b519de423"
+  },
+  {
+    "uploaded": "2026-08-23T00:01:45Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.8.8600.25",
+    "asset": "dxwrapper.zip",
+    "id": 525587100,
+    "path": "Stub/dsound.dll",
+    "sha256": "7c843006f81983617a37f57d7fb615d23bda99860b71ab745f2b0cea6ab00474"
+  },
+  {
+    "uploaded": "2026-08-23T00:01:45Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.8.8600.25",
+    "asset": "dxwrapper.zip",
+    "id": 525587100,
+    "path": "dxwrapper.dll",
+    "sha256": "ec42e51cbb4408518d6348706557b18ef50a87485c8bfa1839c895123fa3295f"
+  },
+  {
+    "uploaded": "2026-08-23T00:04:26Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.8.8600.25",
+    "asset": "winxp.binaries.zip",
+    "id": 525588744,
+    "path": "Stub/dsound.dll",
+    "sha256": "aa3836a29e7620dd3713372f5ed20f2b20c80917ebc93422c22973704ba14a72"
+  },
+  {
+    "uploaded": "2026-08-23T00:04:26Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.8.8600.25",
+    "asset": "winxp.binaries.zip",
+    "id": 525588744,
+    "path": "dxwrapper.dll",
+    "sha256": "af9ff7c8e19a7960144e17bd865148c270895bbed57c82ed1af3bb6ce3c98fae"
+  },
+  {
+    "uploaded": "2026-08-28T17:24:23Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v2.2",
+    "asset": "d7vk-v2.2.zip",
+    "id": 534119511,
+    "path": "d7vk-v2.2/x32/ddraw.dll",
+    "sha256": "b6f2f4b64a72047742bd522a9ff0242446a42b9bb1a8e361b114e48f4c402f8a"
+  },
+  {
+    "uploaded": "2026-09-02T16:32:41Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.16",
+    "asset": "SDL3-3.4.16-win32-x86.zip",
+    "id": 541452137,
+    "path": "SDL3.dll",
+    "sha256": "47d508b4232cf9462096bdb6f613a330d9a94a7eb09c305fad073430c6531920"
+  },
+  {
+    "uploaded": "2026-09-02T16:32:56Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.16",
+    "asset": "SDL3-devel-3.4.16-VC.zip",
+    "id": 541452399,
+    "path": "SDL3-3.4.16/lib/x86/SDL3.dll",
+    "sha256": "47d508b4232cf9462096bdb6f613a330d9a94a7eb09c305fad073430c6531920"
+  },
+  {
+    "uploaded": "2026-09-02T16:32:56Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.16",
+    "asset": "SDL3-devel-3.4.16-mingw.zip",
+    "id": 541452384,
+    "path": "SDL3-3.4.16/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "a11c7db83cb704b634c97c979fd4b9ffadbcf2eb3d058d3407a155f11fd4ec0b"
+  },
+  {
+    "uploaded": "2026-09-02T18:55:34Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.87.4",
+    "asset": "dgVoodoo2_87_4.zip",
+    "id": 541617717,
+    "path": "MS/arm64_chpe_x86/DDraw.dll",
+    "sha256": "bbb785c123ad3e8058337718b696d2ca18e0ec2e60c5990b12ba37b1389ec8a6"
+  },
+  {
+    "uploaded": "2026-09-02T18:55:34Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.87.4",
+    "asset": "dgVoodoo2_87_4.zip",
+    "id": 541617717,
+    "path": "MS/x86/DDraw.dll",
+    "sha256": "f373087c5b78a123d8de9cc33e660a11e3a664b31924f897febaff689429c66b"
+  },
+  {
+    "uploaded": "2026-09-02T18:55:39Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.87.4",
+    "asset": "dgVoodoo2_87_4_dbg.zip",
+    "id": 541617801,
+    "path": "MS/arm64_chpe_x86/DDraw.dll",
+    "sha256": "40455c920d3c97635641755bf597536e8c03b406179f26d1dd6745af13e5706e"
+  },
+  {
+    "uploaded": "2026-09-02T18:55:39Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.87.4",
+    "asset": "dgVoodoo2_87_4_dbg.zip",
+    "id": 541617801,
+    "path": "MS/x86/DDraw.dll",
+    "sha256": "e21c6d05691a7b613421bef725ef7b4f7acb757221d1d65e75a45e3efc7e4bd1"
+  },
+  {
+    "uploaded": "2026-09-15T19:40:57Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.87.5",
+    "asset": "dgVoodoo2_87_5.zip",
+    "id": 566378798,
+    "path": "MS/arm64_chpe_x86/DDraw.dll",
+    "sha256": "baebd076a8e3898b8abc4a2635431aadf06ba4fd6319f59f70d0d89fb5090915"
+  },
+  {
+    "uploaded": "2026-09-15T19:40:57Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.87.5",
+    "asset": "dgVoodoo2_87_5.zip",
+    "id": 566378798,
+    "path": "MS/x86/DDraw.dll",
+    "sha256": "612a24408a090a3c6f3886557fa18034ee742e94ad0a40ebdf854d2816176c2e"
+  },
+  {
+    "uploaded": "2026-09-15T19:41:01Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.87.5",
+    "asset": "dgVoodoo2_87_5_dbg.zip",
+    "id": 566379035,
+    "path": "MS/arm64_chpe_x86/DDraw.dll",
+    "sha256": "d28c99b50aeaf051bdd67ad4fd42a63b94ba2dba0c2cececd4f606b0d7831160"
+  },
+  {
+    "uploaded": "2026-09-15T19:41:01Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.87.5",
+    "asset": "dgVoodoo2_87_5_dbg.zip",
+    "id": 566379035,
+    "path": "MS/x86/DDraw.dll",
+    "sha256": "8781306fbdcfaaff4c6d5c4141a2f3ab27c35b985bdbb0c4f3274b1d9c59ef1f"
+  },
+  {
+    "uploaded": "2026-09-29T10:17:57Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v2.3",
+    "asset": "d7vk-v2.3.zip",
+    "id": 597911506,
+    "path": "d7vk-v2.3/x32/ddraw.dll",
+    "sha256": "00211f2f9f8589845940973ad8195f08f5f724510a2b800566e31f7c170e9f34"
+  },
+  {
+    "uploaded": "2026-10-02T22:52:56Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.18",
+    "asset": "SDL3-3.4.18-win32-x86.zip",
+    "id": 606657165,
+    "path": "SDL3.dll",
+    "sha256": "c840a5106e7690379a6d328698d1531f42f1707e7f5baade32c64ddcef3b5e10"
+  },
+  {
+    "uploaded": "2026-10-02T22:53:08Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.18",
+    "asset": "SDL3-devel-3.4.18-mingw.zip",
+    "id": 606657726,
+    "path": "SDL3-3.4.18/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "28061ec6fa13060675bee34bc29e1b25e488b47ee82f614d71cf781f07a54c93"
+  },
+  {
+    "uploaded": "2026-10-02T22:53:09Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.18",
+    "asset": "SDL3-devel-3.4.18-VC.zip",
+    "id": 606657750,
+    "path": "SDL3-3.4.18/lib/x86/SDL3.dll",
+    "sha256": "c840a5106e7690379a6d328698d1531f42f1707e7f5baade32c64ddcef3b5e10"
+  },
+  {
+    "uploaded": "2026-10-04T14:49:01Z",
+    "repository": "grasmanek94/ToyStory2Fix",
+    "release": "version_1_0_0",
+    "asset": "ToyStory2Fix-grasmanek94.zip",
+    "id": 610020675,
+    "path": "scripts/ToyStory2Fix.asi",
+    "sha256": "c434025e75a03f0dd3182c166a024b8aa5053e2bbe58aede94c2b9e63fe692a0",
+    "defaults": {
+      "Allow32Bit": "true",
+      "DiskFix": "true",
+      "FixFramerate": "true",
+      "IgnoreVRAM": "true",
+      "IncreaseEnemyRenderDistance": "true",
+      "IncreaseRenderDistance": "true",
+      "InvertMouseX": "false",
+      "InvertMouseY": "true",
+      "MouseButtons": "true",
+      "MouseLook": "true",
+      "MouseSensitivity": "4.0",
+      "PortableGame": "false",
+      "RenderDistanceValue": "SQRT_FLT_MAX",
+      "SkipSplash": "true",
+      "TextureFix": "true",
+      "Widescreen": "true",
+      "ZurgFix": "true"
+    }
+  },
+  {
+    "uploaded": "2026-10-04T20:28:26Z",
+    "repository": "grasmanek94/ToyStory2Fix",
+    "release": "version_2_0_0",
+    "asset": "ToyStory2Fix-grasmanek94.zip",
+    "id": 610600035,
+    "path": "scripts/ToyStory2Fix.asi",
+    "sha256": "644b8f8833c19ddf9f234fe84c9d96fbaa7396f2f9a758235ab3978219252203",
+    "defaults": {
+      "Allow32Bit": "true",
+      "DiskFix": "true",
+      "FixFramerate": "true",
+      "FixHighResolution": "true",
+      "IgnoreVRAM": "true",
+      "IncreaseEnemyRenderDistance": "true",
+      "IncreaseObjectRenderDistance": "true",
+      "IncreaseRenderDistance": "true",
+      "InvertMouseX": "false",
+      "InvertMouseY": "true",
+      "MouseButtons": "true",
+      "MouseLook": "true",
+      "MouseSensitivity": "4.0",
+      "ObjectDrawDistance": "65536",
+      "PortableGame": "false",
+      "RenderDistanceValue": "SQRT_FLT_MAX",
+      "SkipSplash": "true",
+      "TextureFix": "true",
+      "Widescreen": "true",
+      "ZurgFix": "true"
+    }
+  },
+  {
+    "uploaded": "2026-10-04T23:27:27Z",
+    "repository": "grasmanek94/ToyStory2Fix",
+    "release": "version_3_0_0",
+    "asset": "ToyStory2Fix-grasmanek94.zip",
+    "id": 610928740,
+    "path": "scripts/ToyStory2Fix.asi",
+    "sha256": "da39aa268acc9273a8d357560372d869ff2c5cb32cab58ada0d70ac40dff6acf",
+    "defaults": {
+      "Allow32Bit": "true",
+      "DiskFix": "true",
+      "FixAltTab": "true",
+      "FixFramerate": "true",
+      "FixHighResolution": "true",
+      "IgnoreVRAM": "true",
+      "IncreaseEnemyRenderDistance": "true",
+      "IncreaseObjectRenderDistance": "true",
+      "IncreaseRenderDistance": "true",
+      "IncreaseSceneryRenderDistance": "true",
+      "InvertMouseX": "false",
+      "InvertMouseY": "true",
+      "MouseButtons": "true",
+      "MouseLook": "true",
+      "MouseSensitivity": "4.0",
+      "ObjectDrawDistance": "65536",
+      "PortableGame": "false",
+      "RenderDistanceValue": "SQRT_FLT_MAX",
+      "SkipSplash": "true",
+      "TextureFix": "true",
+      "Widescreen": "true",
+      "ZurgFix": "true"
+    }
+  },
+  {
+    "uploaded": "2026-10-12T23:17:35Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.9.8700.25",
+    "asset": "dx7.games.zip",
+    "id": 635262415,
+    "path": "dxwrapper.dll",
+    "sha256": "23a2889e0785a02f17f1ee764254bf22b937fc5bdc6ed6374201a9f50cc7b43d"
+  },
+  {
+    "uploaded": "2026-10-12T23:18:04Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.9.8700.25",
+    "asset": "dx8.games.zip",
+    "id": 635263542,
+    "path": "dxwrapper.dll",
+    "sha256": "23a2889e0785a02f17f1ee764254bf22b937fc5bdc6ed6374201a9f50cc7b43d"
+  },
+  {
+    "uploaded": "2026-10-12T23:21:07Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.9.8700.25",
+    "asset": "dx9.games.zip",
+    "id": 635269014,
+    "path": "dxwrapper.dll",
+    "sha256": "23a2889e0785a02f17f1ee764254bf22b937fc5bdc6ed6374201a9f50cc7b43d"
+  },
+  {
+    "uploaded": "2026-10-12T23:22:05Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.9.8700.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 635270499,
+    "path": "Stub/dsound.dll",
+    "sha256": "997c49f82161e33b6859e8437101470705d30f38c6796d984bd2cf6ca4e4995c"
+  },
+  {
+    "uploaded": "2026-10-12T23:22:05Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.9.8700.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 635270499,
+    "path": "dxwrapper.dll",
+    "sha256": "d3667fc5fb1f627b47b806cd79003200c6e1deb03d4b573cce01e3b83018f4d9"
+  },
+  {
+    "uploaded": "2026-10-12T23:22:45Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.9.8700.25",
+    "asset": "dxwrapper.zip",
+    "id": 635271805,
+    "path": "Stub/dsound.dll",
+    "sha256": "b8b878e29c2931d6a8d064665c4c93edb28a0105152e7247f8f543c1603985c3"
+  },
+  {
+    "uploaded": "2026-10-12T23:22:45Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.9.8700.25",
+    "asset": "dxwrapper.zip",
+    "id": 635271805,
+    "path": "dxwrapper.dll",
+    "sha256": "23a2889e0785a02f17f1ee764254bf22b937fc5bdc6ed6374201a9f50cc7b43d"
+  },
+  {
+    "uploaded": "2026-10-12T23:24:59Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.9.8700.25",
+    "asset": "winxp.binaries.zip",
+    "id": 635275790,
+    "path": "Stub/dsound.dll",
+    "sha256": "a27c5ab412aaef0ddc00312cee3ccacf135d0eec074a2467ffd1ebe8712e09ab"
+  },
+  {
+    "uploaded": "2026-10-12T23:24:59Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.9.8700.25",
+    "asset": "winxp.binaries.zip",
+    "id": 635275790,
+    "path": "dxwrapper.dll",
+    "sha256": "887ee3c7f14ec9fb0843c9affc9cbda0aee6a18b8d61aec16b776c39dbd4c407"
+  },
+  {
+    "uploaded": "2026-10-21T14:17:09Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.0.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 662741739,
+    "path": "dinput8.dll",
+    "sha256": "8ae9f3456a49129d6fb505423eeb51d3758f7b3292b76fdf198ea51fb1eaf808"
+  },
+  {
+    "uploaded": "2026-10-21T14:17:11Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.0.0",
+    "asset": "Ultimate-ASI-Loader-NoPDB.zip",
+    "id": 662741909,
+    "path": "dinput8.dll",
+    "sha256": "da7298408e8f6c5915c3bf9ced43af27c34d7d6bbfd8b672bc89ea214f133c06"
+  },
+  {
+    "uploaded": "2026-10-25T07:52:06Z",
+    "repository": "cheeseandcereal/ToyStory2Fix",
+    "release": "v1.2.0",
+    "asset": "ToyStory2Fix.zip",
+    "id": 674433354,
+    "path": "scripts/ToyStory2Fix.asi",
+    "sha256": "8b8e3af144d68560b211d46aa3fb28969fc3eaa9d569a4ca158c504fc9ded6f3",
+    "defaults": {
+      "DiskFix": "true",
+      "EnhancedControllerSupport": "true",
+      "FixFramerate": "true",
+      "Fullscreen": "true",
+      "IgnoreVRAM": "true",
+      "IncreaseRenderDistance": "true",
+      "ResolutionHeight": "auto",
+      "ResolutionWidth": "auto",
+      "SkipSplash": "true",
+      "TarmacCutsceneFix": "true",
+      "TextureFix": "true",
+      "UninvertCamera": "true",
+      "Widescreen": "true",
+      "ZurgFix": "true"
+    }
+  },
+  {
+    "uploaded": "2026-10-26T12:39:51Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.0.1",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 678127979,
+    "path": "dinput8.dll",
+    "sha256": "861f883c3c974384bf686e77cfbb136f7815d0219a8e63b67d2aa51fe36fdb5f"
+  },
+  {
+    "uploaded": "2026-10-26T12:39:54Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.0.1",
+    "asset": "Ultimate-ASI-Loader-NoPDB.zip",
+    "id": 678128100,
+    "path": "dinput8.dll",
+    "sha256": "8461bfd20d260087e76f9dbbaefb0bc237c44a83505b5a88cc9cb61404023e85"
+  },
+  {
+    "uploaded": "2026-10-26T19:50:43Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "2.87.6",
+    "asset": "dgVoodoo2_87_6.zip",
+    "id": 679276661,
+    "path": "MS/arm64_chpe_x86/DDraw.dll",
+    "sha256": "3a9c33911da835e551e3c2e56e0b0875adba60b2a24bd82375bf3e63512cf48c"
+  },
+  {
+    "uploaded": "2026-10-26T19:50:43Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "2.87.6",
+    "asset": "dgVoodoo2_87_6.zip",
+    "id": 679276661,
+    "path": "MS/x86/DDraw.dll",
+    "sha256": "f68cd82bfb585c9b6676c6282b0fac713c9567eae624bc991c5bcfe5881c7bef"
+  },
+  {
+    "uploaded": "2026-10-26T19:50:49Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "2.87.6",
+    "asset": "dgVoodoo2_87_6_dbg.zip",
+    "id": 679276995,
+    "path": "MS/arm64_chpe_x86/DDraw.dll",
+    "sha256": "e7b98ae5770d9479d92dd8cad06d4c665d12345c2af4d77f3cb856efc718fa91"
+  },
+  {
+    "uploaded": "2026-10-26T19:50:49Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "2.87.6",
+    "asset": "dgVoodoo2_87_6_dbg.zip",
+    "id": 679276995,
+    "path": "MS/x86/DDraw.dll",
+    "sha256": "b348598a1e95a2d664f516fddde6bc31786204d4f68dd3710514704a9385e30a"
+  },
+  {
+    "uploaded": "2026-10-27T10:49:22Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.0.2",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 681297409,
+    "path": "dinput8.dll",
+    "sha256": "63b465dbc1bf9c5ab4e33c3ccad099d9edb702f2c51587ac8d4f196497396437"
+  },
+  {
+    "uploaded": "2026-10-27T10:49:23Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.0.2",
+    "asset": "Ultimate-ASI-Loader-NoPDB.zip",
+    "id": 681297470,
+    "path": "dinput8.dll",
+    "sha256": "f0e76c41b6d96270b33dd8c0e27822a5efb631c839ec9a6671ab449f2fca28a1"
+  },
+  {
+    "uploaded": "2026-10-28T03:07:17Z",
+    "repository": "cheeseandcereal/ToyStory2Fix",
+    "release": "v1.3.0",
+    "asset": "ToyStory2Fix.zip",
+    "id": 683648683,
+    "path": "scripts/ToyStory2Fix.asi",
+    "sha256": "268fe8d439b03c5b7a7f2c84531f5fea44885c0be134e21d8522d359c9b2f431",
+    "defaults": {
+      "ConsistentAiportFans": "true",
+      "DiskFix": "true",
+      "EnhancedControllerSupport": "true",
+      "FixFramerate": "true",
+      "Fullscreen": "true",
+      "IgnoreVRAM": "true",
+      "IncreaseRenderDistance": "true",
+      "ResolutionHeight": "auto",
+      "ResolutionWidth": "auto",
+      "SkipSplash": "true",
+      "TarmacCutsceneFix": "true",
+      "TextureFix": "true",
+      "UninvertCamera": "true",
+      "Widescreen": "true",
+      "ZurgFix": "true"
+    }
+  },
+  {
+    "uploaded": "2026-10-28T21:22:04Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v2.4",
+    "asset": "d7vk-v2.4.zip",
+    "id": 686382001,
+    "path": "d7vk-v2.4/x32/ddraw.dll",
+    "sha256": "c6cd73c67d00cf611361ba62b6f7fee806a0d5602711a7bb948b549e318b08ac"
+  },
+  {
+    "uploaded": "2026-11-03T18:03:47Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.20",
+    "asset": "SDL3-3.4.20-win32-x86.zip",
+    "id": 706575403,
+    "path": "SDL3.dll",
+    "sha256": "6d7e653aa9c762ceda4fffc054a504dcce273e016eb9f1fe079b6409a058a9f7"
+  },
+  {
+    "uploaded": "2026-11-03T18:04:01Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.20",
+    "asset": "SDL3-devel-3.4.20-mingw.zip",
+    "id": 706576083,
+    "path": "SDL3-3.4.20/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "3b5ca86bd54fbad150599ba353619ebdc8ebd8a7671d7d6991c9544f1fcc16e2"
+  },
+  {
+    "uploaded": "2026-11-03T18:04:02Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.20",
+    "asset": "SDL3-devel-3.4.20-VC.zip",
+    "id": 706576117,
+    "path": "SDL3-3.4.20/lib/x86/SDL3.dll",
+    "sha256": "6d7e653aa9c762ceda4fffc054a504dcce273e016eb9f1fe079b6409a058a9f7"
+  },
+  {
+    "uploaded": "2026-11-08T18:43:12Z",
+    "repository": "cheeseandcereal/ToyStory2Fix",
+    "release": "v1.3.1",
+    "asset": "ToyStory2Fix.zip",
+    "id": 724854671,
+    "path": "scripts/ToyStory2Fix.asi",
+    "sha256": "569795cec8cdf78d371a84c9ea867187c42b1c5283f57536a19ff2ef1141f7ad",
+    "defaults": {
+      "ConsistentAiportFans": "true",
+      "DiskFix": "true",
+      "EnhancedControllerSupport": "true",
+      "FixFramerate": "true",
+      "Fullscreen": "true",
+      "IgnoreVRAM": "true",
+      "IncreaseRenderDistance": "true",
+      "ResolutionHeight": "auto",
+      "ResolutionWidth": "auto",
+      "SkipSplash": "true",
+      "TarmacCutsceneFix": "true",
+      "TextureFix": "true",
+      "UninvertCamera": "false",
+      "Widescreen": "true",
+      "ZurgFix": "true"
+    }
+  },
+  {
+    "uploaded": "2026-11-17T21:32:28Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.0.3",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 760714785,
+    "path": "dinput8.dll",
+    "sha256": "157f2cdc26a984175d95c3a64caec474381b83592fb168b93ad108d8156d98de"
+  },
+  {
+    "uploaded": "2026-11-17T21:32:30Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.0.3",
+    "asset": "Ultimate-ASI-Loader-NoPDB.zip",
+    "id": 760714880,
+    "path": "dinput8.dll",
+    "sha256": "dd369e099174d095ac62d049beadba14cf33eba310d90111b1966293341e79f5"
+  },
+  {
+    "uploaded": "2026-11-19T14:05:31Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.0.4",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 767921773,
+    "path": "dinput8.dll",
+    "sha256": "450304ba4f18646e43faeb6ca06962e76f1baf09860ec1a0a8751b1a4bee50d1"
+  },
+  {
+    "uploaded": "2026-11-19T14:05:33Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.0.4",
+    "asset": "Ultimate-ASI-Loader-NoPDB.zip",
+    "id": 767921843,
+    "path": "dinput8.dll",
+    "sha256": "73d6db0481af99b8481e8e6a685dd385e5a3e0e10518bfe97a993f7f368667eb"
+  },
+  {
+    "uploaded": "2026-11-23T21:58:06Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.0.5",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 784694539,
+    "path": "dinput8.dll",
+    "sha256": "fb4424b1927e447c64d097bd78db0ce5805ae1e4b28307cabdb92a037edcbefa"
+  },
+  {
+    "uploaded": "2026-11-23T21:58:08Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.0.5",
+    "asset": "Ultimate-ASI-Loader-NoPDB.zip",
+    "id": 784694615,
+    "path": "dinput8.dll",
+    "sha256": "9223bc8eb76e7a5c896806fbfb0433b1a29a36123c8d3034e76a820ceb858780"
+  },
+  {
+    "uploaded": "2026-11-23T21:58:38Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "Win32-latest",
+    "asset": "dsound-Win32.zip",
+    "id": 784695970,
+    "path": "dsound.dll",
+    "sha256": "fb4424b1927e447c64d097bd78db0ce5805ae1e4b28307cabdb92a037edcbefa"
+  },
+  {
+    "uploaded": "2026-11-23T21:58:39Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "Win32-latest",
+    "asset": "dinput8-Win32.zip",
+    "id": 784696030,
+    "path": "dinput8.dll",
+    "sha256": "fb4424b1927e447c64d097bd78db0ce5805ae1e4b28307cabdb92a037edcbefa"
+  },
+  {
+    "uploaded": "2026-11-30T19:13:02Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.1.0",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 814056652,
+    "path": "dinput8.dll",
+    "sha256": "05f1990645cc9485a787a402c0eb675b2853d5716435704a581cd786c1624752"
+  },
+  {
+    "uploaded": "2026-11-30T19:13:04Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.1.0",
+    "asset": "Ultimate-ASI-Loader-NoPDB.zip",
+    "id": 814056861,
+    "path": "dinput8.dll",
+    "sha256": "8ad504e4047ade8e7cd2915930b995830d944e3d4b5e80a70d630cfc990e2d4d"
+  },
+  {
+    "uploaded": "2026-12-01T16:45:54Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.22",
+    "asset": "SDL3-3.4.22-win32-x86.zip",
+    "id": 818308294,
+    "path": "SDL3.dll",
+    "sha256": "2aee8bc9b9dc4fdb00890013ab872dbdd4f04c2c474f9d6f96c116835d0d6ef8"
+  },
+  {
+    "uploaded": "2026-12-01T16:46:16Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.22",
+    "asset": "SDL3-devel-3.4.22-mingw.zip",
+    "id": 818309663,
+    "path": "SDL3-3.4.22/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "7edca2cb5de04f788dff650791f28d2f47c3e9dd55a8eaf847254a0a3dbbb13c"
+  },
+  {
+    "uploaded": "2026-12-01T16:46:17Z",
+    "repository": "libsdl-org/SDL",
+    "release": "release-3.4.22",
+    "asset": "SDL3-devel-3.4.22-VC.zip",
+    "id": 818309715,
+    "path": "SDL3-3.4.22/lib/x86/SDL3.dll",
+    "sha256": "2aee8bc9b9dc4fdb00890013ab872dbdd4f04c2c474f9d6f96c116835d0d6ef8"
+  },
+  {
+    "uploaded": "2026-12-03T10:20:12Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.1.1",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 826658801,
+    "path": "dinput8.dll",
+    "sha256": "bc45b675bebb6311a6a3c7ef9d9e0c6418bb4e84d6e85b3d0492cd2e009e09fc"
+  },
+  {
+    "uploaded": "2026-12-03T10:20:16Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.1.1",
+    "asset": "Ultimate-ASI-Loader-NoPDB.zip",
+    "id": 826658964,
+    "path": "dinput8.dll",
+    "sha256": "ee477305ca2f4c19bcba135feb9fb65f26021a3bfd4e6bfbc9dc70484702509e"
+  },
+  {
+    "uploaded": "2026-12-03T20:00:23Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.1.2",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 828805468,
+    "path": "dinput8.dll",
+    "sha256": "3115f3a46890e70d98614a4bae153392c4325f63ac9008e9b49f3fb6d0570b0d"
+  },
+  {
+    "uploaded": "2026-12-03T20:00:25Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.1.2",
+    "asset": "Ultimate-ASI-Loader-NoPDB.zip",
+    "id": 828805612,
+    "path": "dinput8.dll",
+    "sha256": "9b6aa2a6f651b1ebd73996ecfb0d05f707cafca4cc92902035779b53999bd03a"
+  },
+  {
+    "uploaded": "2026-12-03T20:00:56Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "Win32-latest",
+    "asset": "dsound-Win32.zip",
+    "id": 828807451,
+    "path": "dsound.dll",
+    "sha256": "3115f3a46890e70d98614a4bae153392c4325f63ac9008e9b49f3fb6d0570b0d"
+  },
+  {
+    "uploaded": "2026-12-03T20:00:57Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "Win32-latest",
+    "asset": "dinput8-Win32.zip",
+    "id": 828807511,
+    "path": "dinput8.dll",
+    "sha256": "3115f3a46890e70d98614a4bae153392c4325f63ac9008e9b49f3fb6d0570b0d"
+  },
+  {
+    "uploaded": "2026-12-05T16:40:38Z",
+    "repository": "WinterSnowfall/d7vk",
+    "release": "v2.5",
+    "asset": "d7vk-v2.5.zip",
+    "id": 837414823,
+    "path": "d7vk-v2.5/x32/ddraw.dll",
+    "sha256": "44ac0da4579d77107deb62a10e9ef8ad53e90c83e21499af4229b6a00a4e4245"
+  },
+  {
+    "uploaded": "2026-12-06T17:22:18Z",
+    "repository": "cheeseandcereal/ToyStory2Fix",
+    "release": "v2.0.0",
+    "asset": "ToyStory2Fix.zip",
+    "id": 841851650,
+    "path": "scripts/ToyStory2Fix.asi",
+    "sha256": "d30d27811b9461ef1a42139d0ae3787beff6800e12d4bbd7a1a8bb1468627383",
+    "defaults": {
+      "BindRightAnalogStickToCamera": "true",
+      "BypassRegistry": "true",
+      "CancelOpensSpecialPauseMenu": "false",
+      "ConsistentAiportFans": "true",
+      "ConveyorFix": "false",
+      "DiskFix": "true",
+      "EnemyCoinFix": "true",
+      "EnhancedControllerSupport": "true",
+      "FanFix": "true",
+      "FixFramerate": "true",
+      "Fullscreen": "true",
+      "GhostTokenFix": "true",
+      "IncreaseRenderDistance": "true",
+      "OriginalActivationRange": "true",
+      "ReduceLoads": "true",
+      "ResolutionHeight": "auto",
+      "ResolutionWidth": "auto",
+      "SkipCutscenes": "false",
+      "SkipSplash": "true",
+      "SlopeFix": "true",
+      "SpriteFix": "true",
+      "StartupVolume": "5",
+      "TarmacCutsceneFix": "true",
+      "TextureFix": "true",
+      "TiltingPlatformFix": "false",
+      "UncapTextureSize": "false",
+      "UninvertCamera": "false",
+      "ZurgFix": "true"
+    }
+  },
+  {
+    "uploaded": "2026-12-10T16:03:08Z",
+    "repository": "cheeseandcereal/ToyStory2Fix",
+    "release": "v2.0.1",
+    "asset": "ToyStory2Fix.zip",
+    "id": 861138505,
+    "path": "scripts/ToyStory2Fix.asi",
+    "sha256": "d6155ff8c78cdd3c57a4f6e3f76d12862c94eb0bc6e382dade6a7c2708ce6a05",
+    "defaults": {
+      "BindRightAnalogStickToCamera": "true",
+      "BypassRegistry": "true",
+      "CancelOpensSpecialPauseMenu": "false",
+      "ConsistentAiportFans": "true",
+      "ConveyorFix": "false",
+      "DiskFix": "true",
+      "EnemyCoinFix": "true",
+      "EnhancedControllerSupport": "true",
+      "FanFix": "true",
+      "FixFramerate": "true",
+      "Fullscreen": "true",
+      "GhostTokenFix": "true",
+      "IncreaseRenderDistance": "true",
+      "OriginalActivationRange": "true",
+      "ReduceLoads": "true",
+      "ResolutionHeight": "auto",
+      "ResolutionWidth": "auto",
+      "SkipCutscenes": "false",
+      "SkipSplash": "true",
+      "SlopeFix": "true",
+      "SpriteFix": "true",
+      "StartupVolume": "5",
+      "TarmacCutsceneFix": "true",
+      "TextureFix": "true",
+      "TiltingPlatformFix": "false",
+      "UncapTextureSize": "false",
+      "UninvertCamera": "false",
+      "ZurgFix": "true"
+    }
+  },
+  {
+    "uploaded": "2026-12-14T17:14:02Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.1.3",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 880800078,
+    "path": "dinput8.dll",
+    "sha256": "9f77e5fc7dcce8d34556a943191e43bf92386ed87eecc6e83423d143e83129f1"
+  },
+  {
+    "uploaded": "2026-12-14T17:14:04Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.1.3",
+    "asset": "Ultimate-ASI-Loader-NoPDB.zip",
+    "id": 880800214,
+    "path": "dinput8.dll",
+    "sha256": "018bbfb42feba335dda89a8ac2f733beab22b7f2e3a0cacce31053d50a258108"
+  },
+  {
+    "uploaded": "2026-12-14T17:14:42Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "Win32-latest",
+    "asset": "dsound-Win32.zip",
+    "id": 880803118,
+    "path": "dsound.dll",
+    "sha256": "9f77e5fc7dcce8d34556a943191e43bf92386ed87eecc6e83423d143e83129f1"
+  },
+  {
+    "uploaded": "2026-12-14T17:14:43Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "Win32-latest",
+    "asset": "dinput8-Win32.zip",
+    "id": 880803203,
+    "path": "dinput8.dll",
+    "sha256": "9f77e5fc7dcce8d34556a943191e43bf92386ed87eecc6e83423d143e83129f1"
+  },
+  {
+    "uploaded": "2026-12-16T08:45:33Z",
+    "repository": "cheeseandcereal/ToyStory2Fix",
+    "release": "v2.1.0",
+    "asset": "ToyStory2Fix.zip",
+    "id": 889522802,
+    "path": "scripts/ToyStory2Fix.asi",
+    "sha256": "4c6d24bf54bcbcf2e63a7c100092ab25c2ca01627b8d9fc43e10e90f483cbcc0",
+    "defaults": {
+      "BypassRegistry": "true",
+      "CancelOpensSpecialPauseMenu": "false",
+      "ConsistentAiportFans": "true",
+      "ControllerVibration": "true",
+      "ConveyorFix": "false",
+      "DiskFix": "true",
+      "EnemyCoinFix": "true",
+      "EnhancedControllerSupport": "true",
+      "FanFix": "true",
+      "FixFramerate": "true",
+      "Fullscreen": "true",
+      "GhostTokenFix": "true",
+      "IncreaseRenderDistance": "true",
+      "OriginalActivationRange": "true",
+      "ReduceLoads": "true",
+      "ResolutionHeight": "auto",
+      "ResolutionWidth": "auto",
+      "SkipCutscenes": "false",
+      "SkipSplash": "true",
+      "SlopeFix": "true",
+      "SpriteFix": "true",
+      "StartupVolume": "5",
+      "TarmacCutsceneFix": "true",
+      "TextureFix": "true",
+      "TiltingPlatformFix": "false",
+      "UncapTextureSize": "false",
+      "UninvertCamera": "false",
+      "ZurgFix": "true"
+    }
+  },
+  {
+    "uploaded": "2026-12-17T21:34:20Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.10.8800.25",
+    "asset": "dx7.games.zip",
+    "id": 897939344,
+    "path": "dxwrapper.dll",
+    "sha256": "4c095be9002097fcf96a8e79f13963ad7c79cd24dc8c105500072e7b75c3ab04"
+  },
+  {
+    "uploaded": "2026-12-17T21:34:49Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.10.8800.25",
+    "asset": "dx8.games.zip",
+    "id": 897941006,
+    "path": "dxwrapper.dll",
+    "sha256": "4c095be9002097fcf96a8e79f13963ad7c79cd24dc8c105500072e7b75c3ab04"
+  },
+  {
+    "uploaded": "2026-12-17T21:35:07Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.10.8800.25",
+    "asset": "dx9.games.zip",
+    "id": 897941987,
+    "path": "dxwrapper.dll",
+    "sha256": "4c095be9002097fcf96a8e79f13963ad7c79cd24dc8c105500072e7b75c3ab04"
+  },
+  {
+    "uploaded": "2026-12-17T21:35:53Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.10.8800.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 897944953,
+    "path": "Stub/dsound.dll",
+    "sha256": "1da7c4e0440cc007a9e71aefc5584d28199573894b45eebc3f84c5d38875e273"
+  },
+  {
+    "uploaded": "2026-12-17T21:35:53Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.10.8800.25",
+    "asset": "dxwrapper.debug.zip",
+    "id": 897944953,
+    "path": "dxwrapper.dll",
+    "sha256": "ce8a8439c4cde55bae9f9eb86676f0e03ac584540e312919575926f76b4ac78a"
+  },
+  {
+    "uploaded": "2026-12-17T21:36:27Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.10.8800.25",
+    "asset": "dxwrapper.zip",
+    "id": 897947572,
+    "path": "Stub/dsound.dll",
+    "sha256": "09162a4bfc040f80f7c19ae62ad0459279b8e5a9eb355f525f38bc273ea26ddf"
+  },
+  {
+    "uploaded": "2026-12-17T21:36:27Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.10.8800.25",
+    "asset": "dxwrapper.zip",
+    "id": 897947572,
+    "path": "dxwrapper.dll",
+    "sha256": "4c095be9002097fcf96a8e79f13963ad7c79cd24dc8c105500072e7b75c3ab04"
+  },
+  {
+    "uploaded": "2026-12-17T21:38:53Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.10.8800.25",
+    "asset": "winxp.binaries.zip",
+    "id": 897957014,
+    "path": "Stub/dsound.dll",
+    "sha256": "5d1f14d98dd9f54660efff7ad24201e759d85d7b7dcb57849cddfcc4b17bd9d1"
+  },
+  {
+    "uploaded": "2026-12-17T21:38:53Z",
+    "repository": "elishacloud/dxwrapper",
+    "release": "v1.10.8800.25",
+    "asset": "winxp.binaries.zip",
+    "id": 897957014,
+    "path": "dxwrapper.dll",
+    "sha256": "748f20e140784203a41716d6117ef7fb20fa06461b213f6cdb2e7c5c9098f6ef"
+  },
+  {
+    "uploaded": "2026-12-18T18:26:40Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.87.8",
+    "asset": "dgVoodoo2_87_8.zip",
+    "id": 902441576,
+    "path": "MS/arm64_chpe_x86/DDraw.dll",
+    "sha256": "37e4d37e9e48dd4ac3c91e39517ee86a83a0cdcd5a9004c2b138ca0c46341b70"
+  },
+  {
+    "uploaded": "2026-12-18T18:26:40Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.87.8",
+    "asset": "dgVoodoo2_87_8.zip",
+    "id": 902441576,
+    "path": "MS/x86/DDraw.dll",
+    "sha256": "3ca5e2ea7cbcb9565d9d6a4bb4030c83c06170052a9b4f3552274c5360024ab7"
+  },
+  {
+    "uploaded": "2026-12-18T18:26:47Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.87.8",
+    "asset": "dgVoodoo2_87_8_dbg.zip",
+    "id": 902442008,
+    "path": "MS/arm64_chpe_x86/DDraw.dll",
+    "sha256": "463dee5fa4b451df11f6fb121360916ff2751983a78f050957a4ff347d53ef1a"
+  },
+  {
+    "uploaded": "2026-12-18T18:26:47Z",
+    "repository": "dege-diosg/dgVoodoo2",
+    "release": "v2.87.8",
+    "asset": "dgVoodoo2_87_8_dbg.zip",
+    "id": 902442008,
+    "path": "MS/x86/DDraw.dll",
+    "sha256": "7438ec0a7a6802a8e3b97e1edb0f64ab705a15acda3ba780fd3e898109daeb28"
+  },
+  {
+    "uploaded": "2026-12-19T15:18:15Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.1.4",
+    "asset": "Ultimate-ASI-Loader.zip",
+    "id": 906484086,
+    "path": "dinput8.dll",
+    "sha256": "7212baab459e5bd9b648f03afa11d29869a71d8a1578e679f7479ca0bcbd83fa"
+  },
+  {
+    "uploaded": "2026-12-19T15:18:17Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "v10.1.4",
+    "asset": "Ultimate-ASI-Loader-NoPDB.zip",
+    "id": 906484233,
+    "path": "dinput8.dll",
+    "sha256": "6598cf099c473621789a2553fe3dbcd892981755144ede5a1bbeb8678ac2e844"
+  },
+  {
+    "uploaded": "2026-12-19T15:18:56Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "Win32-latest",
+    "asset": "dsound-Win32.zip",
+    "id": 906486542,
+    "path": "dsound.dll",
+    "sha256": "7212baab459e5bd9b648f03afa11d29869a71d8a1578e679f7479ca0bcbd83fa"
+  },
+  {
+    "uploaded": "2026-12-19T15:18:57Z",
+    "repository": "ThirteenAG/Ultimate-ASI-Loader",
+    "release": "Win32-latest",
+    "asset": "dinput8-Win32.zip",
+    "id": 906486603,
+    "path": "dinput8.dll",
+    "sha256": "7212baab459e5bd9b648f03afa11d29869a71d8a1578e679f7479ca0bcbd83fa"
+  },
+  {
+    "uploaded": "2026-12-19T17:35:44Z",
+    "repository": "libsdl-org/SDL",
+    "release": "preview-3.5.2",
+    "asset": "SDL3-3.5.2-win32-x86.zip",
+    "id": 906990943,
+    "path": "SDL3.dll",
+    "sha256": "28361260ed1590c1ac4f71709b197fa663524729725398deed6feff2d2d6c473"
+  },
+  {
+    "uploaded": "2026-12-19T17:36:41Z",
+    "repository": "libsdl-org/SDL",
+    "release": "preview-3.5.2",
+    "asset": "SDL3-devel-3.5.2-mingw.zip",
+    "id": 906994039,
+    "path": "SDL3-3.5.2/i686-w64-mingw32/bin/SDL3.dll",
+    "sha256": "1c79ecdec46f9c499e571e2fa9e58af8ba4e6b37ac96bc30caf480adbf2b7644"
+  },
+  {
+    "uploaded": "2026-12-19T17:36:42Z",
+    "repository": "libsdl-org/SDL",
+    "release": "preview-3.5.2",
+    "asset": "SDL3-devel-3.5.2-VC.zip",
+    "id": 906994106,
+    "path": "SDL3-3.5.2/lib/x86/SDL3.dll",
+    "sha256": "28361260ed1590c1ac4f71709b197fa663524729725398deed6feff2d2d6c473"
+  },
+  {
+    "uploaded": "2026-12-22T20:49:36Z",
+    "repository": "cheeseandcereal/ToyStory2Fix",
+    "release": "v2.2.0",
+    "asset": "ToyStory2Fix.zip",
+    "id": 923870257,
+    "path": "scripts/ToyStory2Fix.asi",
+    "sha256": "5f517f81418bf7656f3e1103aeff07aaea8edce4d570c2505bfa09e0d8555e92",
+    "defaults": {
+      "AudioMixFix": "true",
+      "AudioPitchFix": "true",
+      "BuzzSfxPitchTweak": "true",
+      "BypassRegistry": "true",
+      "CancelOpensSpecialPauseMenu": "false",
+      "ConsistentAiportFans": "true",
+      "ControllerVibration": "true",
+      "ConveyorFix": "false",
+      "DiskFix": "true",
+      "EnemyCoinFix": "true",
+      "EnhancedControllerSupport": "true",
+      "FanFix": "true",
+      "FixFramerate": "true",
+      "Fullscreen": "true",
+      "GhostTokenFix": "true",
+      "IncreaseCoinLimit": "true",
+      "IncreaseRenderDistance": "true",
+      "OriginalActivationRange": "true",
+      "ReduceLoads": "true",
+      "ResolutionHeight": "auto",
+      "ResolutionWidth": "auto",
+      "SkipCutscenes": "false",
+      "SkipSplash": "true",
+      "SlopeFix": "true",
+      "SpriteFix": "true",
+      "StartupVolume": "8",
+      "TarmacCutsceneFix": "true",
+      "TextureFix": "true",
+      "TiltingPlatformFix": "false",
+      "UncapTextureSize": "false",
+      "UninvertCamera": "false",
+      "ZurgFix": "true"
+    }
+  },
+  {
+    "uploaded": "2026-12-26T08:49:10Z",
+    "repository": "cheeseandcereal/ToyStory2Fix",
+    "release": "v2.2.1",
+    "asset": "ToyStory2Fix.zip",
+    "id": 945411723,
+    "path": "scripts/ToyStory2Fix.asi",
+    "sha256": "990fc86f5d5592763971b796f9e0e01a4fae138b055c88f2909f6e29958e9a16",
+    "defaults": {
+      "AudioMixFix": "true",
+      "AudioPitchFix": "true",
+      "BuzzSfxPitchTweak": "true",
+      "BypassRegistry": "true",
+      "CancelOpensSpecialPauseMenu": "false",
+      "ConsistentAiportFans": "true",
+      "ControllerVibration": "true",
+      "ConveyorFix": "false",
+      "DiskFix": "true",
+      "EnemyCoinFix": "true",
+      "EnhancedControllerSupport": "true",
+      "FanFix": "true",
+      "FixFramerate": "true",
+      "Fullscreen": "true",
+      "GhostTokenFix": "true",
+      "IncreaseCoinLimit": "true",
+      "IncreaseRenderDistance": "true",
+      "OriginalActivationRange": "true",
+      "ReduceLoads": "true",
+      "ResolutionHeight": "auto",
+      "ResolutionWidth": "auto",
+      "SkipCutscenes": "false",
+      "SkipSplash": "true",
+      "SlopeFix": "true",
+      "SpriteFix": "true",
+      "StartupVolume": "8",
+      "TarmacCutsceneFix": "true",
+      "TextureFix": "true",
+      "TiltingPlatformFix": "false",
+      "UncapTextureSize": "false",
+      "UninvertCamera": "false",
+      "ZurgFix": "true"
+    }
+  }
+]

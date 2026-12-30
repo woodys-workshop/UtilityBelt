@@ -1,0 +1,81 @@
+{
+  "bits": {
+    "actions": { "width": 16, "bits": [
+      { "mask": "0x0001", "name": "exit", "kind": "input", "status": "effect", "note": "Bound to the X key, which also gives Cancel. Ends demos and timed screens. A fresh press in the pause menu opens its form with two rows, Continue and Exit Game" },
+      { "mask": "0x0006", "status": "unmasked", "note": "No binding of the game and no reader. The bindings come from a file, which can carry them. Frozen in the value they change nothing" },
+      { "mask": "0x0008", "name": "menu", "kind": "input", "status": "effect", "note": "A fresh press opens the pause menu. Return and F2 by default" },
+      { "mask": "0x0010", "name": "up", "kind": "input", "status": "effect", "note": "Buzz walks away from the camera. Up arrow by default" },
+      { "mask": "0x0020", "name": "right", "kind": "input", "status": "effect", "note": "Buzz walks to the camera's right. Right arrow by default" },
+      { "mask": "0x0040", "name": "down", "kind": "input", "status": "effect", "note": "Buzz walks toward the camera. Down arrow by default" },
+      { "mask": "0x0080", "name": "left", "kind": "input", "status": "effect", "note": "Buzz walks to the camera's left. Left arrow by default" },
+      { "mask": "0x0100", "name": "camera_left", "kind": "input", "status": "effect", "note": "With the passive camera the camera orbits Buzz by 16 per update. With the active camera Buzz turns the other way and the camera follows. Delete by default" },
+      { "mask": "0x0200", "name": "camera_right", "kind": "input", "status": "effect", "note": "As camera_left, in the other direction. Page Down by default" },
+      { "mask": "0x0400", "name": "visor_toggle", "kind": "input", "status": "effect", "note": "A fresh press on the floor enters the visor view, and the next one leaves it. Tab by default" },
+      { "mask": "0x0800", "name": "target_lock", "kind": "input", "status": "effect", "note": "In the visor view it locks the view onto the marked target, which the camera then turns to. Q by default" },
+      { "mask": "0x1000", "name": "cancel", "kind": "input", "status": "effect", "note": "With the passive camera a fresh press puts the camera behind Buzz. X and Escape by default" },
+      { "mask": "0x2000", "name": "spin", "kind": "input", "status": "effect", "note": "A fresh press on the floor starts a spin, and one in the air a stomp. Left Shift by default" },
+      { "mask": "0x4000", "name": "jump", "kind": "input", "status": "effect", "note": "Buzz jumps. Space by default" },
+      { "mask": "0x8000", "name": "fire", "kind": "input", "status": "effect", "note": "Starts firing. Left Control by default" }
+    ] },
+    "gameplay-input": { "width": 16, "bits": [
+      { "mask": "0x0001", "name": "exit", "kind": "input", "status": "rule", "note": "Copied from the actions" },
+      { "mask": "0x0006", "status": "unmasked", "note": "No reader in the US source. Copied from the actions: a frozen mask of 0x0006 reads 0x0006 here" },
+      { "mask": "0x0008", "name": "menu", "kind": "input", "status": "rule", "note": "Copied from the actions, in the update that opens the pause menu" },
+      { "mask": "0x0010", "name": "up", "kind": "input", "status": "rule" },
+      { "mask": "0x0020", "name": "right", "kind": "input", "status": "rule" },
+      { "mask": "0x0040", "name": "down", "kind": "input", "status": "rule" },
+      { "mask": "0x0080", "name": "left", "kind": "input", "status": "rule" },
+      { "mask": "0x0100", "name": "camera_left", "kind": "input", "status": "rule" },
+      { "mask": "0x0200", "name": "camera_right", "kind": "input", "status": "rule" },
+      { "mask": "0x0400", "name": "visor_toggle", "kind": "input", "status": "rule", "note": "Copied from the actions. A fresh bit enters or leaves the visor view" },
+      { "mask": "0x0800", "name": "target_lock", "kind": "input", "status": "rule" },
+      { "mask": "0x1000", "status": "unmasked", "note": "Clear in play: Cancel is not copied. In demo playback the value is the recorded one" },
+      { "mask": "0x2000", "name": "spin", "kind": "input", "status": "rule", "note": "The action that the control scheme makes Spin" },
+      { "mask": "0x4000", "name": "jump", "kind": "input", "status": "rule", "note": "The action that the control scheme makes Jump" },
+      { "mask": "0x8000", "name": "fire", "kind": "input", "status": "rule", "note": "The action that the control scheme makes Fire" }
+    ] }
+  },
+  "fields": {
+    "InputManager::g_curButtonsPressed": { "bits": "actions" },
+    "InputManager::g_prevButtonsPressed": { "bits": "actions" },
+    "InputManager::g_buttonsPressed": { "bits": "actions" },
+    "InputManager::g_directionInputState": { "bits": "gameplay-input" },
+    "InputManager::g_prevDirectionInputState": { "bits": "gameplay-input" },
+    "InputManager::g_directionInputState2Frames": { "bits": "gameplay-input" },
+    "InputManager::g_directionInputState3Frames": { "bits": "gameplay-input" },
+    "InputManager::g_joystickDirectionFlags": { "bits": "actions" },
+    "SaveManager::SaveControlMapping.dInputCode": { "enum": "ToyInputCodes", "note": "Binding key. Key or joystick button of each of the 38 bindings" },
+    "SaveManager::SaveControlMapping.gameControlId": { "bits": "actions", "note": "Binding action. Action that the binding gives" },
+    "Toy2::g_demoPlayerButtons": { "bits": "actions" }
+  },
+  "groups": [
+    { "name": "Input", "values": [
+      { "label": "Actions held", "place": "InputManager::g_curButtonsPressed", "seen": true, "note": "The 14 game actions that are down in this frame, from the keyboard and joystick bindings. Read at the end of an update for the next one, so a frozen value acts as input" },
+      { "label": "Actions held last frame", "place": "InputManager::g_prevButtonsPressed", "seen": true, "note": "The actions that were down in the previous frame: a key's bit comes here one update after it came to Actions held. A fresh press is a bit set there and clear here" },
+      { "label": "Actions being collected", "place": "InputManager::g_buttonsPressed", "note": "Built during the input read, then copied to Actions held" },
+      { "label": "Gameplay input", "place": "InputManager::g_directionInputState", "seen": true, "note": "What the player code reads: the low 12 action bits, and Fire, Jump and Spin after the control scheme. Cleared to menu and camera bits while Buzz's input is locked" },
+      { "label": "Gameplay input, last update", "place": "InputManager::g_prevDirectionInputState", "seen": true, "note": "The gameplay input of the update before. A key's bit comes here one update after it came to Gameplay input" },
+      { "label": "Gameplay input, 2 updates ago", "place": "InputManager::g_directionInputState2Frames", "seen": true },
+      { "label": "Gameplay input, 3 updates ago", "place": "InputManager::g_directionInputState3Frames", "seen": true },
+      { "label": "Stick X", "place": "InputManager::g_analogInputX", "seen": true, "note": "-32768 to 32768. Keys give the extremes: Right 32768, Left -32768. The value stays when the keys are released" },
+      { "label": "Stick Y", "place": "InputManager::g_analogInputY", "seen": true, "note": "Up gives 32768, Down -32768" },
+      { "label": "Joystick raw X", "place": "InputManager::g_joystickRawX", "note": "Axis as DirectInput reports it" },
+      { "label": "Joystick raw Y", "place": "InputManager::g_joystickRawY" },
+      { "label": "Joystick dead zone 1", "place": "InputManager::g_joystickDeadzoneThreshold1", "note": "11200, written in every input read" },
+      { "label": "Joystick dead zone 2", "place": "InputManager::g_joystickDeadzoneThreshold2", "note": "11200, written in every input read" },
+      { "label": "Joystick directions", "place": "InputManager::g_joystickDirectionFlags", "note": "Direction bits that the stick gives, in the layout of the actions" },
+      { "label": "Joystick direction lock", "place": "InputManager::g_joystickDirectionLockState", "note": "Two 2-bit states, one for each joystick axis. Only the joystick read uses them: it clears a state of 2 when its axis leaves the dead zone. Nothing sets one, so the value stays 0, and a written value changes no input" },
+      { "label": "Joystick connected", "place": "InputManager::g_joystickConnected" },
+      { "label": "Vibration timer A", "place": "Toy2::g_vibrationTimerA", "unit": "ticks", "note": "Controller feedback of hits and sounds, counting down. 14 from a hit" },
+      { "label": "Vibration timer B", "place": "Toy2::g_vibrationTimerB", "unit": "ticks", "note": "Second feedback timer, set by sound presets" },
+      { "label": "Vibration strength", "place": "Toy2::g_vibrationStrength", "note": "Strength that goes with Vibration timer B" },
+      { "label": "Vibration total", "place": "Toy2::g_vibrationActiveTimer", "unit": "ticks", "seen": true, "note": "Time that a vibration timer has run: up by the frame delta while one runs, back to 300 after 360, and 0 when none runs. It moves only while the bit vibration of Control scheme and options is set. Nothing reads it" },
+      { "label": "Steering source", "place": "InputManager::g_directionalInputCount", "note": "0 turns Buzz in eight directions from the direction bits, 1 and 2 use the stick values, 3 makes the pause menu ask for a controller. A joystick sets 1" },
+      { "label": "Keyboard state", "place": "InputManager::g_inputStates", "seen": true, "note": "256 bytes by DirectInput scan code, 128 while the key is down and 0 otherwise" },
+      { "label": "Key bindings", "place": "SaveManager::g_save99Data.saveStructs", "note": "The 38 bindings of keys and joystick buttons to actions" },
+      { "label": "Control scheme masks", "place": "InputManager::g_camMasks", "note": "For each of 8 schemes the action bits that count as Fire, Jump and Spin" },
+      { "label": "Demo buttons", "place": "Toy2::g_demoPlayerButtons", "note": "Real buttons during demo playback. Any press ends the demo" },
+      { "label": "Demo input buffer", "place": "Toy2::g_demoPathBuffer", "note": "2048 numbers of 16 bits: pairs of an action mask and a run length" }
+    ] }
+  ]
+}

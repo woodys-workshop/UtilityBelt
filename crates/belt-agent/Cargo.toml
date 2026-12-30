@@ -1,0 +1,31 @@
+[package]
+name = "belt-agent"
+build = "../../windows/build.rs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+# The crate is empty on other systems, where Cargo would report these as unused.
+[target.'cfg(windows)'.dependencies]
+belt-features = { path = "../belt-features" }
+belt-protocol = { path = "../belt-protocol" }
+sha2 = { version = "0.11.3", default-features = false }
+windows-sys = { version = "0.101.0", features = [
+    "Win32_System_Diagnostics_Debug",
+    "Win32_System_Kernel",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Memory",
+    "Win32_System_ProcessStatus",
+    "Win32_System_SystemServices",
+    "Win32_System_Threading",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[lints]
+workspace = true

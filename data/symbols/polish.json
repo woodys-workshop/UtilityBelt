@@ -1,0 +1,197 @@
+{
+  "build": {
+    "label": "polish",
+    "sha256": "74bada2d0032379ab506949e839b15773b33bb9377e99af198378690d8b722c9",
+    "image_base": "0x00400000"
+  },
+  "source": {
+    "decomp_commit": "f58d537d66ddc94642861a8e288a4f1c96c7b0a0"
+  },
+  "blocks": [
+    {
+      "first": "0x00401000",
+      "last": "0x0042FC50",
+      "address": "0x00401000"
+    },
+    {
+      "first": "0x00430960",
+      "last": "0x00474C80",
+      "address": "0x00430960"
+    },
+    {
+      "first": "0x004776C0",
+      "last": "0x004ACD90",
+      "address": "0x004776C0"
+    },
+    {
+      "first": "0x004ACFC0",
+      "last": "0x004D3DF1",
+      "address": "0x004ACFC0"
+    },
+    {
+      "first": "0x004D3E17",
+      "last": "0x004D5652",
+      "address": "0x004D3E17"
+    },
+    {
+      "first": "0x004D567E",
+      "last": "0x004DF3F0",
+      "address": "0x004D567E"
+    },
+    {
+      "first": "0x004DF6CC",
+      "last": "0x004DF6CC",
+      "address": "0x004DF6CC"
+    },
+    {
+      "first": "0x004E02C4",
+      "last": "0x004E02C4",
+      "address": "0x004E02C4"
+    },
+    {
+      "first": "0x004E0570",
+      "last": "0x004E0570",
+      "address": "0x004E0570"
+    },
+    {
+      "first": "0x004E066C",
+      "last": "0x004ECCD8",
+      "address": "0x004E066C"
+    },
+    {
+      "first": "0x004EFCE0",
+      "last": "0x004EFCE0",
+      "address": "0x004EFCE0"
+    },
+    {
+      "first": "0x004F0114",
+      "last": "0x004F0114",
+      "address": "0x004F0114"
+    },
+    {
+      "first": "0x004F0EDC",
+      "last": "0x004F0F7C",
+      "address": "0x004F0EDC"
+    },
+    {
+      "first": "0x004F1518",
+      "last": "0x004F153C",
+      "address": "0x004F1518"
+    },
+    {
+      "first": "0x004F1BA4",
+      "last": "0x004F1CEC",
+      "address": "0x004F1BA4"
+    },
+    {
+      "first": "0x004F2178",
+      "last": "0x004F2178",
+      "address": "0x004F2178"
+    },
+    {
+      "first": "0x004F2970",
+      "last": "0x004F2A48",
+      "address": "0x004F2970"
+    },
+    {
+      "first": "0x004F2F18",
+      "last": "0x004F2F44",
+      "address": "0x004F2F18"
+    },
+    {
+      "first": "0x004F35D0",
+      "last": "0x004F37D8",
+      "address": "0x004F35D0"
+    },
+    {
+      "first": "0x004F3E00",
+      "last": "0x004F3FE8",
+      "address": "0x004F3E00"
+    },
+    {
+      "first": "0x004F46A4",
+      "last": "0x004F46AC",
+      "address": "0x004F46A4"
+    },
+    {
+      "first": "0x004F4C54",
+      "last": "0x004F4F60",
+      "address": "0x004F4C54"
+    },
+    {
+      "first": "0x004F5524",
+      "last": "0x004F5524",
+      "address": "0x004F5524"
+    },
+    {
+      "first": "0x004F5710",
+      "last": "0x004F5AB4",
+      "address": "0x004F5710"
+    },
+    {
+      "first": "0x004F6BD4",
+      "last": "0x004F72D4",
+      "address": "0x004F6BD4"
+    },
+    {
+      "first": "0x004F73A8",
+      "last": "0x004FCDC0",
+      "address": "0x004F73A8"
+    },
+    {
+      "first": "0x004FD140",
+      "last": "0x004FD140",
+      "address": "0x004FD140"
+    },
+    {
+      "first": "0x004FD5E0",
+      "last": "0x004FE788",
+      "address": "0x004FD5E0"
+    },
+    {
+      "first": "0x00500A00",
+      "last": "0x00500ED4",
+      "address": "0x00500A00"
+    },
+    {
+      "first": "0x005028C8",
+      "last": "0x00502950",
+      "address": "0x005028C8"
+    },
+    {
+      "first": "0x00503828",
+      "last": "0x00503860",
+      "address": "0x00503828"
+    },
+    {
+      "first": "0x005039BC",
+      "last": "0x00504E54",
+      "address": "0x005039BC"
+    },
+    {
+      "first": "0x00505548",
+      "last": "0x0050A540",
+      "address": "0x00505548"
+    },
+    {
+      "first": "0x0050A54C",
+      "last": "0x005282F8",
+      "address": "0x0050A54C"
+    },
+    {
+      "first": "0x00529388",
+      "last": "0x0053C594",
+      "address": "0x00529388"
+    },
+    {
+      "first": "0x0053C59C",
+      "last": "0x00DBB08C",
+      "address": "0x0053C59C"
+    },
+    {
+      "first": "0x00DBB094",
+      "last": "0x00E4ED30",
+      "address": "0x00DBB094"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+/target/
+/dist/
+/*.local.md
+/docs/local/
+/game.dump

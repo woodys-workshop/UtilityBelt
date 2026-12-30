@@ -1,0 +1,118 @@
+Update	Delta	Position	Moved	Marks	Read by
+	At	Bytes	Moved	Values	Phase	Object	Reader	Caller
+load		0	0		nothing
+	17	reset	-17	to 0			cursor reset at level entry	Run+0x2b6
+1	1	0	7		view sway spring x1, Actor 28 movement script op 5 x2, Actor 28 movement script op 2 x1, sound effect 44 pitch variation x1, Buzz contact effects x2
+	0	1	1	0	Camera apply		view sway spring	Camera::ApplyTransformToCamera+0x24c
+	1	2	2	220 4	Actors	Actor 28	actor movement script op 5	Game::UpdateActors+0x22b
+	3	1	1	101	Actors	Actor 28	actor movement script op 2	Game::UpdateActors+0x22b
+	4	1	1	170	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	5	2	2	31 173	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+2	3	7	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	7	1	1	29	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	8	2	2	90 218	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+3	1	10	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	10	1	1	229	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	11	2	2	172 27	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+4	2	13	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	13	1	1	30	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	14	2	2	95 19	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+5	1	16	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	16	1	1	112	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	17	2	2	121 108	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+6	1	19	4		sound effect 44 pitch variation x1, Buzz contact effects x2, view sway spring x1
+	19	1	1	253	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	20	2	2	16 255	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+	22	1	1	25	Render		view sway spring	Camera::ApplyTransformToCamera+0x24c
+7	1	23	4		view sway spring x1, sound effect 44 pitch variation x1, Buzz contact effects x2
+	23	1	1	175	Camera apply		view sway spring	Camera::ApplyTransformToCamera+0x24c
+	24	1	1	96	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	25	2	2	29 4	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+8	1	27	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	27	1	1	172	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	28	2	2	180 29	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+9	2	30	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	30	1	1	2	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	31	2	2	43 70	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+10	1	33	4		sound effect 44 pitch variation x1, Buzz contact effects x2, view sway spring x1
+	33	1	1	120	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	34	2	2	115 58	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+	36	1	1	242	Render		view sway spring	Camera::ApplyTransformToCamera+0x24c
+11	1	37	4		sound effect 44 pitch variation x1, Buzz contact effects x2, view sway spring x1
+	37	1	1	223	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	38	2	2	95 174	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+	40	1	1	183	Render		view sway spring	Camera::ApplyTransformToCamera+0x24c
+12	2	41	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	41	1	1	8	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	42	2	2	89 209	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+13	1	44	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	44	1	1	238	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	45	2	2	57 16	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+14	1	47	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	47	1	1	203	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	48	2	2	72 149	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+15	1	50	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	50	1	1	181	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	51	2	2	204 137	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+16	2	53	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	53	1	1	41	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	54	2	2	17 255	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+17	1	56	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	56	1	1	6	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	57	2	2	182 98	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+18	1	59	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	59	1	1	46	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	60	2	2	223 60	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+19	1	62	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	62	1	1	249	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	63	2	2	53 253	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+20	1	65	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	65	1	1	75	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	66	2	2	148 40	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+21	1	68	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	68	1	1	202	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	69	2	2	9 124	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+22	2	71	4		sound effect 44 pitch variation x1, Buzz contact effects x2, view sway spring x1
+	71	1	1	68	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	72	2	2	179 2	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+	74	1	1	94	Render		view sway spring	Camera::ApplyTransformToCamera+0x24c
+23	1	75	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	75	1	1	150	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	76	2	2	95 179	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+24	1	78	5		sound effect 18 pitch variation x1, sound effect 44 pitch variation x1, Buzz contact effects x2, view sway spring x1
+	78	1	1	234	Buzz	Buzz, sound effect 18	sound effect pitch variation	Buzz::UpdateFacing+0x178
+	79	1	1	109	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	80	2	2	172 212	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+	82	1	1	45	Render		view sway spring	Camera::ApplyTransformToCamera+0x24c
+25	1	83	4		sound effect 44 pitch variation x1, Buzz contact effects x2, view sway spring x1
+	83	1	1	129	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	84	2	2	110 105	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+	86	1	1	175	Render		view sway spring	Camera::ApplyTransformToCamera+0x24c
+26	1	87	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	87	1	1	224	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	88	2	2	230 135	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+27	2	90	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	90	1	1	76	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	91	2	2	156 4	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+28	1	93	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	93	1	1	231	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	94	2	2	210 54	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+29	1	96	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	96	1	1	93	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	97	2	2	44 96	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+30	2	99	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	99	1	1	201	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	100	2	2	234 244	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+31	1	102	6		Actor 28 movement script op 5 x2, Actor 28 movement script op 2 x1, sound effect 44 pitch variation x1, Buzz contact effects x2
+	102	2	2	121 246	Actors	Actor 28	actor movement script op 5	Game::UpdateActors+0x22b
+	104	1	1	134	Actors	Actor 28	actor movement script op 2	Game::UpdateActors+0x22b
+	105	1	1	160	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	106	2	2	235 147	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+32	1	108	3		sound effect 44 pitch variation x1, Buzz contact effects x2
+	108	1	1	38	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	109	2	2	228 98	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+432	2	1500	3 +wrap		sound effect 44 pitch variation x1, Buzz contact effects x2
+	1500	1	1	131	Actors	Actor 28, sound effect 44	sound effect pitch variation	CreatureBehaviour::Zurg3+0x51
+	1501	2	2	147 111	Contact effects		Buzz contact effects	Game::MainLoop+0x1bf
+	1503	wrap	-1500	-1500, to 3	Timers		per-update wrap	Game::MainLoop+0x327
+next		3			

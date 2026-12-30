@@ -1,0 +1,68 @@
+{
+  "common": [
+    { "name": "Buzz", "values": [
+      "Toy2::g_buzzActor.health",
+      "Toy2::g_buzzActor.lives",
+      "Toy2::g_buzzActor.coinsCollected",
+      "Toy2::g_buzzActor.stunTimer",
+      "Toy2::g_buzzActor.jumpState",
+      "Toy2::g_buzzActor.actorFlags",
+      "Toy2::Buzz::g_buzzActionState"
+    ] },
+    { "name": "Position and speed", "values": [
+      "Toy2::g_buzzActor.transform.pos.x",
+      "Toy2::g_buzzActor.transform.pos.y",
+      "Toy2::g_buzzActor.transform.pos.z",
+      "Toy2::g_curSector",
+      { "readout": "speed", "label": "Speed", "note": "Horizontal speed in units per tick: the distance that Buzz moved in X and Z between two reads, divided by the ticks between them. An update moves him by this times the frame delta. A teleport or a respawn shows as one large number" },
+      { "readout": "vertical-speed", "label": "Vertical speed", "note": "Units per tick, computed like Speed from the change of Position Y: what Position Y changes by in an update of one tick. Negative is up" }
+    ] },
+    { "name": "Moves", "values": [
+      "Toy2::Buzz::g_spinTimer",
+      "Toy2::Buzz::g_spinCharge",
+      "Toy2::Buzz::g_groundSlamTicker",
+      "Toy2::Buzz::g_fallTimer",
+      "Toy2::Buzz::g_ledgeClimbTimer"
+    ] },
+    { "name": "Weapons and powerups", "values": [
+      "Toy2::Buzz::g_fireHoldTimer",
+      "Toy2::Buzz::g_greenGunCharge",
+      "Toy2::g_discLauncherTimer",
+      "Toy2::g_grappleTimer",
+      "Toy2::g_buzzActor.inhibitMovementTimer",
+      "Toy2::g_gravityBootsDuration",
+      "Toy2::g_rocketBootsDuration",
+      "Toy2::g_playerUnlocks"
+    ] },
+    { "name": "Level", "values": [
+      { "readout": "token-count", "label": "Token count", "note": "The tokens that the level select counts: the bits 0 to 4 that are set in elements 1 to 15 of Tokens, one element for each level file" },
+      "SaveManager::g_save0Data.tokens",
+      "Toy2::g_tokenCollectState",
+      "Toy2::g_collectionCount",
+      "Toy2::g_challengeCounter",
+      "Toy2::g_challengeCollectionCount",
+      "Toy2::g_levelTransition",
+      "Toy2::g_levelTransitionTimer",
+      "Toy2::g_isPaused"
+    ] },
+    { "name": "Camera", "values": [
+      "Toy2::Camera::g_activeCameraTransform.pos.x",
+      "Toy2::Camera::g_activeCameraTransform.pos.y",
+      "Toy2::Camera::g_activeCameraTransform.pos.z",
+      "Toy2::Camera::g_activeCameraTransform.angles.pitch",
+      "Toy2::Camera::g_activeCameraTransform.angles.yaw",
+      "Toy2::Camera::g_activeCameraTransform.roll"
+    ] },
+    { "name": "Engine", "advanced": true, "values": [
+      "Toy2::g_tickAccumulators.tick64Acc",
+      "Renderer::g_frameDelta",
+      { "readout": "random-table-position", "label": "Random table position", "group": "Time and random numbers", "note": "Position of the next random number in Random table: Random cursor less the table's address. A typed position, 0 to 1500, moves the cursor there. Frozen, every update starts its random numbers at this position, so they are the same in every update. They are not all one value: that would hang the game" },
+      { "readout": "rng-value", "label": "RNG value", "group": "Time and random numbers", "note": "The next random number: the byte at Random cursor. A typed value moves the cursor to the next position holding it: the numbers after it follow the table. Frozen, every update starts there: its first number is this value, the rest are the same in every update. They are not all this value: that would hang the game" },
+      { "readout": "drawn-object-count", "label": "Drawn object count", "note": "Objects that the game draws in a frame: the pieces of the level in the camera's view, such as walls, floors and doors, the actors of Visible actor count, and Buzz while he is visible. A piece that is seen through two doorways or windows at once counts twice" },
+      { "readout": "active-actor-count", "label": "Active actor count", "note": "Actors that the game updates, without Buzz: the enemies, characters and other moving things that are alive and near the camera. Their flags have active" },
+      { "readout": "visible-actor-count", "label": "Visible actor count", "note": "Active actors that the game draws, without Buzz: those in the camera's view. Their flags have active and visible" },
+      { "readout": "meshes-per-frame", "label": "Meshes per frame", "note": "Mesh entries that a frame draws: the growth of Mesh entries drawn between two reads, divided by the updates between them" },
+      { "readout": "vertices-per-frame", "label": "Vertices per frame", "note": "Vertices that a frame draws: the growth of Vertices drawn between two reads, divided by the updates between them" }
+    ] }
+  ]
+}

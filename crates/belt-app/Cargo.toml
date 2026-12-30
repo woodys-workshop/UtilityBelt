@@ -1,0 +1,50 @@
+[package]
+name = "belt-app"
+build = "../../windows/build.rs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "utilitybelt"
+path = "src/main.rs"
+
+[features]
+# Set by `cargo xtask dist`: the app then holds the agent's file, whose path the build has
+# in UTILITYBELT_AGENT.
+agent = []
+
+[dependencies]
+belt-data = { path = "../belt-data" }
+belt-features = { path = "../belt-features" }
+belt-protocol = { path = "../belt-protocol" }
+bytemuck = { version = "1.25.2", features = ["derive"] }
+# wgpu_no_default_features leaves the choice of wgpu backends to the wgpu entry below. links
+# opens a link of the window in the browser.
+eframe = { version = "0.38.1", default-features = false, features = ["clipboard", "default_fonts", "links", "wgpu_no_default_features"] }
+egui_extras = { version = "0.38.1", default-features = false }
+egui_tiles = { version = "0.19.0", default-features = false }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.158"
+# The hash of the ToyStory2Fix in a game's folder, by which the known files name its release.
+sha2 = { version = "0.11.3", default-features = false }
+# The two requests to GitHub: the newest release of a repository, and its archive.
+ureq = { version = "3.6.1", default-features = false, features = ["rustls"] }
+# Match eframe's wgpu for render callbacks and build only the Vulkan backend.
+wgpu = { version = "30.0.2", default-features = false, features = ["vulkan"] }
+# The archive of a release of ToyStory2Fix, with members that are stored or deflated.
+zip = { version = "9.10.1", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+
+# winit needs a windowing backend on Linux.
+[target.'cfg(target_os = "linux")'.dependencies]
+eframe = { version = "0.38.1", default-features = false, features = ["wayland", "x11"] }
+
+[target.'cfg(windows)'.dependencies]
+# The processes of Windows, among which games.rs finds the running game.
+sysinfo = { version = "0.40.5", default-features = false, features = ["system"] }
+windows-sys = { version = "0.101.0", features = ["Win32_System_Console"] }
+
+[lints]
+workspace = true

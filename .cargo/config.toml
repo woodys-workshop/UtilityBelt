@@ -1,0 +1,6 @@
+[alias]
+xtask = "run --package xtask --"
+
+# Link the MSVC runtime statically for Windows builds.
+[target.'cfg(target_env = "msvc")']
+rustflags = ["-Ctarget-feature=+crt-static"]

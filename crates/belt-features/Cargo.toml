@@ -1,0 +1,19 @@
+[package]
+name = "belt-features"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+# The sine, the cosine and the rounding without the C runtime, whose mathematics runs on the
+# x87 in the agent.
+[dependencies]
+libm = "0.2.16"
+
+# The tests hold the layouts against the type table.
+[dev-dependencies]
+belt-data = { path = "../belt-data" }
+
+[lints]
+workspace = true

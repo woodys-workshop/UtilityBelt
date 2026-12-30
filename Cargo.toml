@@ -1,0 +1,25 @@
+[workspace]
+members = ["crates/*", "xtask"]
+resolver = "3"
+
+[workspace.package]
+version = "1.0.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/woodys-workshop/UtilityBelt"
+publish = false
+
+[workspace.lints.rust]
+# The agent allows unsafe code in lib.rs. The app scopes its exception to FreeConsole.
+unsafe_code = "deny"
+
+# Chosen for the agent: a panic there ends the game. Cargo cannot set it per package.
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+
+# The port task searches the code of two executables for each of 1,400 functions.
+[profile.dev.package.xtask]
+opt-level = 3
