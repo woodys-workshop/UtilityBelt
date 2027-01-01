@@ -1,6 +1,6 @@
 //! The releases of a repository on GitHub: the address of a release's page, the newest
-//! release, and the archive of a release of ToyStory2Fix. The one module of the app that
-//! reaches the network, and it reaches GitHub alone.
+//! release, and an asset of a release, of ToyStory2Fix or of UtilityBelt itself. The one
+//! module of the app that reaches the network, and it reaches GitHub alone.
 
 use std::env;
 use std::time::Duration;
@@ -10,13 +10,18 @@ use ureq::{Agent, ResponseExt};
 
 /// The repository whose ToyStory2Fix the app installs, and the asset of its releases.
 pub const REPOSITORY: &str = "cheeseandcereal/ToyStory2Fix";
-const ASSET: &str = "ToyStory2Fix.zip";
+pub const ASSET: &str = "ToyStory2Fix.zip";
+/// The repository of the app itself, and the archive among the assets of its releases.
+pub const APP_REPOSITORY: &str = "woodys-workshop/UtilityBelt";
+pub const APP_ASSET: &str = "UtilityBelt.zip";
 const GITHUB: &str = "https://github.com";
 /// Names another address in the place of GitHub's for the requests of the app: for a
 /// check, which must not depend on GitHub.
 const GITHUB_VARIABLE: &str = "UTILITYBELT_GITHUB";
-/// How long a request can take, and the most bytes of an archive and of a file in it.
+/// How long the question for the newest release and the download of an asset can take, and
+/// the most bytes of an asset and of a file in an archive.
 const TIMEOUT: Duration = Duration::from_secs(30);
+const DOWNLOAD: Duration = Duration::from_secs(600);
 pub const LIMIT: u64 = 64 << 20;
 const NO_RELEASE: &str = "the repository has no release";
 
@@ -30,10 +35,11 @@ pub fn latest_page(repository: &str) -> String {
     format!("{GITHUB}/{repository}/releases/latest")
 }
 
-/// What a request takes: a client, and the address of a path of GitHub.
-fn request(path: &str) -> (Agent, String) {
+/// What a request takes: a client that gives it this long, and the address of a path of
+/// GitHub.
+fn request(path: &str, timeout: Duration) -> (Agent, String) {
     let github = env::var(GITHUB_VARIABLE).unwrap_or_else(|_| GITHUB.into());
-    let config = Agent::config_builder().timeout_global(Some(TIMEOUT));
+    let config = Agent::config_builder().timeout_global(Some(timeout));
     (config.build().into(), format!("{github}/{path}"))
 }
 
@@ -41,7 +47,7 @@ fn request(path: &str) -> (Agent, String) {
 /// page of that release, and to the list of the releases where there is none. The request
 /// has no body and is none of GitHub's API, which answers 60 requests an hour.
 pub fn latest(repository: &str) -> Result<String, String> {
-    let (agent, address) = request(&format!("{repository}/releases/latest"));
+    let (agent, address) = request(&format!("{repository}/releases/latest"), TIMEOUT);
     let page = agent.head(address).call();
     let page = page.map_err(|error| error.to_string())?;
     let address = page.get_uri().to_string();
@@ -54,13 +60,23 @@ fn tag(address: &str) -> Option<&str> {
     (!tag.is_empty()).then_some(tag)
 }
 
-/// The archive of a release of the repository whose ToyStory2Fix the app installs.
-pub fn archive(tag: &str) -> Result<Vec<u8>, String> {
-    let (agent, address) = request(&format!("{REPOSITORY}/releases/download/{tag}/{ASSET}"));
-    let archive = agent.get(address).call();
-    let mut archive = archive.map_err(|error| error.to_string())?;
-    let body = archive.body_mut().with_config().limit(LIMIT);
+/// The asset with this name of a release of a repository.
+pub fn asset(repository: &str, tag: &str, name: &str) -> Result<Vec<u8>, String> {
+    let path = format!("{repository}/releases/download/{tag}/{name}");
+    let (agent, address) = request(&path, DOWNLOAD);
+    let asset = agent.get(address).call();
+    let mut asset = asset.map_err(|error| error.to_string())?;
+    let body = asset.body_mut().with_config().limit(LIMIT);
     body.read_to_vec().map_err(|error| error.to_string())
+}
+
+/// Whether a tag of the app's repository, as `v1.0.1`, names a later version than this
+/// one, number by number. A tag that is no such version is not later.
+pub fn later(tag: &str, version: &str) -> bool {
+    let numbers = |version: &str| -> Vec<Option<u32>> {
+        version.split('.').map(|part| part.parse().ok()).collect()
+    };
+    numbers(tag.strip_prefix('v').unwrap_or(tag)) > numbers(version)
 }
 
 /// Whether the release of a repository with this tag is newer than another release of it:
@@ -102,6 +118,18 @@ mod tests {
         ] {
             assert_eq!(tag(none), None, "{none}");
         }
+    }
+
+    #[test]
+    fn a_release_of_the_app_is_later_by_its_number() {
+        assert!(later("v1.0.1", "1.0.0") && later("v1.10.0", "1.9.3") && later("2.0.0", "1.9.3"));
+        assert!(later("v1.0.0.1", "1.0.0"));
+        // The version itself and the ones before it, as of a build that is not released.
+        assert!(!later("v1.0.0", "1.0.0") && !later("v1.0.0", "1.0.1") && !later("v0.9", "1.0.0"));
+        // A tag that is no version.
+        assert!(
+            !later("nightly", "1.0.0") && !later("v1.0.1-beta", "1.0.0") && !later("", "1.0.0")
+        );
     }
 
     #[test]

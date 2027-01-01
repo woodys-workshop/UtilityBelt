@@ -30,11 +30,11 @@ serde = { version = "1.0.230", features = ["derive"] }
 serde_json = "1.0.158"
 # The hash of the ToyStory2Fix in a game's folder, by which the known files name its release.
 sha2 = { version = "0.11.3", default-features = false }
-# The two requests to GitHub: the newest release of a repository, and its archive.
+# The two requests to GitHub: the newest release of a repository, and an asset of it.
 ureq = { version = "3.6.1", default-features = false, features = ["rustls"] }
 # Match eframe's wgpu for render callbacks and build only the Vulkan backend.
 wgpu = { version = "30.0.2", default-features = false, features = ["vulkan"] }
-# The archive of a release of ToyStory2Fix, with members that are stored or deflated.
+# The archive of a release of ToyStory2Fix or UtilityBelt, with stored or deflated members.
 zip = { version = "9.10.1", default-features = false, features = ["deflate-flate2-zlib-rs"] }
 
 # winit needs a windowing backend on Linux.

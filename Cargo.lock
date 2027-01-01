@@ -155,7 +155,7 @@ checksum = "ac07cdecf99051d9a5238b80f35af32cdeba5b336e55d957b318b50137e18da5"
 
 [[package]]
 name = "belt-agent"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "belt-features",
  "belt-protocol",
@@ -165,7 +165,7 @@ dependencies = [
 
 [[package]]
 name = "belt-app"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "belt-data",
  "belt-features",
@@ -186,7 +186,7 @@ dependencies = [
 
 [[package]]
 name = "belt-data"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "serde",
  "serde_json",
@@ -194,7 +194,7 @@ dependencies = [
 
 [[package]]
 name = "belt-features"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "belt-data",
  "libm",
@@ -202,7 +202,7 @@ dependencies = [
 
 [[package]]
 name = "belt-protocol"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "postcard",
  "serde",
@@ -3918,7 +3918,7 @@ checksum = "e450f9b2ed1dff33c94c12589a87338689467b9c4f5d8a5710bd09a847d2c8a7"
 
 [[package]]
 name = "xtask"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "belt-data",
  "clang",

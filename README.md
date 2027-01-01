@@ -11,6 +11,7 @@ Note you need vulkan gpu driver support to run this application.
 1. Download `UtilityBelt.zip` from the [releases page](https://github.com/woodys-workshop/UtilityBelt/releases) and extract it into the game folder, the one containing `toy2.exe`. This puts `utilitybelt.exe` beside the game and the plugin at `scripts/UtilityBelt.asi`. If you [build from source](#build-from-source), the archive is `dist/UtilityBelt.zip`.
 2. Start the game, then the app. The app connects automatically and reconnects after later restarts.
 3. If the window offers **Install ToyStory2Fix** or **Install agent**, that file is missing: click the button and restart the game. If it shows **Agent mismatch**, click that and choose **Install agent** to install the app's matching plugin, then restart the game.
+4. If the window shows **Update available**, a newer UtilityBelt release is out: click that and choose **Update UtilityBelt**, then restart the app and the game. The button replaces the app and, if the app has found the game folder, the plugin in it. Untick **Check for updates** in **About** to stop the app asking GitHub for newer releases.
 
 ## Usage
 
@@ -69,7 +70,7 @@ rng off
 
 The file is tab-separated text whose second line names the fields: `U` and `D` lines mark an update's start and end, `W` lines are writes of the random cursor and `L` lines count lost events.
 
-The update hook, holds, freezes, active macros and the random log end when the client disconnects. For setup without the window, `utilitybelt game` reports the detected folder. If your chosen folder needs an ASI loader, run `utilitybelt install fix FOLDER` first. Then `utilitybelt install agent FOLDER` installs the embedded agent. `FOLDER` is the directory containing `toy2.exe`.
+The update hook, holds, freezes, active macros and the random log end when the client disconnects. For setup without the window, `utilitybelt game` reports the detected folder. If your chosen folder needs an ASI loader, run `utilitybelt install fix FOLDER` first. Then `utilitybelt install agent FOLDER` installs the embedded agent. `utilitybelt install app FOLDER` replaces the app with the newest UtilityBelt release and installs that release's agent. `FOLDER` is the directory containing `toy2.exe`.
 
 ## Compatibility
 
@@ -89,7 +90,7 @@ To choose where the app inspects and installs files, set `UTILITYBELT_GAME` in t
 
 If the agent is installed but never connects under Wine or Proton, check the `dsound` override in the game's prefix: it should be `native,builtin`. **About** lists the executable, loaded modules, builds and paths. The agent writes `UtilityBelt.log` beside `toy2.exe`.
 
-When the installer replaces files, it moves the originals to a numbered folder under `UtilityBelt-backups/` beside `toy2.exe`. A ToyStory2Fix update carries over changed INI options from a known release unless you choose **Reset its options**. For an unrecognized build it installs the new release's defaults and backs up the old INI.
+When the installer replaces files, it moves the originals to a numbered folder under `UtilityBelt-backups/` beside `toy2.exe`. An update moves the previous app to such a folder beside the app. A ToyStory2Fix update carries over changed INI options from a known release unless you choose **Reset its options**. For an unrecognized build it installs the new release's defaults and backs up the old INI.
 
 ## Build from source
 

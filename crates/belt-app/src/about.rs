@@ -29,8 +29,8 @@ const COPY: &str = "Copy as text";
 const COPY_ABOUT: &str = "Copies these lines as text, for a report";
 /// The box beside that button, and the box beside the button `Install ToyStory2Fix`.
 const CHECK: &str = "Check for updates";
-const CHECK_ABOUT: &str = "When this panel is shown, asks GitHub once whether the \
-    ToyStory2Fix of the game has a newer release";
+const CHECK_ABOUT: &str = "Asks GitHub once whether UtilityBelt has a newer release and, \
+    when this panel is shown, whether the ToyStory2Fix of the game has one";
 const RESET_ABOUT: &str = "Installs ToyStory2Fix with the options of its release. Unticked, \
     the options that you changed stay as you set them";
 /// What the block says in a window that waits for its game.
@@ -79,8 +79,8 @@ type Section = (&'static str, Vec<Line>);
 #[derive(Serialize, Deserialize)]
 #[serde(default)]
 pub struct Kept {
-    /// The box `Check for updates`: whether the app asks GitHub for a newer release of the
-    /// ToyStory2Fix that the game has.
+    /// The box `Check for updates`: whether the app asks GitHub for a newer release of
+    /// itself and of the ToyStory2Fix that the game has.
     pub check_for_updates: bool,
     /// The releases of ToyStory2Fix that the app installed and that its list of the known
     /// files lacks. They are no setting.
@@ -219,8 +219,11 @@ impl Block<'_> {
                 }
             }
             match line.install {
-                Some(Install::Agent) => {
-                    let button = ui.button(install::INSTALL);
+                Some(Install::Agent | Install::App) => {
+                    let button = ui.button(match line.install {
+                        Some(Install::App) => install::UPDATE,
+                        _ => install::INSTALL,
+                    });
                     if button.clicked() && first(&button) {
                         clicked = line.install;
                     }

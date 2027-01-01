@@ -38,7 +38,7 @@ A table of the window whose rows can be selected gets its arrow keys from `table
 
 A panel keeps its persistent fields in its module's `Kept` struct with `#[serde(default)]`, so that a settings file without a field still loads. `settings.rs` writes the file with a top-level `version` of 1, and `Settings::load` deletes a file without a `version`, so the app starts with first-start settings. `Kept::reset` in `shell.rs` (**Reset settings**) must preserve user data such as hotkeys and saved positions. A panel's `ui` runs only while the panel is drawn, so it only draws and names actions in `shared.run`. Time-dependent work runs from `Tools::act` in `shell.rs`, which `App::logic` calls in every frame.
 
-Code that installs or replaces a file in the game folder goes through `install::place`, which backs up a replaced file and leaves every file as it was if the install fails. The app does not start or end the game process: the user restarts the game to load an installed file.
+Code that installs or replaces a file in the game folder goes through `install::place`, which backs up a replaced file and leaves every file as it was if the install fails. An update of UtilityBelt replaces the running app's executable the same way, through `install::put`, and its agent through `place`. The app does not start or end a process: the user restarts the game to load an installed file, and the app to run an updated one.
 
 ## Regional checks
 
@@ -112,4 +112,4 @@ cargo clippy -p belt-features --target i686-pc-windows-msvc -- -D warnings
 cargo clippy -p belt-app --target x86_64-pc-windows-msvc -- -D warnings
 ```
 
-`cargo xtask dist` builds the release ASI, Windows app and native Linux app into `dist/` on the Linux build host and verifies that both apps embed the same ASI for installation.
+`cargo xtask dist` builds the release ASI, Windows app and native Linux app into `dist/` on the Linux build host and verifies that both apps embed the same ASI for installation. The app's update depends on the layout of a GitHub release: the tag is `v` and the workspace version, as `v1.0.1`, and the assets are `dist/UtilityBelt.zip` and `dist/utilitybelt-linux-x86_64` under those names. The update takes the agent and the Windows app from the archive, and the app for another system from the asset `utilitybelt-SYSTEM-PROCESSOR`.

@@ -955,11 +955,14 @@ impl Shell {
     }
 
     /// The lines of the block of the About panel, on the agent and on ToyStory2Fix in the
-    /// folder of the window's game.
+    /// folder of the window's game, and on a newer release of the app.
     fn lines(&mut self) -> Vec<install::Line> {
         let Some(watch) = self.watch.as_mut() else {
             return Vec::new();
         };
+        if watch.updated {
+            return vec![install::restart_line()];
+        }
         let reason = self.game.as_ref().err().map(|error| error.to_string());
         let reason = reason.unwrap_or_default();
         let about = self.game.as_ref().ok().and_then(|game| game.about.as_ref());
@@ -990,23 +993,25 @@ impl Shell {
                 install: None,
             });
         }
-        let latest = watch.latest(fix, self.kept.about.check_for_updates, self.viewed);
+        let check = self.kept.about.check_for_updates;
+        lines.extend(install::app_line(watch.latest_app(check)));
+        let latest = watch.latest(fix, check, self.viewed);
         lines.extend(install::fix_lines(fix, latest, loader, changed));
         lines
     }
 
-    /// Draws the top bar, with the label of the agent's line while the window is connected.
-    /// Returns whether that label was clicked, and what the second click on a reset button
-    /// confirms. The first click makes the button wait for it, so that a click by accident
-    /// resets nothing.
-    fn bar(&mut self, ui: &mut egui::Ui, agent: Option<&str>) -> (bool, Option<Reset>) {
+    /// Draws the top bar, with the label of a line of the About panel's block while the
+    /// window is connected. Returns whether that label was clicked, and what the second
+    /// click on a reset button confirms. The first click makes the button wait for it, so
+    /// that a click by accident resets nothing.
+    fn bar(&mut self, ui: &mut egui::Ui, label: Option<&str>) -> (bool, Option<Reset>) {
         let advanced = self.kept.advanced;
         let state = |ui: &mut egui::Ui| {
             // Where the game is and which release it is stand in the About panel.
             ui.label(CREDIT);
             // The About panel has the line with what to do about the agent.
             let mut about = false;
-            if let (Ok(_), Some(label)) = (&self.game, agent) {
+            if let (Ok(_), Some(label)) = (&self.game, label) {
                 let label = egui::RichText::new(label).color(ui.visuals().warn_fg_color);
                 let label = ui.add(egui::Label::new(label).sense(egui::Sense::click()));
                 about = label
@@ -1189,7 +1194,11 @@ impl eframe::App for Shell {
         }
 
         let lines = self.lines();
-        let (about, reset) = self.bar(ui, lines.iter().find_map(|line| line.label));
+        // The label of a line, or that of a newer release of the app.
+        let update = lines.iter().any(|line| line.install == Some(Install::App));
+        let label = lines.iter().find_map(|line| line.label);
+        let label = label.or(update.then_some(install::UPDATE_AVAILABLE));
+        let (about, reset) = self.bar(ui, label);
         if reset == Some(Reset::Hotkeys) {
             self.kept.hotkeys.reset_keys();
         }

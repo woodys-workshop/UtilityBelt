@@ -1,14 +1,15 @@
 //! The agent's file inside the app, what the folder of the app's game has of it and of
-//! ToyStory2Fix, the lines that the window has for the two, their installs, and the one
-//! function of the app that writes into a game's folder.
+//! ToyStory2Fix, the lines that the window has for the two and for a newer release of the
+//! app itself, their installs, and the one function of the app that replaces files.
 
 use std::collections::BTreeMap;
+use std::env::consts::{ARCH, OS};
 use std::fmt::Display;
 use std::io::{self, Cursor, ErrorKind, Read, Write};
 use std::path::{Path, PathBuf};
 use std::sync::mpsc::{self, Receiver, Sender};
 use std::time::{Duration, Instant};
-use std::{fs, process, slice, thread};
+use std::{env, fs, process, slice, thread};
 
 use belt_data::{carry, hex, ini_settings, known_file};
 use belt_protocol::{OTHER_VERSION, VERSION};
@@ -19,7 +20,7 @@ use zip::ZipArchive;
 use crate::cli;
 use crate::games::{self, EXECUTABLE, LOADER, file_name};
 use crate::link::Source;
-use crate::releases::{self, LIMIT, REPOSITORY};
+use crate::releases::{self, APP_ASSET, APP_REPOSITORY, ASSET, LIMIT, REPOSITORY};
 
 /// The agent's file, in an app that `cargo xtask dist` built. No other build has one.
 #[cfg(feature = "agent")]
@@ -38,8 +39,11 @@ const INI_PATH: &str = "scripts/ToyStory2Fix.ini";
 const FIX_FILES: [&str; 4] = [LOADER, "dsound.ini", FIX_PATH, INI_PATH];
 /// What ToyStory2Fix needs for its enhanced controller support. Not every release has it.
 const SDL_PATH: &str = "SDL3.dll";
-/// The folder beside `toy2.exe` for what an install replaces: each install that moves a
-/// file has a folder with the next free number there.
+/// The app in the archive of a release of UtilityBelt, which is the one for Windows. The
+/// app for another system is an asset of its own, as `utilitybelt-linux-x86_64`.
+const WINDOWS_APP: &str = "utilitybelt.exe";
+/// The folder beside `toy2.exe`, or beside the app, for what an install replaces: each
+/// install that moves a file has a folder with the next free number there.
 const BACKUPS: &str = "UtilityBelt-backups";
 /// How often the window looks at the folder of its game, and how long the port has to
 /// refuse the connection beside that game before the window says that nothing listens.
@@ -51,6 +55,7 @@ const SILENCE: Duration = Duration::from_secs(5);
 /// `Slow motion` and `Run` whole behind it.
 pub const INSTALL: &str = "Install agent";
 pub const INSTALL_FIX: &str = "Install ToyStory2Fix";
+pub const UPDATE: &str = "Update UtilityBelt";
 pub const RESET: &str = "Reset its options";
 /// What stands in the place of that box where an install keeps no option of the INI that
 /// is there, and what such an install says of the options.
@@ -73,6 +78,14 @@ const NOT_CARRIED: &str = "This build of the app carries no UtilityBelt.asi.";
 /// What an install says when it has written the file, and when the file was there.
 const INSTALLED: &str = "Installed UtilityBelt.asi.";
 const THERE: &str = "The UtilityBelt.asi of this app is in the folder already.";
+/// What the top bar says of a newer release of UtilityBelt, the line of an app whose
+/// executable an update has replaced with its label there, and what an update says.
+pub const UPDATE_AVAILABLE: &str = "Update available";
+const UPDATED: &str = "UtilityBelt has been updated. Restart it to use the new version.";
+const RESTART_THE_APP: &str = "Restart UtilityBelt";
+const RESTART_APP: &str = "Restart UtilityBelt to use it.";
+const AGENT_UPDATED: &str = "Installed its UtilityBelt.asi.";
+const RESTART_GAME: &str = "Restart the game to load it.";
 /// What an install of ToyStory2Fix says about another ASI loader and when the fix loads.
 const OTHER_LOADER: &str = "The ASI loader in the folder is not the one of this release: \
     dsound.dll and dsound.ini stay as they are.";
@@ -86,8 +99,9 @@ const NOT_ASKED: &str = "Could not ask GitHub for a newer release:";
 /// The line on a ToyStory2Fix that the running game has not loaded.
 const CHANGED: &str = "The ToyStory2Fix in the game's folder has changed since the game \
     started. Restart the game to load it.";
-/// What the window says while an install of ToyStory2Fix is under way.
+/// What the window says while an install of ToyStory2Fix or an update is under way.
 const DOWNLOADING: &str = "Downloading ToyStory2Fix.";
+const DOWNLOADING_APP: &str = "Downloading UtilityBelt.";
 /// What a folder lacks for an agent to load, behind `The game in FOLDER has` and `it has`.
 const NO_LOADER: &str = "no ASI loader, which loads UtilityBelt.asi";
 const NO_SCRIPTS: &str = "no scripts folder, which its ASI loader loads UtilityBelt.asi from";
@@ -290,7 +304,7 @@ impl Connection {
 }
 
 /// A line of the block that the About panel and the window without a game have: on the
-/// agent or on ToyStory2Fix in the game's folder.
+/// agent or on ToyStory2Fix in the game's folder, or on the app itself.
 #[derive(Debug, PartialEq)]
 pub struct Line {
     pub text: String,
@@ -309,6 +323,8 @@ pub enum Install {
     Agent,
     /// Of the newest release of ToyStory2Fix.
     Fix,
+    /// Of the newest release of UtilityBelt: the app itself, and its agent.
+    App,
 }
 
 /// The line on the agent, by the first case that fits, for an app that carries the agent's
@@ -412,10 +428,40 @@ pub fn fix_lines(
     lines
 }
 
+/// The line on a release of UtilityBelt that is later than the app, by what GitHub
+/// answered for the app's repository, with the button that updates to it. A question
+/// that GitHub did not answer has no line.
+pub fn app_line(latest: Option<&Result<String, String>>) -> Option<Line> {
+    let tag = latest?.as_ref().ok()?;
+    let link = (
+        format!("{APP_REPOSITORY} {tag}"),
+        releases::page(APP_REPOSITORY, tag),
+    );
+    releases::later(tag, env!("CARGO_PKG_VERSION")).then(|| Line {
+        text: NEWER_RELEASE.into(),
+        link: Some(link),
+        label: None,
+        install: Some(Install::App),
+    })
+}
+
+/// The one line of an app whose executable an update has replaced: what the running app
+/// would say of the agent and of releases is of the app before the update.
+pub fn restart_line() -> Line {
+    Line {
+        text: UPDATED.into(),
+        link: None,
+        label: Some(RESTART_THE_APP),
+        install: None,
+    }
+}
+
 /// What a thread of the window has for it.
 enum News {
     Survey(Result<Option<Survey>, String>),
     Installed(Result<String, String>),
+    /// An update has replaced the executable of the app.
+    Updated,
     /// The release that an install of ToyStory2Fix brought.
     Noted(Installed),
     /// What GitHub answered for a repository.
@@ -437,6 +483,8 @@ pub struct Watch {
     pub noted: Option<Installed>,
     /// Whether an install is under way: the window starts no second one beside it.
     installing: bool,
+    /// Whether an update has replaced the executable of the app, which runs on as it was.
+    pub updated: bool,
     /// What GitHub answered for each repository that the app has asked it for, and
     /// nothing while the answer is on its way.
     latest: BTreeMap<String, Option<Result<String, String>>>,
@@ -469,6 +517,7 @@ impl Watch {
             installed: None,
             noted: None,
             installing: false,
+            updated: false,
             latest: BTreeMap::new(),
             silent: None,
         }
@@ -489,6 +538,7 @@ impl Watch {
                 News::Installed(result) => {
                     (self.installed, self.installing) = (Some(result), false);
                 }
+                News::Updated => self.updated = true,
                 News::Noted(release) => self.noted = Some(release),
                 News::Latest(repository, answer) => {
                     self.latest.insert(repository, Some(answer));
@@ -506,10 +556,14 @@ impl Watch {
     /// Installs into the folder of the newest look, on a thread of its own, which then
     /// looks at the folder again: the agent of the app, or the newest release of
     /// ToyStory2Fix, with its INI as the release has it for `reset`. One install at a time.
-    /// `installed` are the releases of ToyStory2Fix that the app installed.
+    /// `installed` are the releases of ToyStory2Fix that the app installed. The newest
+    /// release of UtilityBelt needs no folder.
     pub fn install(&mut self, install: Install, reset: bool, installed: &[Installed]) {
         if self.installing {
             return;
+        }
+        if install == Install::App {
+            return self.update();
         }
         let Some(target) = self.target() else {
             return;
@@ -538,6 +592,28 @@ impl Watch {
         });
     }
 
+    /// Updates to the newest release of UtilityBelt, on a thread of its own, which then
+    /// looks at the folder again: the executable of the app, and the agent in the folder
+    /// of the newest look, if there is one.
+    fn update(&mut self) {
+        let folder = self.target().map(|target| target.folder.clone());
+        (self.installing, self.installed) = (true, Some(Ok(DOWNLOADING_APP.into())));
+        let (port, news) = (self.port, self.sender.clone());
+        thread::spawn(move || {
+            let run = || {
+                let folder = folder.and_then(|folder| install_folder(&folder).ok());
+                let release = download_app()?;
+                // The agent goes into the folder only while discovery still selects it.
+                let folder = folder.filter(|folder| check_target(port, folder).is_ok());
+                let line = update(&executable()?, &release, folder.as_deref())?;
+                let _ = news.send(News::Updated);
+                Ok(line)
+            };
+            let _ = news.send(News::Installed(run()));
+            let _ = news.send(News::Survey(survey(port)));
+        });
+    }
+
     /// What GitHub answered when the app asked for the newest release of the repository of
     /// a game's ToyStory2Fix: its tag, or why it named none. The app asks while the box
     /// `Check for updates` is ticked and the About panel is in view, once for a repository,
@@ -549,12 +625,29 @@ impl Watch {
         check: bool,
         viewed: bool,
     ) -> Option<&Result<String, String>> {
-        if !check {
-            self.latest.clear();
-        }
         let Fix::Release(repository, _) = fix else {
             return None;
         };
+        self.asked(repository, check, viewed)
+    }
+
+    /// The same for the app's own repository, whatever panel is in view: the top bar has
+    /// the notice of a newer release.
+    pub fn latest_app(&mut self, check: bool) -> Option<&Result<String, String>> {
+        self.asked(APP_REPOSITORY, check, true)
+    }
+
+    /// What GitHub answered for a repository, which the app asks once while `check` and
+    /// `viewed` hold. Without `check` it forgets the answers.
+    fn asked(
+        &mut self,
+        repository: &str,
+        check: bool,
+        viewed: bool,
+    ) -> Option<&Result<String, String>> {
+        if !check {
+            self.latest.clear();
+        }
         if check && viewed && !self.latest.contains_key(repository) {
             self.latest.insert(repository.to_owned(), None);
             let (news, repository) = (self.sender.clone(), repository.to_owned());
@@ -590,16 +683,20 @@ fn check_target(port: u16, folder: &Path) -> Result<(), String> {
 /// Installs the agent of the app into a game's folder, for the button and for the command.
 /// Returns the line that says what it did, or why it did nothing.
 pub fn agent(folder: &Path) -> Result<String, String> {
-    let agent = AGENT.ok_or(NOT_CARRIED)?;
-    let placed = game(folder).and_then(|()| match look(folder) {
-        survey if survey.loader() => place(folder, &[(AGENT_PATH, agent)]),
-        survey => Err(io::Error::other(format!("it has {}", survey.lacks()))),
-    });
-    let placed = placed.map_err(|error| cannot(folder, error))?;
+    let placed = put_agent(folder, AGENT.ok_or(NOT_CARRIED)?)?;
     Ok(match placed.written {
         0 => THERE.into(),
         _ => format!("{INSTALLED}{}", placed.moved()),
     })
+}
+
+/// Puts an agent's file into a game's folder, which has to have an ASI loader.
+fn put_agent(folder: &Path, agent: &[u8]) -> Result<Placed, String> {
+    let placed = game(folder).and_then(|()| match look(folder) {
+        survey if survey.loader() => place(folder, &[(AGENT_PATH, agent)]),
+        survey => Err(io::Error::other(format!("it has {}", survey.lacks()))),
+    });
+    placed.map_err(|error| cannot(folder, error))
 }
 
 /// Why an install leaves a folder as it is.
@@ -614,8 +711,66 @@ type Files = ([Vec<u8>; 4], Option<Vec<u8>>);
 fn download() -> Result<(Files, String), String> {
     let failed = |reason| format!("Cannot download ToyStory2Fix: {reason}");
     let tag = releases::latest(REPOSITORY).map_err(failed)?;
-    let archive = releases::archive(&tag).map_err(failed)?;
+    let archive = releases::asset(REPOSITORY, &tag, ASSET).map_err(failed)?;
     Ok((members(&archive).map_err(failed)?, tag))
+}
+
+/// A release of UtilityBelt: its tag, its app for this system, and its agent.
+type Update = (String, Vec<u8>, Vec<u8>);
+
+/// The newest release of UtilityBelt. Its archive has the agent and the app for Windows.
+fn download_app() -> Result<Update, String> {
+    let failed = |reason| format!("Cannot download UtilityBelt: {reason}");
+    let tag = releases::latest(APP_REPOSITORY).map_err(failed)?;
+    let archive = releases::asset(APP_REPOSITORY, &tag, APP_ASSET).map_err(failed)?;
+    let mut archive = open(&archive).map_err(failed)?;
+    let agent = member(&mut archive, AGENT_PATH).map_err(failed)?;
+    let app = match cfg!(windows) {
+        true => member(&mut archive, WINDOWS_APP),
+        false => releases::asset(APP_REPOSITORY, &tag, &format!("utilitybelt-{OS}-{ARCH}")),
+    };
+    Ok((tag, app.map_err(failed)?, agent))
+}
+
+/// The file of the running app.
+fn executable() -> Result<PathBuf, String> {
+    env::current_exe().map_err(|error| format!("Cannot update UtilityBelt: {error}"))
+}
+
+/// Puts a release of UtilityBelt in the place of what is there: its app gets the name and
+/// the permissions of the app's executable, which moves to `UtilityBelt-backups` beside it
+/// and runs on from there, and its agent goes into a game's folder, if there is one.
+/// Returns the line that says what it did, with the reason for a folder that did not take
+/// the agent: the app is updated all the same, and has a line on the agent once restarted.
+fn update(
+    executable: &Path,
+    (tag, app, agent): &Update,
+    folder: Option<&Path>,
+) -> Result<String, String> {
+    let replace = || {
+        let permissions = fs::metadata(executable)?.permissions();
+        let beside = executable.parent().unwrap_or(executable);
+        let placed = put(beside, &[(executable.to_owned(), app)])?;
+        fs::set_permissions(executable, permissions)?;
+        Ok(placed)
+    };
+    let failed = |error: io::Error| format!("Cannot update {}: {error}", executable.display());
+    let placed = replace().map_err(failed)?;
+    let mut line = match placed.written {
+        0 => format!("UtilityBelt {tag} is in place already."),
+        _ => format!(
+            "Updated UtilityBelt to {tag}.{} {RESTART_APP}",
+            placed.moved()
+        ),
+    };
+    match folder.map(|folder| put_agent(folder, agent)) {
+        Some(Ok(placed)) if placed.written > 0 => {
+            line += &format!(" {AGENT_UPDATED}{} {RESTART_GAME}", placed.moved());
+        }
+        Some(Err(reason)) => line += &format!(" {reason}"),
+        _ => {}
+    }
+    Ok(line)
 }
 
 /// Puts the files of a release of ToyStory2Fix into a game's folder: ToyStory2Fix with its
@@ -687,21 +842,33 @@ fn release(
 
 /// The files of a release of ToyStory2Fix from its archive.
 fn members(archive: &[u8]) -> Result<Files, String> {
-    let archive = ZipArchive::new(Cursor::new(archive));
-    let mut archive = archive.map_err(|error| format!("its archive cannot be read: {error}"))?;
+    let mut archive = open(archive)?;
     let mut files = FIX_FILES.map(|_| Vec::new());
     let mut sdl = archive.index_for_name(SDL_PATH).map(|_| Vec::new());
     let four = FIX_FILES.into_iter().zip(&mut files);
     for (path, bytes) in four.chain(sdl.iter_mut().map(|sdl| (SDL_PATH, sdl))) {
-        let unread = |error: &dyn Display| format!("{path} of its archive cannot be read: {error}");
-        let file = archive.by_name(path).map_err(|error| unread(&error))?;
-        let read = file.take(LIMIT + 1).read_to_end(bytes);
-        read.map_err(|error| unread(&error))?;
-        if bytes.len() as u64 > LIMIT {
-            return Err(unread(&format_args!("more than {} MiB", LIMIT >> 20)));
-        }
+        *bytes = member(&mut archive, path)?;
     }
     Ok((files, sdl))
+}
+
+/// The archive of a release.
+fn open(archive: &[u8]) -> Result<ZipArchive<Cursor<&[u8]>>, String> {
+    let archive = ZipArchive::new(Cursor::new(archive));
+    archive.map_err(|error| format!("its archive cannot be read: {error}"))
+}
+
+/// The file of an archive under this path.
+fn member(archive: &mut ZipArchive<Cursor<&[u8]>>, path: &str) -> Result<Vec<u8>, String> {
+    let unread = |error: &dyn Display| format!("{path} of its archive cannot be read: {error}");
+    let file = archive.by_name(path).map_err(|error| unread(&error))?;
+    let mut bytes = Vec::new();
+    let read = file.take(LIMIT + 1).read_to_end(&mut bytes);
+    read.map_err(|error| unread(&error))?;
+    if bytes.len() as u64 > LIMIT {
+        return Err(unread(&format_args!("more than {} MiB", LIMIT >> 20)));
+    }
+    Ok(bytes)
 }
 
 /// What an install did.
@@ -752,19 +919,26 @@ fn within<'a>(folder: &Path, path: &'a Path) -> &'a Path {
 
 /// Puts files into a game's folder, each under its path from that folder, whose parts have
 /// `/` between them and are taken as the folder has them, whatever their case. The one
-/// function of the app that writes there. A file that the folder has with the same bytes
-/// stays untouched. No file of the game is overwritten or deleted: the new bytes go to a
-/// name of the app's own, a file that is there moves into a new folder of
-/// `UtilityBelt-backups` under its path from the game's folder, and the new bytes then get
-/// its name. So a write that is cut short leaves the game's file whole, and an install that
-/// fails leaves every file as it was.
+/// function of the app that writes there, but for an update of an app that lies there.
 pub fn place(folder: &Path, files: &[(&str, &[u8])]) -> io::Result<Placed> {
     game(folder)?;
+    let files = files
+        .iter()
+        .map(|&(path, bytes)| (inside(folder, path), bytes));
+    put(folder, &Vec::from_iter(files))
+}
+
+/// Puts files into a folder. A file that is there with the same bytes stays untouched. No
+/// file is overwritten or deleted: the new bytes go to a name of the app's own, a file
+/// that is there moves into a new folder of `UtilityBelt-backups` under its path from the
+/// folder, and the new bytes then get its name. So a write that is cut short leaves the
+/// file whole, and an install that fails leaves every file as it was.
+fn put(folder: &Path, files: &[(PathBuf, &[u8])]) -> io::Result<Placed> {
     let mut new: Vec<New<'_>> = Vec::new();
-    for &(path, bytes) in files {
-        let file = inside(folder, path);
+    for (file, bytes) in files {
+        let file = file.clone();
         match fs::read(&file) {
-            Ok(there) if there == bytes => {}
+            Ok(there) if there == *bytes => {}
             Ok(_) => new.push((file, bytes, true)),
             // No file, or a link that leads to none, which moves as a file does.
             Err(error) if error.kind() == ErrorKind::NotFound => {
@@ -866,9 +1040,14 @@ pub fn game_command(source: &Source, args: &[String]) -> cli::Result<()> {
     Ok(())
 }
 
-/// `install agent FOLDER` and `install fix FOLDER [reset]`: installs the agent of the app,
-/// or the newest release of ToyStory2Fix, into a game's folder.
+/// `install agent FOLDER`, `install fix FOLDER [reset]` and `install app FOLDER`: installs
+/// the agent of the app, or the newest release of ToyStory2Fix, into a game's folder, or
+/// the newest release of UtilityBelt in the place of the app, with its agent in the folder.
 pub fn install_command(_: &Source, args: &[String]) -> cli::Result<()> {
+    let app = |folder: &String| {
+        let folder = install_folder(Path::new(folder))?;
+        update(&executable()?, &download_app()?, Some(&folder))
+    };
     let newest = |folder: &String, reset| {
         let folder = install_folder(Path::new(folder))?;
         let (files, tag) = download()?;
@@ -877,6 +1056,7 @@ pub fn install_command(_: &Source, args: &[String]) -> cli::Result<()> {
     };
     let installed = match args {
         [what, folder] if what == "agent" => agent(Path::new(folder)),
+        [what, folder] if what == "app" => app(folder),
         [what, folder] if what == "fix" => newest(folder, false),
         [what, folder, reset] if what == "fix" && reset == "reset" => newest(folder, true),
         _ => return Err(cli::usage().into()),
@@ -1136,6 +1316,27 @@ pub mod tests {
             changed(ours("v1.3.0"), Some("v1.3.1")),
             [restart(), install]
         );
+    }
+
+    #[test]
+    fn the_line_on_a_newer_release_of_the_app() {
+        let line = |answer: Result<&str, &str>| {
+            let answer = answer.map(str::to_owned).map_err(str::to_owned);
+            app_line(Some(&answer))
+        };
+        // A later release than the app: its page, and the button that updates to it.
+        let newer = line(Ok("v99.0.0")).unwrap();
+        let page = "https://github.com/woodys-workshop/UtilityBelt/releases/tag/v99.0.0";
+        let link = Some((
+            "woodys-workshop/UtilityBelt v99.0.0".to_owned(),
+            page.to_owned(),
+        ));
+        assert_eq!((newer.text.as_str(), newer.link), (NEWER_RELEASE, link));
+        assert_eq!((newer.label, newer.install), (None, Some(Install::App)));
+        // The release of the app itself, an answer that is on its way, and none.
+        assert_eq!(line(Ok(concat!("v", env!("CARGO_PKG_VERSION")))), None);
+        assert_eq!(app_line(None), None);
+        assert_eq!(line(Err("io: Connection refused (os error 111)")), None);
     }
 
     #[test]
@@ -1506,6 +1707,97 @@ pub mod tests {
     }
 
     #[test]
+    fn an_update_replaces_the_app_and_the_agent() {
+        let game = folder("update");
+        let read = |path: &str| fs::read_to_string(game.join(path)).ok();
+        let write = |path: &str, text: &str| fs::write(game.join(path), text).unwrap();
+        // An app beside a game with an ASI loader and an agent, and one in another folder.
+        fs::create_dir(game.join("scripts")).unwrap();
+        fs::create_dir(game.join("apps")).unwrap();
+        for (path, text) in [
+            ("toy2.exe", "game"),
+            ("dsound.dll", "loader"),
+            ("scripts/UtilityBelt.asi", "old agent"),
+            ("utilitybelt.exe", "old app"),
+            ("apps/utilitybelt", "old app"),
+        ] {
+            write(path, text);
+        }
+        let release = |tag: &str| (tag.to_owned(), b"new app".to_vec(), b"new agent".to_vec());
+        let backup = |number: u32| Path::new(BACKUPS).join(number.to_string());
+        let updated = |tag: &str, number, app: &str| {
+            let backup = backup(number);
+            format!(
+                "Updated UtilityBelt to {tag}. Moved to {}: {app}. {RESTART_APP}",
+                backup.display()
+            )
+        };
+
+        // The app and the agent that were there are in backups of the game's folder.
+        let app = game.join("utilitybelt.exe");
+        let said = update(&app, &release("v1.0.1"), Some(&game)).unwrap();
+        let line = format!(
+            "{} {AGENT_UPDATED} Moved to {}: scripts/UtilityBelt.asi. {RESTART_GAME}",
+            updated("v1.0.1", 1, "utilitybelt.exe"),
+            backup(2).display()
+        );
+        assert_eq!(said, line);
+        assert_eq!(read("utilitybelt.exe").as_deref(), Some("new app"));
+        assert_eq!(
+            read("scripts/UtilityBelt.asi").as_deref(),
+            Some("new agent")
+        );
+        let moved = |number, file: &str| read(backup(number).join(file).to_str().unwrap());
+        assert_eq!(moved(1, "utilitybelt.exe").as_deref(), Some("old app"));
+        assert_eq!(
+            moved(2, "scripts/UtilityBelt.asi").as_deref(),
+            Some("old agent")
+        );
+        // The same release again changes nothing.
+        let said = update(&app, &release("v1.0.1"), Some(&game)).unwrap();
+        assert_eq!(said, "UtilityBelt v1.0.1 is in place already.");
+        assert!(!game.join(backup(3)).exists());
+
+        // An app without a game: its file keeps its permissions, and the one that was
+        // there is in a backup beside it.
+        let app = game.join("apps/utilitybelt");
+        #[cfg(unix)]
+        let mode = {
+            use std::os::unix::fs::PermissionsExt;
+            fs::set_permissions(&app, fs::Permissions::from_mode(0o750)).unwrap();
+            || fs::metadata(&app).unwrap().permissions().mode() & 0o777
+        };
+        let said = update(&app, &release("v1.0.1"), None).unwrap();
+        assert_eq!(said, updated("v1.0.1", 1, "utilitybelt"));
+        assert_eq!(read("apps/utilitybelt").as_deref(), Some("new app"));
+        let moved = "apps/UtilityBelt-backups/1/utilitybelt";
+        assert_eq!(read(moved).as_deref(), Some("old app"));
+        #[cfg(unix)]
+        assert_eq!(mode(), 0o750);
+
+        // A folder that takes no agent: the app is updated all the same, and the line has
+        // the reason.
+        fs::remove_file(game.join("dsound.dll")).unwrap();
+        write("apps/utilitybelt", "old app");
+        let said = update(&app, &release("v1.0.2"), Some(&game)).unwrap();
+        let line = format!(
+            "{} Cannot install into {}: it has {NO_LOADER}",
+            updated("v1.0.2", 2, "utilitybelt"),
+            game.display()
+        );
+        assert_eq!(said, line);
+        assert_eq!(
+            read("scripts/UtilityBelt.asi").as_deref(),
+            Some("new agent")
+        );
+        // An executable that is not there is no app to update.
+        let refused = update(&game.join("none"), &release("v1.0.2"), None).unwrap_err();
+        let start = format!("Cannot update {}: ", game.join("none").display());
+        assert!(refused.starts_with(&start), "{refused}");
+        fs::remove_dir_all(game).unwrap();
+    }
+
+    #[test]
     fn a_stale_agent_button_leaves_the_game_folder_alone() {
         let game = folder("stale-agent-button");
         fs::write(game.join(EXECUTABLE), "game").unwrap();
@@ -1580,6 +1872,17 @@ pub mod tests {
         assert_eq!(watch.latest(fix, true, true), Some(&Ok("v1.3.1".into())));
         assert_eq!(watch.latest(Fix::Unknown, true, true), None);
         assert_eq!(watch.latest(fix, false, true), None);
+        assert!(watch.latest.is_empty());
+        // The answer for the app's own repository needs no panel in view, and the watch
+        // notes an update that has replaced the executable of the app.
+        let answer = Ok("v1.0.1".to_owned());
+        send(&watch, News::Latest(APP_REPOSITORY.into(), answer.clone()));
+        send(&watch, News::Updated);
+        assert!(!watch.updated);
+        watch.follow(false, start);
+        assert_eq!(watch.latest_app(true), Some(&answer));
+        assert!(watch.updated);
+        assert_eq!(watch.latest_app(false), None);
         assert!(watch.latest.is_empty());
     }
 

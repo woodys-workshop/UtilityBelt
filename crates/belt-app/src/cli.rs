@@ -43,7 +43,7 @@ const TAPE: &str = "record [PLACE]... | play FILE PLACE... | read FILE";
 const FAST: &str = "N|off [ADDRESS HEXBYTES]...";
 const PATCH: &str = "off | ADDRESS HEXBYTES [ADDRESS HEXBYTES]...";
 /// The arguments of `install`.
-const INSTALL: &str = "agent FOLDER | fix FOLDER [reset]";
+const INSTALL: &str = "agent FOLDER | fix FOLDER [reset] | app FOLDER";
 /// How long the command stream waits for its next line before the connection takes the
 /// events of a log of the random reads out of the game.
 const IDLE: Duration = Duration::from_millis(50);
@@ -231,7 +231,9 @@ pub fn usage() -> String {
         running game of the port without FOLDER, install agent puts the UtilityBelt.asi of \
         this app into it, and install fix the newest release of cheeseandcereal/ToyStory2Fix, \
         with the options that are changed in the INI there where the ToyStory2Fix there is a \
-        release that the app knows, and with those of the release otherwise and behind reset\n\
+        release that the app knows, and with those of the release otherwise and behind reset, \
+        and install app the newest release of UtilityBelt, whose app takes the place of this \
+        one and whose UtilityBelt.asi goes into FOLDER\n\
         - runs the commands on standard input, one per line, over one connection"
 }
 
@@ -760,6 +762,7 @@ mod tests {
             "game /games/toy2",
             "install agent /games/toy2",
             "install fix /games/toy2 reset",
+            "install app /games/toy2",
         ] {
             assert!(found(line), "{line}");
         }
